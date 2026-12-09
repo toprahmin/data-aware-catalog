@@ -86,6 +86,29 @@
   "names": [
    "Meta Platforms",
    "Facebook"
-  ]
+  ],
+  "list": [
+   {
+    "id": "hibp:FacebookMarketplace",
+    "date": "2023-10",
+    "title": "Facebook Marketplace",
+    "accounts": "77,267",
+    "data": "Email addresses, geographic locations, names, passwords, phone numbers, social media profiles",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/FacebookMarketplace"
+   },
+   {
+    "id": "hibp:Facebook",
+    "date": "2019-08",
+    "title": "Facebook",
+    "accounts": "509.5 million",
+    "data": "Dates of birth, email addresses, employers, genders, geographic locations, names, phone numbers, relationship statuses",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Facebook"
+   }
+  ],
+  "checked": "2026-12-09"
  }
 }

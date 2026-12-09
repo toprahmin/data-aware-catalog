@@ -73,6 +73,29 @@
  "breaches": {
   "names": [
    "DoorDash"
-  ]
+  ],
+  "list": [
+   {
+    "id": "hibp:DoorDash2026",
+    "date": "2026-10",
+    "title": "DoorDash (2026)",
+    "accounts": "273.9 million",
+    "data": "Email addresses, names, phone numbers, physical addresses",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
+   },
+   {
+    "id": "hibp:DoorDash",
+    "date": "2022-08",
+    "title": "DoorDash",
+    "accounts": "367,476",
+    "data": "Email addresses, geographic locations, names, partial credit card data",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/DoorDash"
+   }
+  ],
+  "checked": "2026-12-09"
  }
 }

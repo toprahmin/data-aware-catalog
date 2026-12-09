@@ -61,5 +61,9 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

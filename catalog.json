@@ -68,7 +68,7 @@
     }
    ],
    "dataSafety": "Shares payment info, user IDs, address, device IDs, app activity and approximate location; several for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -132,7 +132,7 @@
     }
    ],
    "dataSafety": "Shares your name and email for advertising, and purchase history, address and phone to fulfil orders. Collects web browsing history, app activity, search history and account info for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -195,7 +195,7 @@
     }
    ],
    "dataSafety": "Shares videos (for app features). Collects device IDs, app interactions, search history, crash logs, and optional photos, videos, voice and files. No advertising purposes listed.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -264,7 +264,7 @@
     }
    ],
    "dataSafety": "Shares payment info, search history, email and phone for advertising, and device IDs, name, address, photos and precise location for other purposes. Collects purchase history and account info, largely for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -333,7 +333,7 @@
     }
    ],
    "dataSafety": "Shares device IDs and name for advertising, and photos, videos, voice, calendar, files, address, phone, payment and financial info with others, for bookings. Collects app and search activity, email and account info.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -401,7 +401,7 @@
     }
    ],
    "dataSafety": "Shares app interactions, device IDs, email, user IDs and other info for advertising, and approximate location, messages, purchases, name and phone for app features. Collects photos, precise location, contacts (optional), sexual orientation and other sensitive details.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -464,7 +464,7 @@
     }
    ],
    "dataSafety": "Shares app interactions, device IDs, purchase history, email and user IDs for advertising. Collects fitness info, app activity, approximate location and account info.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -533,7 +533,7 @@
     }
    ],
    "dataSafety": "Shares email, approximate location and device IDs for advertising. Collects installed apps, purchases and app activity for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -599,7 +599,7 @@
     }
    ],
    "dataSafety": "Shares installed apps for app functionality. Collects approximate location, photos and voice recordings.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -666,7 +666,7 @@
     }
    ],
    "dataSafety": "Shares name, email, user IDs, address, phone, other info, crash logs and diagnostics, not for advertising. The label's collected list shows only device IDs.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -735,7 +735,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects payment and financial info, credit score, contacts, photos and approximate location.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -804,7 +804,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects email, device IDs, app interactions, search history, chats and other content, crash logs and diagnostics.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -870,7 +870,7 @@
     }
    ],
    "dataSafety": "Shares name, email, address, installed apps and financial info; several for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -941,7 +941,7 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising and security. Collects messages, email and approximate location.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1007,7 +1007,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects name, email, user IDs, purchase history and optional precise location, partly for advertising, plus payment info and phone.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1077,7 +1077,7 @@
     }
    ],
    "dataSafety": "Shares email and device IDs for advertising, and name, crash logs and health info for other purposes. Collects cycle and health data you track, fitness info, app interactions and account info.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1143,7 +1143,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects payment info, purchase history, app interactions, name, email, approximate location and other account info, partly for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1211,7 +1211,7 @@
     }
    ],
    "dataSafety": "Shares app interactions for advertising and other content you add. Collects web browsing history, app activity, emails and in-app messages, partly for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1282,7 +1282,7 @@
     }
    ],
    "dataSafety": "Shares device IDs, email and user IDs for advertising, and name, address, phone and other info for other purposes. Collects credit score and other financial info, name, address and user IDs for advertising and personalization.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1349,7 +1349,7 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects messages, contacts, approximate location and app activity; some for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1413,7 +1413,7 @@
     }
    ],
    "dataSafety": "Shares approximate location, user IDs and device IDs for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1481,7 +1481,7 @@
     }
    ],
    "dataSafety": "Shares installed apps for advertising, plus app interactions, user IDs and device IDs for analytics and marketing. Collects orders, payment info, address, optional precise location, and email and user IDs for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1549,8 +1549,29 @@
     }
    ],
    "dataSafety": "Shares location, contact details, messages, payment info and order history with other companies. Collects name, email and address for advertising.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "DoorDash (2026)",
+     "accounts": "273.9 million",
+     "data": "Email addresses, names, phone numbers, physical addresses",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+     "year": 2026,
+     "month": 10
+    },
+    {
+     "title": "DoorDash",
+     "accounts": "367,476",
+     "data": "Email addresses, geographic locations, names, partial credit card data",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/DoorDash",
+     "year": 2022,
+     "month": 8
+    }
+   ]
   },
   {
    "packageName": "com.duckduckgo.mobile.android",
@@ -1609,7 +1630,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects app interactions, crash logs and diagnostics, and an optional email address.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1679,8 +1700,19 @@
     }
    ],
    "dataSafety": "Shares device IDs and app activity for analytics and advertising. Collects contacts and voice recordings optionally.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Duolingo",
+     "accounts": "2.7 million",
+     "data": "Email addresses, names, spoken languages, usernames",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Duolingo",
+     "year": 2023,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.ebay.mobile",
@@ -1744,7 +1776,7 @@
     }
    ],
    "dataSafety": "Shares device IDs, app activity, contact details and approximate location, some for advertising. Collects messages, payment info and web browsing.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1812,7 +1844,7 @@
     }
    ],
    "dataSafety": "Shares app interactions and search history for advertising, and precise location, device IDs, email and phone for app features and fraud prevention. Collects messages, purchase history and optional payment info and photos.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1883,7 +1915,7 @@
     }
    ],
    "dataSafety": "Shares emails, search history and device IDs for advertising. Collects emails, browsing and search history, payment info, account info and optional location, photos and calendar, much of it for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -1960,8 +1992,29 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects contacts, photos, location, app activity and web browsing for advertising and personalization.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Facebook Marketplace",
+     "accounts": "77,267",
+     "data": "Email addresses, geographic locations, names, passwords, phone numbers, social media profiles",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/FacebookMarketplace",
+     "year": 2023,
+     "month": 10
+    },
+    {
+     "title": "Facebook",
+     "accounts": "509.5 million",
+     "data": "Dates of birth, email addresses, employers, genders, geographic locations, names, phone numbers, relationship statuses",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Facebook",
+     "year": 2019,
+     "month": 8
+    }
+   ]
   },
   {
    "packageName": "org.mozilla.firefox",
@@ -2024,7 +2077,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Optionally collects approximate location (for sponsored content), email and user IDs (for an account), device IDs, crash logs and app interactions.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2090,7 +2143,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects fitness info, optional health info, photos, voice recordings and precise location, plus name, email, purchase history and app interactions partly for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2160,7 +2213,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects health and fitness info, approximate location and app activity; some for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2230,7 +2283,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects emails, contacts, approximate location and app activity; location and activity are listed for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2301,7 +2354,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects approximate location, app activity and payment info, some for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2367,7 +2420,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects files, photos, contacts, messages, account info and approximate location, with no advertising purposes listed.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2442,7 +2495,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects chats, files, photos, contacts, calendar, emails, health and fitness info (optional), precise location (optional), and device IDs and app activity partly for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2515,7 +2568,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects precise location, searches, app activity and web browsing, some for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2587,7 +2640,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects photos, videos, contacts, location and device IDs; several for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2647,7 +2700,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects account info, approximate location, device IDs, app activity, and optionally photos and contacts. No advertising purposes listed.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2715,7 +2768,7 @@
     }
    ],
    "dataSafety": "Shares payment info, name, IDs, address and phone with others for payments and fraud prevention, not advertising. Collects device IDs and app activity partly for advertising, precise location optional, emails and files.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2786,7 +2839,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects precise location, device IDs, app interactions, email and purchase history for advertising, plus photos, messages and optional HIV status, race and sexual orientation.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2851,7 +2904,7 @@
     }
    ],
    "dataSafety": "Shares precise and approximate location, phone, device IDs, app activity, installed apps and purchase history for advertising. Collects orders, payment info, messages and optional photos and voice.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2921,7 +2974,7 @@
     }
    ],
    "dataSafety": "Shares user IDs, other info, device IDs and approximate location for advertising. Collects account info, viewing activity, search history and purchase history, much of it for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -2987,7 +3040,7 @@
     }
    ],
    "dataSafety": "Shares name, email, user IDs, precise location, device IDs, crash logs and app interactions, none for advertising. Collects account info, approximate location, app activity and search history.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -3056,7 +3109,7 @@
     }
    ],
    "dataSafety": "Shares app interactions and device IDs for advertising, and photos, approximate location, name, email, user IDs and phone for app features. Collects optional sexual orientation, race, religion and political beliefs.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -3125,7 +3178,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects precise and approximate location, device IDs, app activity, name, email and user IDs, all for advertising and personalization.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -3195,7 +3248,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects resumes and files, messages, emails, web browsing and search history, account info, and device IDs and approximate location for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -3261,7 +3314,7 @@
     }
    ],
    "dataSafety": "Shares purchase history, device IDs, contact details, app activity and approximate location for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -3338,8 +3391,19 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects contacts, photos, location, app activity and web browsing for advertising and personalization.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Instagram",
+     "accounts": "6.2 million",
+     "data": "Display names, email addresses, geographic locations, phone numbers, usernames",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Instagram",
+     "year": 2026,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.life360.android.safetymapd",
@@ -3403,8 +3467,19 @@
     }
    ],
    "dataSafety": "Shares precise location, approximate location and fitness info. Collects messages, contacts and photos.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Life360",
+     "accounts": "442,519",
+     "data": "Email addresses, names, phone numbers",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Life360",
+     "year": 2024,
+     "month": 3
+    }
+   ]
   },
   {
    "packageName": "com.linkedin.android",
@@ -3473,8 +3548,29 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects contacts, calendar, messages, approximate location and optional race, ethnicity and sexual orientation; many for advertising.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "LinkedIn Scraped Data (2021)",
+     "accounts": "125.7 million",
+     "data": "Education levels, email addresses, genders, geographic locations, job titles, names, social media profiles",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/LinkedInScrape",
+     "year": 2021,
+     "month": 4
+    },
+    {
+     "title": "LinkedIn",
+     "accounts": "164.6 million",
+     "data": "Email addresses, passwords",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/LinkedIn",
+     "year": 2012,
+     "month": 5
+    }
+   ]
   },
   {
    "packageName": "me.lyft.android",
@@ -3539,7 +3635,7 @@
     }
    ],
    "dataSafety": "Shares approximate and precise location, name, email, phone and device IDs; some for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -3605,7 +3701,7 @@
     }
    ],
    "dataSafety": "Shares payment info, app activity, searches and device IDs, some for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -3682,8 +3778,29 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects messages, contacts, photos, location and app activity; many are listed for advertising.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Facebook Marketplace",
+     "accounts": "77,267",
+     "data": "Email addresses, geographic locations, names, passwords, phone numbers, social media profiles",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/FacebookMarketplace",
+     "year": 2023,
+     "month": 10
+    },
+    {
+     "title": "Facebook",
+     "accounts": "509.5 million",
+     "data": "Dates of birth, email addresses, employers, genders, geographic locations, names, phone numbers, relationship statuses",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Facebook",
+     "year": 2019,
+     "month": 8
+    }
+   ]
   },
   {
    "packageName": "com.microsoft.office.officehubrow",
@@ -3753,7 +3870,7 @@
     }
    ],
    "dataSafety": "Shares device IDs, user IDs, approximate location, app interactions and other actions for advertising. Collects files, photos, videos, voice, purchase history and search history.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -3822,7 +3939,7 @@
     }
    ],
    "dataSafety": "Shares approximate and precise location for app features, and user IDs for analytics. Collects optional browsing history, payment info, contacts, files and voice, plus user IDs and other info for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -3894,7 +4011,7 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects emails and contacts for app functionality.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -3955,7 +4072,7 @@
     }
    ],
    "dataSafety": "Shares your name for app features only. Collects messages, files, photos, videos, voice recordings, calendar, contacts and optional precise location. No advertising purposes listed.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -4022,8 +4139,19 @@
     }
    ],
    "dataSafety": "Shares user IDs, precise location and device IDs, some for advertising. Collects fitness info and email.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "MyFitnessPal",
+     "accounts": "143.6 million",
+     "data": "Email addresses, ip addresses, passwords, usernames",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/MyFitnessPal",
+     "year": 2018,
+     "month": 2
+    }
+   ]
   },
   {
    "packageName": "com.netflix.mediaclient",
@@ -4086,7 +4214,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects approximate location, app activity, device IDs and email for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -4154,7 +4282,7 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising, and app interactions, crash logs, payment info, name and email for other purposes. Collects address, optional precise location and contacts, posts, messages, web browsing history and account info, much of it for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -4223,7 +4351,7 @@
     }
    ],
    "dataSafety": "Shares device IDs, approximate location, email, user IDs, other info and voice recordings for advertising. Collects precise location (optional), purchase and search history, and app activity for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -4286,7 +4414,7 @@
     }
    ],
    "dataSafety": "Shares name, email, user IDs, device IDs and app interactions for advertising, plus crash logs and in-app messages. Oddly, the same label also says no data is collected.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -4357,7 +4485,7 @@
     }
    ],
    "dataSafety": "Shares email for advertising. Collects payment info, credit score, purchases, contacts and location.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -4421,7 +4549,7 @@
     }
    ],
    "dataSafety": "Shares approximate location, device IDs, app interactions, name, email, user IDs and address for advertising. Collects viewing and search activity, installed apps and account info, almost all for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -4491,7 +4619,7 @@
     }
    ],
    "dataSafety": "Shares name, email, purchase history, location, web browsing and app activity for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -4554,8 +4682,19 @@
     }
    ],
    "dataSafety": "Shares approximate location and device IDs for advertising, and name, email, crash logs and diagnostics for other purposes. Collects optional account info, app actions, approximate location and device IDs.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Pluto TV",
+     "accounts": "3.2 million",
+     "data": "Dates of birth, device information, email addresses, genders, ip addresses, names, passwords, social media profiles, usernames",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/PlutoTV",
+     "year": 2018,
+     "month": 10
+    }
+   ]
   },
   {
    "packageName": "com.nianticlabs.pokemongo",
@@ -4618,7 +4757,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects precise location, device IDs, email and purchases for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -4688,8 +4827,19 @@
     }
    ],
    "dataSafety": "Shares payment and financial info, name, user IDs, address and phone, not for advertising. Collects device IDs, name, email, user IDs, approximate location and other info for advertising, plus optional contacts, photos and files.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Robinhood",
+     "accounts": "5 million",
+     "data": "Email addresses",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Robinhood",
+     "year": 2021,
+     "month": 11
+    }
+   ]
   },
   {
    "packageName": "com.roblox.client",
@@ -4752,8 +4902,19 @@
     }
    ],
    "dataSafety": "Shares user IDs, device IDs, voice recordings, purchases and approximate location; some for advertising.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Roblox",
+     "accounts": "52,458",
+     "data": "Account balances, email addresses, ip addresses, purchases, usernames",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Roblox",
+     "year": 2016,
+     "month": 7
+    }
+   ]
   },
   {
    "packageName": "com.shazam.android",
@@ -4817,7 +4978,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects crash logs, diagnostics, app interactions, search history, approximate location, and optional device IDs, email and purchase history, some for personalization.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -4884,8 +5045,19 @@
     }
    ],
    "dataSafety": "Shares name, email, address, user IDs and app activity, some for advertising.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "SHEIN",
+     "accounts": "39.1 million",
+     "data": "Email addresses, passwords",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/SHEIN",
+     "year": 2018,
+     "month": 6
+    }
+   ]
   },
   {
    "packageName": "org.thoughtcrime.securesms",
@@ -4939,7 +5111,7 @@
     }
    ],
    "dataSafety": "No data shared or collected, per the label.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5008,8 +5180,19 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects contacts, precise location, purchases, installed apps and web browsing, many for advertising.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Snapchat",
+     "accounts": "4.6 million",
+     "data": "Geographic locations, phone numbers, usernames",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Snapchat",
+     "year": 2014,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.soundcloud.android",
@@ -5072,8 +5255,19 @@
     }
    ],
    "dataSafety": "Shares app interactions, device IDs and other info for advertising, and payment info for payments. Collects app interactions, search history, content and device IDs, partly for advertising.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "SoundCloud",
+     "accounts": "29.8 million",
+     "data": "Avatars, email addresses, geographic locations, names, profile statistics, usernames",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/SoundCloud",
+     "year": 2025,
+     "month": 12
+    }
+   ]
   },
   {
    "packageName": "com.spotify.music",
@@ -5146,7 +5340,7 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects email, app activity, device IDs and other info for advertising; optional precise location, contacts and photos.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5212,7 +5406,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects device IDs, contact details, purchases and app activity for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5280,7 +5474,7 @@
     }
    ],
    "dataSafety": "Shares device IDs, crash logs and diagnostics. Collects GPS activities, optional health and fitness info, photos and contacts, plus email, user IDs, purchases and activity partly for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5345,7 +5539,7 @@
     }
    ],
    "dataSafety": "Shares purchase history, approximate location, app interactions, other actions and user IDs for advertising, plus device IDs and diagnostics. Collects the same, mostly for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5407,7 +5601,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects messages, contacts, location and media only for app functionality.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5470,7 +5664,7 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects payment info, photos and approximate location.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5534,7 +5728,7 @@
     }
    ],
    "dataSafety": "Shares device IDs, search history, user IDs and other info for advertising, plus location, photos, voice, payment and purchase info for app features. Collects account, purchase and location data.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5601,7 +5795,7 @@
     }
    ],
    "dataSafety": "Shares approximate location for advertising, and app interactions, search history, device IDs, precise location, name, email and user IDs for other purposes. Collects optional approximate and precise location for advertising and personalization.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5678,8 +5872,19 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects location, photos, contacts, app activity and web browsing for advertising and personalization.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Instagram",
+     "accounts": "6.2 million",
+     "data": "Display names, email addresses, geographic locations, phone numbers, usernames",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Instagram",
+     "year": 2026,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.zhiliaoapp.musically",
@@ -5747,7 +5952,7 @@
     }
    ],
    "dataSafety": "Shares photos, videos, voice and user IDs for analytics. Collects contacts, location, web browsing, purchases and app activity, many for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5815,7 +6020,7 @@
     }
    ],
    "dataSafety": "Shares photos, device IDs, app activity, contact details and approximate location. Collects optional sexual orientation.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5882,7 +6087,7 @@
     }
    ],
    "dataSafety": "Shares app interactions, other actions, device IDs, email and user IDs for advertising. Collects viewing and search activity, device IDs and optional location, mostly for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5951,7 +6156,7 @@
     }
    ],
    "dataSafety": "Shares approximate location, device IDs, email, user IDs and other actions for advertising, and messages for safety. Collects photos, videos, messages, purchase history and app activity.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6024,7 +6229,7 @@
     }
    ],
    "dataSafety": "Shares app activity and search history for advertising. Collects precise location, payment info, contact details, messages and contacts; many for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6097,7 +6302,7 @@
     }
    ],
    "dataSafety": "Shares device IDs, order history, searches and contact details for advertising. Collects precise location and contacts.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6162,7 +6367,7 @@
     }
    ],
    "dataSafety": "No data shared, per the label. Collects contacts optionally.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6233,7 +6438,7 @@
     }
    ],
    "dataSafety": "Shares email, user IDs and device IDs for advertising. Collects precise location, health and payment info, app activity and searches.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6295,7 +6500,7 @@
     }
    ],
    "dataSafety": "Shares device IDs for analytics and advertising. Collects precise location, searches and address for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6358,7 +6563,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects location, user IDs, device IDs and app activity, some for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6424,7 +6629,7 @@
     }
    ],
    "dataSafety": "Shares device IDs, email and phone number for advertising. Collects payment info, purchase history, address, precise location, search history and app activity, partly for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6496,8 +6701,29 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects location, contacts, messages, web browsing and installed apps; several are listed for advertising.",
-   "breachesChecked": false,
-   "breaches": []
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Twitter",
+     "accounts": "6.7 million",
+     "data": "Bios, email addresses, geographic locations, names, phone numbers, profile photos, usernames",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Twitter",
+     "year": 2022,
+     "month": 1
+    },
+    {
+     "title": "Twitter (200M)",
+     "accounts": "211.5 million",
+     "data": "Email addresses, names, social media profiles, usernames",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Twitter200M",
+     "year": 2021,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.yelp.android",
@@ -6564,7 +6790,7 @@
     }
    ],
    "dataSafety": "Shares email, user IDs, approximate and precise location, device IDs, app interactions and search history for advertising. Collects reviews, photos, messages, purchase history and account info, much of it for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6639,7 +6865,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects purchase history, web browsing, location, search history, installed apps and contact details for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6709,7 +6935,7 @@
     }
    ],
    "dataSafety": "Shares app interactions, search history, posts, email, user IDs and device IDs for advertising, and photos and files for app features. Collects optional precise location, contact details and files.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6774,7 +7000,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects messages, contacts, photos, audio and optional precise location for app functionality; name for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   }
  ]

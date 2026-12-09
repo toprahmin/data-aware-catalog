@@ -75,6 +75,19 @@
  "breaches": {
   "names": [
    "Duolingo"
-  ]
+  ],
+  "list": [
+   {
+    "id": "hibp:Duolingo",
+    "date": "2023-01",
+    "title": "Duolingo",
+    "accounts": "2.7 million",
+    "data": "Email addresses, names, spoken languages, usernames",
+    "kind": "scrape",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Duolingo"
+   }
+  ],
+  "checked": "2026-12-09"
  }
 }

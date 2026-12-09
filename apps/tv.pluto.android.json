@@ -69,6 +69,19 @@
   "names": [
    "Pluto TV",
    "Pluto"
-  ]
+  ],
+  "list": [
+   {
+    "id": "hibp:PlutoTV",
+    "date": "2018-10",
+    "title": "Pluto TV",
+    "accounts": "3.2 million",
+    "data": "Dates of birth, device information, email addresses, genders, ip addresses, names, passwords, social media profiles, usernames",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/PlutoTV"
+   }
+  ],
+  "checked": "2026-12-09"
  }
 }

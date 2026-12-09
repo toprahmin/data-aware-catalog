@@ -73,6 +73,19 @@
   "names": [
    "MyFitnessPal",
    "Under Armour"
-  ]
+  ],
+  "list": [
+   {
+    "id": "hibp:MyFitnessPal",
+    "date": "2018-02",
+    "title": "MyFitnessPal",
+    "accounts": "143.6 million",
+    "data": "Email addresses, ip addresses, passwords, usernames",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/MyFitnessPal"
+   }
+  ],
+  "checked": "2026-12-09"
  }
 }

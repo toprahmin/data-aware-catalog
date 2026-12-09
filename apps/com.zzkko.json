@@ -77,6 +77,19 @@
    "SHEIN",
    "Zoetop Business",
    "Roadget Business"
-  ]
+  ],
+  "list": [
+   {
+    "id": "hibp:SHEIN",
+    "date": "2018-06",
+    "title": "SHEIN",
+    "accounts": "39.1 million",
+    "data": "Email addresses, passwords",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/SHEIN"
+   }
+  ],
+  "checked": "2026-12-09"
  }
 }

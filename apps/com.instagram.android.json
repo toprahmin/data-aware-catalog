@@ -82,6 +82,19 @@
  "breaches": {
   "names": [
    "Instagram"
-  ]
+  ],
+  "list": [
+   {
+    "id": "hibp:Instagram",
+    "date": "2026-01",
+    "title": "Instagram",
+    "accounts": "6.2 million",
+    "data": "Display names, email addresses, geographic locations, phone numbers, usernames",
+    "kind": "scrape",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Instagram"
+   }
+  ],
+  "checked": "2026-12-09"
  }
 }
