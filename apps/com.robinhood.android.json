@@ -1,0 +1,75 @@
+{
+ "packageName": "com.robinhood.android",
+ "name": "Robinhood",
+ "developer": "Robinhood Markets",
+ "group": "Banking and finance",
+ "color": "#00C805",
+ "domain": "robinhood.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Robinhood Privacy Statement (effective August 18, 2026)",
+   "url": "https://robinhood.com/us/en/support/articles/privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.robinhood.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares payment and financial info, name, user IDs, address and phone, not for advertising. Collects device IDs, name, email, user IDs, approximate location and other info for advertising, plus optional contacts, photos and files.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says some of its business activities may count as sales, sharing or targeted advertising under state laws, and shares data with marketing partners unless you turn it off.",
+   "quote": "Some of our business activities may be considered \"sales,\" \"sharing,\" or \"targeted advertising\"",
+   "optOut": "robinhood.com/us/en/support/articles/data-sharing-preferences/; Robinhood app > Account > Settings > Security and Privacy > Manage your data > Your privacy choices."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "The label lists device IDs, name, email, user IDs, location and contacts as used for advertising, and Robinhood shares data for cross-context behavioral advertising.",
+   "optOut": "Robinhood app > Account > Settings > Security and Privacy > Manage your data > Your privacy choices."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects approximate or precise location depending on your permissions; some features require precise location.",
+   "quote": "We may collect the approximate or precise geolocation of your mobile device in accordance with your device permissions.",
+   "optOut": "Phone: Settings > Apps > Robinhood > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only photos and files you add (for example, ID verification), and contacts if you allow it."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects bank, card and income details, and the label lists financial info as shared. Extracts facial geometry from selfies to verify your identity.",
+   "quote": "We extract facial geometry data from selfies/photographs/videos to verify your identity and detect/prevent fraud."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps some data for up to 5 years after your relationship ends, for regulatory reasons.",
+   "quote": "for a period of up to 5 years after the relationship ends",
+   "optOut": "Email privacy@robinhood.com; Robinhood app > Account > Settings > Close account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Your inputs and chatbot conversations may be used to train its AI features. No opt-out is described.",
+   "quote": "may be used to train, test, improve, or enhance our AI functionalities"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Robinhood data sharing preferences",
+    "url": "https://robinhood.com/us/en/support/articles/data-sharing-preferences/"
+   }
+  ],
+  "email": [
+   "privacy@robinhood.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sens",
+  "ai"
+ ]
+}

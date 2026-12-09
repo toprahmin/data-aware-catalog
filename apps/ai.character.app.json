@@ -1,0 +1,74 @@
+{
+ "packageName": "ai.character.app",
+ "name": "Character.AI",
+ "developer": "Character Technologies, Inc.",
+ "group": "Other",
+ "color": "#1D1D1F",
+ "domain": "character.ai",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Character.AI Privacy Policy (effective July 1, 2026)",
+   "url": "https://character.ai/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=ai.character.app&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies, per the label. Collects email, device IDs, app interactions, search history, chats and other content, crash logs and diagnostics.",
+ "grades": {
+  "sell": {
+   "level": null,
+   "reason": "The label says nothing is shared, but the policy describes tailored advertising with third-party advertising providers and a right to opt out of sales. They don't agree.",
+   "quote": "To opt out of sales of personal information or targeted advertising;",
+   "optOut": "Email privacy@character.ai to opt out of sales or targeted advertising."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "The policy says it uses your information for advertising, including tailored advertising. The label lists no advertising purposes.",
+   "quote": "Provide advertising and recruit new users, including provision of tailored advertising;",
+   "optOut": "Email privacy@character.ai to opt out of targeted advertising."
+  },
+  "loc": {
+   "level": 0,
+   "reason": "The label lists no location data."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your chats and the characters and voices you create; public characters are visible to others."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Voice recordings only if you use voice features. Chats can contain sensitive details you choose to share.",
+   "quote": "Voice data, including recordings of your voice, if you chose to use certain voice features; and Contents of communications with us, such as customer support messages."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "No fixed retention periods; some information is kept for legal compliance and security.",
+   "quote": "For example, we may retain certain information for legal compliance and to secure our Services.",
+   "optOut": "Character.AI app > Profile > Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses your activity to train its AI models. The policy describes no opt-out.",
+   "quote": "Analyze, maintain, improve, modify, customize, and measure the Services, including to train our artificial intelligence/machine learning models;"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Character.AI privacy policy",
+    "url": "https://character.ai/privacy"
+   }
+  ],
+  "email": [
+   "privacy@character.ai"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content",
+  "ai"
+ ]
+}

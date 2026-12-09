@@ -1,0 +1,73 @@
+{
+ "packageName": "com.nextdoor",
+ "name": "Nextdoor",
+ "developer": "Nextdoor",
+ "group": "Social media",
+ "color": "#8ED500",
+ "domain": "nextdoor.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Nextdoor Privacy Policy (effective January 1, 2026)",
+   "url": "https://help.nextdoor.com/s/article/Privacy-Policy-2026?language=en_US"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.nextdoor&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for advertising, and app interactions, crash logs, payment info, name and email for other purposes. Collects address, optional precise location and contacts, posts, messages, web browsing history and account info, much of it for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists device IDs as shared with others for advertising, and third-party ad partners collect data about members through cookies.",
+   "optOut": "Nextdoor > Settings > Privacy > Ad preferences; or email privacy@nextdoor.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Third-party ad partners collect information about you for advertising, and the label lists web browsing history and activity as used for advertising.",
+   "quote": "Our third party advertising partners also use cookies and similar technologies to collect information about Members for advertising purposes as described in Section 3.4 below and in our Cookie Policy.",
+   "optOut": "Nextdoor > Settings > Privacy > Ad preferences; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Uses your home address, and precise location if you allow it, to confirm your address and tag posts.",
+   "quote": "You may choose to grant our Services permission to access your device’s precise geolocation, which we may use to confirm your address and help us operate or personalize our Services",
+   "optOut": "Phone: Settings > Apps > Nextdoor > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Keeps your posts, photos and messages, and can upload your contacts if you allow it."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Race, ethnicity and other demographic details only if you choose to add them.",
+   "quote": "You may also choose to provide other personal details, either when you sign up or at a later time, such as a profile picture, your date of birth, your gender, race or ethnicity, and demographic information."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as necessary, and longer for legal reasons.",
+   "quote": "We retain personal information in our server logs, our databases, and our records for as long as necessary to provide our Services or for the purposes set out in this Privacy Policy.",
+   "optOut": "Nextdoor > Settings > Account > Deactivate or delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Uses personal information for research and development and works with generative AI providers, but doesn't say whether your data trains models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Nextdoor privacy policy",
+    "url": "https://help.nextdoor.com/s/article/Privacy-Policy-2026?language=en_US"
+   }
+  ],
+  "email": [
+   "privacy@nextdoor.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ]
+}

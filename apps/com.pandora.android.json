@@ -1,0 +1,74 @@
+{
+ "packageName": "com.pandora.android",
+ "name": "Pandora",
+ "developer": "Pandora Media (SiriusXM)",
+ "group": "Entertainment",
+ "color": "#3668FF",
+ "domain": "pandora.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Pandora Privacy Policy (effective March 18, 2026)",
+   "url": "https://www.pandora.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.pandora.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, approximate location, email, user IDs, other info and voice recordings for advertising. Collects precise location (optional), purchase and search history, and app activity for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "SiriusXM says it doesn't sell data for profit, but makes advertising disclosures that state laws could call a sale.",
+   "quote": "Note that Sirius XM does not sell your personal data for profit but we do engage in certain disclosures of personal data for advertising/marketing-related purposes that could be considered a “sale” under the broad definitions of state privacy laws.",
+   "optOut": "pandora.com/privacy > Your Choices and Opt Out Rights; or email privacy@pandora.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Works with advertisers and ad-tech providers for targeted advertising, and shares identifiers, location and email for advertising, per the label.",
+   "quote": "Sirius XM works with advertisers, advertising agencies, and providers of ad-related services for targeted advertising-related purposes.",
+   "optOut": "pandora.com/privacy > Your Choices and Opt Out Rights."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location if you allow it, used for advertising. The label lists only approximate location as shared.",
+   "quote": "Precise Geolocation Data of device (to the extent permitted by applicable law and in accordance with your privacy rights and choices), 6.",
+   "optOut": "Phone: Settings > Apps > Pandora > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Voice recordings only if you use voice features; the label lists them as shared for advertising."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "The policy lists sensitive personal data as a category it may collect, as permitted by law. It says it doesn't use audio for voice recognition.",
+   "quote": "We do not process your photos or audio to create a record of facial geometry or use as them as a means for facial or voice recognition, facial surveillance, or in any other way as a biometric identifier."
+  },
+  "ret": {
+   "level": null,
+   "reason": "This grading didn't find retention periods in the policy.",
+   "optOut": "Email privacy@pandora.com to request deletion."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Customer support chats may be kept and used to train its AI support agent. No opt-out is described.",
+   "quote": "The chat session, including any information contained within it, may be retained and used by the AI Agent to learn and improve its ability to support customers of the Services."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Your choices and opt-out rights",
+    "url": "https://www.pandora.com/privacy#6"
+   }
+  ],
+  "email": [
+   "privacy@pandora.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

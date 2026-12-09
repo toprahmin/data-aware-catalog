@@ -1,0 +1,72 @@
+{
+ "packageName": "com.konylabs.capitalone",
+ "name": "Capital One",
+ "developer": "Capital One",
+ "group": "Banking and finance",
+ "color": "#004977",
+ "domain": "capitalone.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Capital One Online Privacy Policy (effective December 1, 2026)",
+   "url": "https://www.capitalone.com/privacy/online-privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.konylabs.capitalone&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, user IDs, address, phone, other info, crash logs and diagnostics, not for advertising. The label's collected list shows only device IDs.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares personal information for some targeted advertising, which you can opt out of. The label lists account details as shared, not for advertising.",
+   "quote": "You may opt out of having personal information shared for certain targeted advertising purposes, including by:",
+   "optOut": "capitalone.com/privacy/your-california-privacy-choices; or turn on Global Privacy Control."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Uses targeted advertising online; the app's label lists no advertising purposes.",
+   "optOut": "capitalone.com/privacy/your-california-privacy-choices; optout.aboutads.info."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says the app can use precise location (for example, to find a branch or ATM), but the label lists no location data. They don't agree.",
+   "quote": "precise location (e.g., latitude/longitude to find a nearby Capital One branch, café, or ATM)",
+   "optOut": "Phone: Settings > Apps > Capital One > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Holds your financial accounts; the policy lists biometric information among what it may collect.",
+   "quote": "Biometric information, such as physical or behavioral characteristics"
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as reasonably necessary, with no fixed periods.",
+   "quote": "will be retained for as long as reasonably necessary for the purposes set out in this Privacy Policy",
+   "optOut": "Call the number on your account statement to request deletion."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses personal information to develop and train models for its products. No opt-out is described.",
+   "quote": "including by developing and training models to be used in connection with our products and services"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Your California Privacy Choices",
+    "url": "https://www.capitalone.com/privacy/your-california-privacy-choices/"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "packageName": "com.google.android.apps.bard",
+ "name": "Google Gemini",
+ "developer": "Google LLC",
+ "group": "Work and productivity",
+ "color": "#8E75B2",
+ "domain": "google.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Google Privacy Policy (effective November 30, 2026)",
+   "url": "https://policies.google.com/privacy?hl=en-US"
+  },
+  {
+   "title": "Gemini Apps Privacy Hub (last updated December 2, 2026)",
+   "url": "https://support.google.com/gemini/answer/13594961?hl=en"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.bard&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies. Collects chats, files, photos, contacts, calendar, emails, health and fitness info (optional), precise location (optional), and device IDs and app activity partly for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Google says it does not sell your personal information and does not \"share\" it as the California law defines it. The label lists no sharing with other companies.",
+   "quote": "Google does not sell your personal information."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "The label lists device IDs, app interactions and email address as used for advertising, within Google's own ad profile.",
+   "quote": "Depending on your settings, we may also show you personalized ads based on your interests, activity, or personalized content from Google services.",
+   "optOut": "Personalized ads based on your Google activity. Turn them off at myadcenter.google.com > Personalized ads > Off."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Uses the general area from your IP address by default, and precise location with your permission. It may pass precise location to other Google services such as Maps.",
+   "quote": "With your permission, Gemini Apps also process precise location data from your device.",
+   "optOut": "Phone: Settings > Apps > Google app > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Keeps your chats and can read files, photos, emails, messages, contacts and calendar events you connect."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Health and fitness info are optional, only if you share them in a chat or connect them."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Chats are auto-deleted after 18 months by default (you can pick 3 or 36 months). Chats picked for human review are kept for up to three years, even if you delete your activity.",
+   "quote": "Instead, they are retained for up to three years.",
+   "optOut": "gemini.google.com > Settings > Gemini Apps Activity > Auto-delete; delete individual chats there."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Your chats can be read by human reviewers and used to train Google's generative AI models. You can stop this for future chats in the Gemini History setting.",
+   "quote": "How you can control what’s shared with reviewers You can stop your future chats from being reviewed to train generative AI models anytime in your Gemini History settings.",
+   "optOut": "myactivity.google.com/product/gemini > turn off Gemini Apps Activity (Keep Activity)."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Gemini Apps Activity",
+    "url": "https://myactivity.google.com/product/gemini"
+   },
+   {
+    "label": "My Ad Center",
+    "url": "https://myadcenter.google.com/"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ]
+}

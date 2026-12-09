@@ -1,0 +1,66 @@
+{
+ "packageName": "com.microsoft.teams",
+ "name": "Microsoft Teams",
+ "developer": "Microsoft Corporation",
+ "group": "Work and productivity",
+ "color": "#5059C9",
+ "domain": "microsoft.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Microsoft Privacy Statement (last updated November 2026)",
+   "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.microsoft.teams&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares your name for app features only. Collects messages, files, photos, videos, voice recordings, calendar, contacts and optional precise location. No advertising purposes listed.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The label lists only your name as shared, for app features and account management. No sharing for advertising."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "Teams shows no ads, and the label lists no advertising purpose for any data."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Optionally collects precise location (for location sharing in chats and emergency calling).",
+   "optOut": "Phone: Settings > Apps > Teams > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your messages, files, photos, videos and recordings, and can read your contacts and calendar."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Microsoft keeps personal data as long as needed to provide its products and for other business and legal purposes, with no fixed periods stated.",
+   "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request.",
+   "optOut": "account.microsoft.com/privacy > clear activity data, or close your Microsoft account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Microsoft says it may use data to train its AI models, but work and school accounts are governed by your organization's agreement with Microsoft. This grading couldn't confirm which applies to you."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Microsoft privacy dashboard",
+    "url": "https://account.microsoft.com/privacy"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content"
+ ]
+}

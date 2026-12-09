@@ -1,0 +1,69 @@
+{
+ "packageName": "com.alibaba.aliexpresshd",
+ "name": "AliExpress",
+ "developer": "Alibaba",
+ "group": "Shopping",
+ "color": "#E62E04",
+ "domain": "aliexpress.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "AliExpress.com Privacy Policy",
+   "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_aliexpress/suit_bu1_aliexpress201909171350_82407.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.alibaba.aliexpresshd&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares your name and email for advertising, and purchase history, address and phone to fulfil orders. Collects web browsing history, app activity, search history and account info for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it may share identifiers, device information, geolocation, behavioral data and inferences about you. The label lists name and email as shared for advertising.",
+   "quote": "The types of personal information that we may share include unique identifiers (e.g., cookies and similar technologies), device information, geolocation data, commercial data, behavioral data, and inferences.",
+   "optOut": "AliExpress app > Settings > Privacy setting; or email DataProtection.AE@aliexpress.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Collects your web browsing history and in-app activity for advertising and personalization, per the label. You can opt out of personalized ads in settings.",
+   "quote": "You can adjust your preferences or opt out of personalized recommendations and/or advertising via \"Settings\" > \"Privacy setting\".",
+   "optOut": "AliExpress app > Settings > Privacy setting > turn off personalized advertising."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The label lists no location data, but the policy says geolocation data may be shared. They don't agree."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information while it has an ongoing legitimate need, and some data after you delete your account to comply with laws.",
+   "quote": "For example, if you are a registered member, certain data will be retained for a length of time following termination or deletion of your account, in order to comply with applicable laws",
+   "optOut": "AliExpress app > Account > Settings > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "AliExpress privacy policy",
+    "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_aliexpress/suit_bu1_aliexpress201909171350_82407.html"
+   }
+  ],
+  "email": [
+   "DataProtection.AE@aliexpress.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}

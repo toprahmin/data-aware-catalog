@@ -1,0 +1,71 @@
+{
+ "packageName": "com.getsomeheadspace.android",
+ "name": "Headspace",
+ "developer": "Headspace",
+ "group": "Health and fitness",
+ "color": "#F47D31",
+ "domain": "headspace.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Headspace Privacy Policy (effective October 28, 2026)",
+   "url": "https://www.headspace.com/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.getsomeheadspace.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, user IDs, precise location, device IDs, crash logs and app interactions, none for advertising. Collects account info, approximate location, app activity and search history.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell data for payment but may disclose limited information for cross-context and targeted advertising.",
+   "quote": "Headspace is not a data broker and does not sell your personal information to third parties for payment.",
+   "optOut": "webviews.headspace.com/data (My Data), or the Your privacy choices link."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Discloses limited personal information for cross-context behavioral advertising, though the label lists no advertising purposes.",
+   "quote": "we may disclose limited personal information to third parties for our cross-context behavioral and targeted advertising purposes",
+   "optOut": "webviews.headspace.com/data; or turn on Global Privacy Control."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy mentions only approximate location from your IP address, but the label lists precise location as shared. They don't agree.",
+   "quote": "Approximate location based on information like IP address."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only journal entries and check-ins you choose to add."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Treats mental health information as sensitive and, where applicable, as protected health information under HIPAA.",
+   "quote": "We understand that this information is very sensitive so we handle it with care"
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed for its obligations to you, with no fixed periods.",
+   "quote": "We will keep your personal information for as long as needed to perform our obligations to you",
+   "optOut": "webviews.headspace.com/data > delete your data; or email privacy@headspace.com."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Says it uses machine learning to support the platform and asks before you use AI features, but doesn't say whether your data trains models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Headspace My Data",
+    "url": "https://webviews.headspace.com/data"
+   }
+  ],
+  "email": [
+   "privacy@headspace.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": []
+}

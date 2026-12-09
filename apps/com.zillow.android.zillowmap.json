@@ -1,0 +1,75 @@
+{
+ "packageName": "com.zillow.android.zillowmap",
+ "name": "Zillow",
+ "developer": "Zillow Group",
+ "group": "Other",
+ "color": "#006AFF",
+ "domain": "zillow.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Zillow Group Privacy Notice (effective November 15, 2025)",
+   "url": "https://www.zillow.com/corporate/zg-privacy-notice/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.zillow.android.zillowmap&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app interactions, search history, posts, email, user IDs and device IDs for advertising, and photos and files for app features. Collects optional precise location, contact details and files.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Zillow says it sells or shares data only for advertising purposes as state laws define them, and offers a Do Not Sell or Share link.",
+   "quote": "Except for this kind of selling or sharing, Zillow doesn’t otherwise sell any of your personal data.",
+   "optOut": "privacy.zillowgroup.com (Privacy Portal) or privacy.zillowgroup.com/cookie (Do Not Sell or Share My Personal Information)."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "The label lists your app activity, searches, email and identifiers as shared with others for advertising.",
+   "optOut": "privacy.zillowgroup.com/cookie; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location only with your permission, for features you use; it isn't listed as shared.",
+   "quote": "Precise geolocation data is collected only with your permission to provide features of the services you engage with",
+   "optOut": "Phone: Settings > Apps > Zillow > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only photos and files you choose to add (for example, rental applications)."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "May collect financial account numbers (for example, for rent payments or loans). Zillow says it doesn't sell sensitive information.",
+   "quote": "We do not sell your sensitive information, and we do not process or otherwise share sensitive information"
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as reasonably necessary, with no fixed periods.",
+   "quote": "We strive to retain your personal data only for as long as is reasonably necessary",
+   "optOut": "privacy.zillowgroup.com > Delete my data; or email privacy@zillow.com."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Says it uses generative AI and machine learning, but doesn't say whether your data trains models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Zillow Group Privacy Portal",
+    "url": "https://www.privacy.zillowgroup.com/"
+   },
+   {
+    "label": "Do Not Sell or Share My Personal Information",
+    "url": "https://privacy.zillowgroup.com/cookie"
+   }
+  ],
+  "email": [
+   "privacy@zillow.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": []
+}

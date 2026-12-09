@@ -1,0 +1,73 @@
+{
+ "packageName": "com.google.android.apps.walletnfcrel",
+ "name": "Google Wallet",
+ "developer": "Google LLC",
+ "group": "Banking and finance",
+ "color": "#4285F4",
+ "domain": "google.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Google Privacy Policy (effective November 30, 2026)",
+   "url": "https://policies.google.com/privacy?hl=en-US"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.walletnfcrel&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares payment info, name, IDs, address and phone with others for payments and fraud prevention, not advertising. Collects device IDs and app activity partly for advertising, precise location optional, emails and files.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Shares payment and identity info with banks and merchants to complete payments and prevent fraud, not for advertising. Google says it does not sell your personal information.",
+   "quote": "Google does not sell your personal information."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "The label lists device IDs and app interactions as used for advertising, within Google's own ad profile.",
+   "quote": "Depending on your settings, we may also show you personalized ads based on your interests, activity, or personalized content from Google services.",
+   "optOut": "Personalized ads based on your Google activity. Turn them off at myadcenter.google.com > Personalized ads > Off."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects approximate location, and precise location optionally (for nearby offers and transit).",
+   "optOut": "Phone: Settings > Apps > Wallet > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Collects emails (for example, to add tickets and boarding passes from Gmail), files, and optional photos and contacts."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Holds your payment cards and other financial info to make payments; health info is optional (for example, vaccine cards)."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Kept until you delete it from your Google Account. Google says some data is kept longer for security, fraud prevention or financial record-keeping.",
+   "quote": "And some data we retain for longer periods of time when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping.",
+   "optOut": "wallet.google.com > remove cards and passes; myaccount.google.com > Data & privacy."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Google's policy says it uses publicly available information to train its AI models. It doesn't say whether your own Wallet content is used, and this grading didn't find a Wallet-specific answer."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "My Ad Center",
+    "url": "https://myadcenter.google.com/"
+   },
+   {
+    "label": "Activity controls",
+    "url": "https://myactivity.google.com/activitycontrols"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ]
+}

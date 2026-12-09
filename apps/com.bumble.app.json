@@ -1,0 +1,73 @@
+{
+ "packageName": "com.bumble.app",
+ "name": "Bumble",
+ "developer": "Bumble Inc.",
+ "group": "Social media",
+ "color": "#FFC629",
+ "domain": "bumble.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Bumble Privacy Policy",
+   "url": "https://bumble.com/en/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.bumble.app&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app interactions, device IDs, email, user IDs and other info for advertising, and approximate location, messages, purchases, name and phone for app features. Collects photos, precise location, contacts (optional), sexual orientation and other sensitive details.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists your activity, email and identifiers as shared with other companies for advertising."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shows targeted third-party ads if you consent, and the label lists identifiers and activity as shared for advertising.",
+   "quote": "through Settings preferences under Security and Privacy",
+   "optOut": "Bumble > Settings > Security and Privacy > turn off targeted ads."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects your location, including latitude and longitude. The label lists approximate location as shared, for app features.",
+   "quote": "This can include information about WiFi access points and your longitude/latitude",
+   "optOut": "Phone: Settings > Apps > Bumble > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Keeps your photos and messages, and can read contacts if you allow it."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects sexual orientation, and optionally race, religion and political beliefs, only with your explicit consent; verification uses biometric data.",
+   "quote": "you are explicitly consenting to us processing this information"
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps support records for 6 years after you delete your account, and verification scans for up to 3 years after your last interaction.",
+   "quote": "We keep records of our communications with you for 6 years after your account is deleted",
+   "optOut": "Bumble > Settings > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Uses AI for matching, safety and messaging, but doesn't say whether your data trains AI models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Bumble privacy policy",
+    "url": "https://bumble.com/en/privacy"
+   }
+  ],
+  "email": [
+   "DPO@bumble.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sell",
+  "content"
+ ]
+}

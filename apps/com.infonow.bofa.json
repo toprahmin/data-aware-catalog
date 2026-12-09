@@ -1,0 +1,68 @@
+{
+ "packageName": "com.infonow.bofa",
+ "name": "Bank of America",
+ "developer": "Bank of America",
+ "group": "Banking and finance",
+ "color": "#E31837",
+ "domain": "bankofamerica.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Bank of America Online Privacy Notice (last updated March 1, 2024)",
+   "url": "https://www.bankofamerica.com/security-center/online-privacy-notice/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.infonow.bofa&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares videos (for app features). Collects device IDs, app interactions, search history, crash logs, and optional photos, videos, voice and files. No advertising purposes listed.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Uses and shares information to deliver advertising and marketing, and treats browser opt-out signals as requests to opt out of sale or sharing.",
+   "quote": "You have choices regarding the sharing of some personal information.",
+   "optOut": "bankofamerica.com > Privacy > Control How We Can Share Your Data and Market To You."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses interest-based advertising on other companies' sites, which you can opt out of. The app's label lists no advertising purposes.",
+   "quote": "to opt out of interest-based advertising with non-affiliated third-party sites",
+   "optOut": "optout.aboutads.info; bankofamerica.com > Privacy > Control How We Can Share Your Data and Market To You."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses geolocation only when you ask (for example, to find an ATM) or for fraud prevention; the label lists no location data.",
+   "quote": "Geolocation information (for example, for real time ATM or financial center location, upon request, or for fraud prevention)",
+   "optOut": "Phone: Settings > Apps > Bank of America > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only photos, videos and files you add (for example, check deposits)."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Holds your bank account and financial details to run your accounts."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as laws and business needs require, and deletes it as soon as legally permitted.",
+   "quote": "We securely delete personal information as soon as legally permitted."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The notice doesn't say whether your data is used to train AI, including for the Erica assistant."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Bank of America privacy overview",
+    "url": "https://www.bankofamerica.com/security-center/privacy-overview/"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": []
+}

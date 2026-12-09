@@ -1,0 +1,75 @@
+{
+ "packageName": "com.wbd.stream",
+ "name": "HBO Max",
+ "developer": "Warner Bros. Discovery",
+ "group": "Entertainment",
+ "color": "#002BE7",
+ "domain": "hbomax.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Warner Bros. Discovery Privacy Policy (US)",
+   "url": "https://www.wbdprivacy.com/policycenter/b2c/en-us/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.wbd.stream&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares user IDs, other info, device IDs and approximate location for advertising. Collects account info, viewing activity, search history and purchase history, much of it for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares your identifiers and approximate location with other companies for advertising, per the label. WBD lets you opt out of this sharing.",
+   "quote": "To opt-out of WBD’s use and sharing of Information for targeted advertising purposes, please visit Ad Choices.",
+   "optOut": "wbdprivacy.com/opt-out, or email wbdprivacy@wbd.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses and shares your information for targeted advertising, and to target ads for third-party advertisers.",
+   "quote": "We may also use your Information to provide and improve our advertising services, including how we target and measure our publishing of ads for third party advertisers.",
+   "optOut": "wbdprivacy.com/opt-out (Ad Choices)."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses coarse location from your IP address, and precise location only for limited services. The label lists approximate location as shared for advertising.",
+   "quote": "Location Information: coarse location (i.e., Information derived from device information associated with your IP address, city or country code, or address) or precise location for limited services and/or region-specific offerings."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "The policy says that in limited cases it may collect health, race, religion, sexual orientation or political affiliation. The label lists none.",
+   "quote": "Demographic Information: In limited cases, physical or mental health, race, or ethnicity, religious or philosophical beliefs, sex life, sexual orientation, or political affiliation."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information only as long as needed for the purpose, with no fixed periods stated.",
+   "quote": "We only keep Information for as long as we need it to fulfil the purpose we are using it for, as permitted by law.",
+   "optOut": "Email wbdprivacy@wbd.com or use wbdprivacy.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "WBD Ad Choices opt-out",
+    "url": "https://www.wbdprivacy.com/opt-out"
+   },
+   {
+    "label": "WBD Privacy Center",
+    "url": "https://www.wbdprivacy.com/"
+   }
+  ],
+  "email": [
+   "wbdprivacy@wbd.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}

@@ -1,0 +1,68 @@
+{
+ "packageName": "com.cbs.app",
+ "name": "Paramount+",
+ "developer": "Paramount",
+ "group": "Entertainment",
+ "color": "#0064FF",
+ "domain": "paramountplus.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Paramount Privacy Policy (last modified May 12, 2026)",
+   "url": "https://privacy.paramount.com/en/policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.cbs.app&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, user IDs, device IDs and app interactions for advertising, plus crash logs and in-app messages. Oddly, the same label also says no data is collected.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares your name, email and identifiers with other companies for advertising, per the label. The policy gives US residents the right to opt out of sale and sharing.",
+   "quote": "For additional information about the rights that may be available to you if you live in the United States, including the right to opt out of “sale”, “sharing for cross-contextual behavioral advertising”, and processing for targeted advertising, please see “Additional Information: US States”.",
+   "optOut": "privacy.paramount.com/donotsell (Your Privacy Choices)."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Paramount, its partners and other third parties use interest-based advertising.",
+   "quote": "We, our service providers, business partners, and other third parties may use interest-based advertising.",
+   "optOut": "privacy.paramount.com/donotsell (Your Privacy Choices)."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says precise location can be used to serve targeted advertising, but the label lists no location data at all. They don't agree.",
+   "quote": "We use sensitive personal information only when permitted by applicable laws (such as race/ethnicity, precise location information, and your account/password) – specifically, to provide you with the Paramount Services, to perform analytics on the Paramount Services, to serve you targeted advertising"
+  },
+  "content": {
+   "level": 1,
+   "reason": "The label lists in-app messages as shared, but no contacts or photos."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "The policy says it may use sensitive information such as race or ethnicity where the law permits. The label lists none."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information for the time reasonably needed, unless the law requires longer.",
+   "quote": "We will retain your personal information for the time period reasonably necessary to achieve the purposes described in this privacy policy, or any other notice provided at the time of collection unless a longer retention period is required or permitted by applicable law.",
+   "optOut": "privacy.paramount.com > Your Privacy Choices > request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Your Privacy Choices",
+    "url": "https://privacy.paramount.com/donotsell"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": []
+}

@@ -1,0 +1,74 @@
+{
+ "packageName": "tv.twitch.android.app",
+ "name": "Twitch",
+ "developer": "Twitch Interactive (Amazon)",
+ "group": "Entertainment",
+ "color": "#9146FF",
+ "domain": "twitch.tv",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Twitch Privacy Notice",
+   "url": "https://legal.twitch.com/legal/privacy-notice/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=tv.twitch.android.app&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate location, device IDs, email, user IDs and other actions for advertising, and messages for safety. Collects photos, videos, messages, purchase history and app activity.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Twitch says it isn't in the business of selling your information, but the label lists your location, email and identifiers as shared with others for advertising.",
+   "quote": "Twitch is not in the business of selling our users’ personal information to others.",
+   "optOut": "legal.twitch.com/legal/privacy-choices, or email privacy@twitch.tv."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Works with third-party ad networks to target ads to you on and off Twitch.",
+   "quote": "Twitch may also work with third-party ad networks, advertisers, and advertising analytics providers to target (and measure the performance of) ads to you both on and off the Twitch Services.",
+   "optOut": "legal.twitch.com/legal/privacy-choices > turn off personalized ads."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location, which the label lists as shared for advertising.",
+   "optOut": "Phone: Settings > Apps > Twitch > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Keeps your streams, videos, chat and whisper messages."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as needed or required by law, and may keep some after you close your account.",
+   "quote": "If you close your account, Twitch may retain certain information about you for the activities described in this Privacy Notice, or as permitted or required by applicable law.",
+   "optOut": "twitch.tv > Settings > Security and Privacy > Disable or delete account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses data to develop and deploy generative AI models (pointing to Amazon's disclosure). No opt-out is described.",
+   "quote": "This includes using data to develop or deploy our generative AI models and services."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Twitch Privacy Choices",
+    "url": "https://legal.twitch.com/legal/privacy-choices/"
+   }
+  ],
+  "email": [
+   "privacy@twitch.tv"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content",
+  "ai"
+ ]
+}

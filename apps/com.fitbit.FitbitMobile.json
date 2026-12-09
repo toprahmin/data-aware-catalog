@@ -1,0 +1,71 @@
+{
+ "packageName": "com.fitbit.FitbitMobile",
+ "name": "Fitbit (Google Health)",
+ "developer": "Google LLC",
+ "group": "Health and fitness",
+ "color": "#00B0B9",
+ "domain": "google.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Google Privacy Policy (effective November 30, 2026)",
+   "url": "https://policies.google.com/privacy?hl=en-US"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.fitbit.FitbitMobile&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies. Collects fitness info, optional health info, photos, voice recordings and precise location, plus name, email, purchase history and app interactions partly for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Google says it does not sell your personal information and does not \"share\" it as the California law defines it. The label lists no sharing with other companies.",
+   "quote": "Google does not sell your personal information."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "The label lists name, email address, purchase history and app interactions as used for advertising, within Google's own ad profile.",
+   "quote": "Depending on your settings, we may also show you personalized ads based on your interests, activity, or personalized content from Google services.",
+   "optOut": "Personalized ads based on your Google activity. Turn them off at myadcenter.google.com > Personalized ads > Off."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects approximate and, optionally, precise location (GPS for workouts).",
+   "optOut": "Phone: Settings > Apps > Fitbit > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only what you choose to add: optional photos, voice recordings, messages and contacts."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects fitness info, and health info if you choose to log it. The label says neither is shared with other companies."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Kept until you delete it from your Google Account. Google says some data is kept longer for security, fraud prevention or financial record-keeping.",
+   "quote": "And some data we retain for longer periods of time when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping.",
+   "optOut": "Fitbit app > Profile > Manage data and privacy > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Google's policy says it uses publicly available information to train its AI models. It doesn't say whether your own Fitbit content is used, and this grading didn't find a Fitbit-specific answer."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "My Ad Center",
+    "url": "https://myadcenter.google.com/"
+   },
+   {
+    "label": "Activity controls",
+    "url": "https://myactivity.google.com/activitycontrols"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

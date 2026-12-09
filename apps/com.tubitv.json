@@ -1,0 +1,72 @@
+{
+ "packageName": "com.tubitv",
+ "name": "Tubi",
+ "developer": "Tubi (Fox Corporation)",
+ "group": "Entertainment",
+ "color": "#7408FF",
+ "domain": "tubitv.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Tubi Privacy Policy (effective October 22, 2026)",
+   "url": "https://tubitv.com/static/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.tubitv&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app interactions, other actions, device IDs, email and user IDs for advertising. Collects viewing and search activity, device IDs and optional location, mostly for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The policy discloses categories of information \"sold\" or \"shared\" under California law, and the label lists identifiers and activity as shared for advertising.",
+   "quote": "This Section 9 provides details about the categories of Personal Information of California residents that we have collected, disclosed, or “sold” or “shared” during the last 12 months, as well as rights California residents have under California law.",
+   "optOut": "tubitv.com/privacy/opt-out, or email privacy@fox.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses information about you to personalize ads on Tubi and on other services, across your devices.",
+   "quote": "Company and our service providers may use information we collect from and about you as described in this Privacy Policy to deliver and measure relevant, more personalized ads to you when you use the Company Services or another service (on any of your devices).",
+   "optOut": "tubitv.com/privacy/opt-out; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "May collect precise location in certain circumstances. The label lists approximate location as optional and used for advertising.",
+   "quote": "In certain circumstances, we also may collect geolocation data (including your precise location).",
+   "optOut": "Phone: Settings > Apps > Tubi > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed, and may keep backups for some time after you cancel or ask for deletion.",
+   "quote": "We may also retain backup information related to your account on our servers for some time after cancellation or your request for deletion, for fraud detection or to comply with applicable law or our internal security or recordkeeping policies.",
+   "optOut": "tubitv.com/privacy/opt-out > request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Uses AI tools for support chatbots and ad targeting, but doesn't say whether your data trains AI models.",
+   "quote": "We may use artificial intelligence (AI) tools in connection with some of the Company Services, for example, to help provide customer support (e.g., chatbots) or to provide advertising and content that you may find more relevant and interesting."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Tubi privacy opt-out",
+    "url": "https://www.tubitv.com/privacy/opt-out"
+   }
+  ],
+  "email": [
+   "privacy@fox.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": []
+}

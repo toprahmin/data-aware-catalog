@@ -1,0 +1,74 @@
+{
+ "packageName": "com.booking",
+ "name": "Booking.com",
+ "developer": "Booking.com",
+ "group": "Maps and travel",
+ "color": "#003580",
+ "domain": "booking.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Booking.com Privacy Notice (updated November 2026)",
+   "url": "https://www.booking.com/content/privacy.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.booking&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs and name for advertising, and photos, videos, voice, calendar, files, address, phone, payment and financial info with others, for bookings. Collects app and search activity, email and account info.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it may \"share\" online identifiers and usage data under California law, and that some sharing may count as a sale.",
+   "quote": "We may “share” the following categories of Personal Information: online identifiers and usage data.",
+   "optOut": "Booking.com account > Settings > Privacy; or the 'Your rights' section of the privacy notice."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your data for targeted advertising, and the label lists device IDs and name as shared for advertising. You can ask it to stop.",
+   "quote": "You can ask us not to use your personal data for targeted advertising.",
+   "optOut": "Booking.com account > Settings > Privacy > turn off personalized ads and marketing."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses your current location only if you allow it; the label lists no location data.",
+   "quote": "you can decide to allow Booking.com to use your current location or grant us access to other details.",
+   "optOut": "Phone: Settings > Apps > Booking.com > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "The label lists photos, videos, voice recordings, calendar events and files as shared with other companies, such as the places you book."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Shares payment and financial info with partners to complete bookings, and may collect a selfie for verification and health or ID data for travel insurance."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps most data as long as necessary; customer service call recordings and assistant chats are kept 30 days by default.",
+   "quote": "it is kept for a limited amount of time (30 days by default).",
+   "optOut": "Booking.com account > Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses your personal data to develop its machine learning models and AI systems. You can object by contacting Booking.com where that use relies on legitimate interest.",
+   "quote": "We may use your personal data to develop and enhance our machine learning models and artificial intelligence systems.",
+   "optOut": "Contact Booking.com through the 'Your rights' section of the privacy notice to object."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Booking.com privacy notice",
+    "url": "https://www.booking.com/content/privacy.html"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content",
+  "sens"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "packageName": "com.kiloo.subwaysurf",
+ "name": "Subway Surfers",
+ "developer": "SYBO Games",
+ "group": "Games",
+ "color": "#F2B705",
+ "domain": "sybogames.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "SYBO Privacy Policy (last updated September 1, 2026)",
+   "url": "https://sybogames.com/privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.kiloo.subwaysurf&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares purchase history, approximate location, app interactions, other actions and user IDs for advertising, plus device IDs and diagnostics. Collects the same, mostly for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Discloses personal information to advertising networks for their own marketing, for users 16 and older who consent.",
+   "quote": "SYBO may disclose your personal information to advertising networks for the purpose of their direct marketing.",
+   "optOut": "Email privacy@sybogames.com; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shows targeted ads from third-party networks using your activity and identifiers, which you can opt out of with your phone's ad settings.",
+   "quote": "You can opt out of all third-party targeted advertisements.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID (or opt out of ads personalization)."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects city-level location only, unless you explicitly consent to more; the label lists approximate location as shared for advertising.",
+   "quote": "neither we nor our partners collect location information more granular than city level without your explicit consent."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as needed for the game and deletes it when there's no ongoing business reason.",
+   "quote": "When we no longer have ongoing legitimate business reason to process your personal information, we will delete your data.",
+   "optOut": "Email privacy@sybogames.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "SYBO privacy policy",
+    "url": "https://sybogames.com/privacy-policy/"
+   }
+  ],
+  "email": [
+   "privacy@sybogames.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}

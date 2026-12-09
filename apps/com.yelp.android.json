@@ -1,0 +1,73 @@
+{
+ "packageName": "com.yelp.android",
+ "name": "Yelp",
+ "developer": "Yelp Inc.",
+ "group": "Maps and travel",
+ "color": "#D32323",
+ "domain": "yelp.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Yelp Privacy Policy (last updated October 1, 2025)",
+   "url": "https://terms.yelp.com/privacy/en_us/20260101_en_us/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.yelp.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares email, user IDs, approximate and precise location, device IDs, app interactions and search history for advertising. Collects reviews, photos, messages, purchase history and account info, much of it for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Yelp says it doesn't sell your personal information, but the label lists your location, email and identifiers as shared with others for advertising.",
+   "quote": "Yelp does not sell your personal information and will not do so in the future without providing you with notice and an opportunity to opt-out of such sale as required by law.",
+   "optOut": "terms.yelp.com privacy policy > United States Residents: Your Privacy Rights; or email dataprotection@yelp.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Engages in targeted advertising as state laws define it, and uses cookies for interest-based ads.",
+   "quote": "Yelp may engage in “targeted advertising” as that term is defined by applicable law.",
+   "optOut": "Yelp app > More > Settings > Privacy Settings; or turn on Global Privacy Control in your browser."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location if you allow it, for features, personalization and ads; the label lists precise location as shared for advertising.",
+   "quote": "You may choose to allow Yelp to collect certain sensitive personal information, like precise geolocation, to enhance the Services, personalization, and ads.",
+   "optOut": "Phone: Settings > Apps > Yelp > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Keeps your reviews, photos, videos and messages with businesses, and may track whether you open or forward messages."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data, apart from payment info for orders."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "When you close your account, Yelp hides some posts but may keep information under its data retention policy.",
+   "quote": "When you close your account, we remove certain public posts from view and/or dissociate them from your account profile, but may retain information about you for the purposes authorized under this Privacy Policy and consistent with our data retention policy, unless prohibited by law.",
+   "optOut": "yelp.com > Account Settings > Close Account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy mentions AI chatbot messages but doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Yelp US privacy rights",
+    "url": "https://terms.yelp.com/privacy/en_us/20260101_en_us/#United-States-Residents-Your-Privacy-Rights"
+   }
+  ],
+  "email": [
+   "dataprotection@yelp.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content"
+ ]
+}

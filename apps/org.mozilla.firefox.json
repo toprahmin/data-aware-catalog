@@ -1,0 +1,69 @@
+{
+ "packageName": "org.mozilla.firefox",
+ "name": "Firefox",
+ "developer": "Mozilla",
+ "group": "Utilities",
+ "color": "#FF7139",
+ "domain": "mozilla.org",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Firefox Privacy Notice (effective May 4, 2026)",
+   "url": "https://www.mozilla.org/en-US/privacy/firefox/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=org.mozilla.firefox&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies. Optionally collects approximate location (for sponsored content), email and user IDs (for an account), device IDs, crash logs and app interactions.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Mozilla says it never sells what it knows about you, and the label lists no sharing.",
+   "quote": "What little we do know, we never sell."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Shows sponsored suggestions and New Tab ads. Mozilla says partners get only aggregated information, not which users saw them.",
+   "quote": "For sponsored suggestions, our partners may receive aggregated information about which of their suggestions are shown and clicked on, but not which users saw the suggestions or which keywords caused those suggestions to be served.",
+   "optOut": "Firefox > Settings > Home > turn off Sponsored shortcuts and Sponsored stories; Settings > Search > turn off sponsored suggestions."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Mozilla collects only approximate location. Precise location goes only to websites you allow, not to Mozilla.",
+   "quote": "If you choose to allow it, your precise location may also be processed for location-related functionality for websites like Google Maps; this data is only accessed from your device by the website(s) you choose to enable it for — it is not sent to Mozilla’s servers.",
+   "optOut": "Phone: Settings > Apps > Firefox > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Your bookmarks and history are synced only if you sign in and turn on sync."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Some data has short limits (DNS logs are deleted within 24 hours), but the notice gives no general period. You can ask Mozilla to delete your data.",
+   "quote": "System logs of your DNS requests are deleted from the service within 24 hours and are only used for the purpose of DNS resolution.",
+   "optOut": "Firefox > Settings > Privacy & Security > turn off Firefox Data Collection and Use; delete your Mozilla account at accounts.firefox.com."
+  },
+  "ai": {
+   "level": 1,
+   "reason": "Built-in AI features run on your device, and Mozilla says your content isn't used for training without your explicit consent.",
+   "quote": "These operate locally — web page content, PDFs, images and tab URLs stay on your device and are not sent to Mozilla’s servers or used for training purposes without your explicit consent."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Firefox privacy notice",
+    "url": "https://www.mozilla.org/en-US/privacy/firefox/"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

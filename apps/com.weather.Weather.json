@@ -1,0 +1,72 @@
+{
+ "packageName": "com.weather.Weather",
+ "name": "The Weather Channel",
+ "developer": "The Weather Company",
+ "group": "Utilities",
+ "color": "#1F4A9A",
+ "domain": "weather.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "The Weather Company Privacy Policy (last updated December 4, 2026)",
+   "url": "https://trust.weather.com/en-US/privacy/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.weather.Weather&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate location for advertising, and app interactions, search history, device IDs, precise location, name, email and user IDs for other purposes. Collects optional approximate and precise location for advertising and personalization.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists your approximate location as shared with other companies for advertising."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares your location with other companies for advertising, per the label.",
+   "optOut": "The Weather Channel app > Settings > Privacy Settings > turn off sale/sharing and targeted advertising."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Uses precise location for forecasts only with your consent, but the label lists precise location as shared with other companies.",
+   "quote": "For more precise forecasts, we may use your specific location (precise location), but only if you first give us consent for this Sensitive Personal Data.",
+   "optOut": "Phone: Settings > Apps > The Weather Channel > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": null,
+   "reason": "This grading couldn't read the retention section of the policy."
+  },
+  "ai": {
+   "level": null,
+   "reason": "This grading couldn't read the policy's AI section, so it doesn't know whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Managing your data rights",
+    "url": "https://support.weather.com/s/article/Managing-Your-Data-Rights"
+   },
+   {
+    "label": "Privacy permissions on Weather apps",
+    "url": "https://support.weather.com/s/article/Controlling-Your-Privacy-Permissions-on-Our-Websites-Apps"
+   }
+  ],
+  "email": [
+   "TWCoDSR@weather.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "sell"
+ ]
+}

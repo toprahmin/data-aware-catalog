@@ -1,0 +1,70 @@
+{
+ "packageName": "com.grubhub.android",
+ "name": "Grubhub",
+ "developer": "Grubhub",
+ "group": "Shopping",
+ "color": "#F63440",
+ "domain": "grubhub.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Grubhub Privacy Policy (effective January 5, 2026)",
+   "url": "https://www.grubhub.com/legal/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.grubhub.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares precise and approximate location, phone, device IDs, app activity, installed apps and purchase history for advertising. Collects orders, payment info, messages and optional photos and voice.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares internet usage information with ad networks for cross-context advertising, though it says it doesn't sell data for money.",
+   "quote": "We may share internet usage information with ad networks and other advertising partners",
+   "optOut": "grubhub.com/help/privacy/opt-out (Do Not Sell or Share My Personal Information)."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares your activity, installed apps and identifiers with ad networks for cross-context advertising.",
+   "optOut": "grubhub.com/help/privacy/opt-out; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location if you allow it, and the label lists precise location as shared with others, including for advertising.",
+   "quote": "We may also collect information about your precise location if you allow us to access your device’s location.",
+   "optOut": "Phone: Settings > Apps > Grubhub > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only optional photos, voice recordings and messages you add."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Records of over-the-counter health purchases (such as pregnancy tests) can count as health data; payment info is used for orders."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps identifiers while you have an account, plus any period needed for legal obligations.",
+   "quote": "Grubhub retains identifiers for as long as you have an account with Grubhub",
+   "optOut": "Email privacy@grubhub.com with the subject line \"Privacy Request\"."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Do Not Sell or Share My Personal Information",
+    "url": "https://www.grubhub.com/help/privacy/opt-out"
+   }
+  ],
+  "email": [
+   "privacy@grubhub.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": []
+}

@@ -1,0 +1,76 @@
+{
+ "packageName": "com.grindrapp.android",
+ "name": "Grindr",
+ "developer": "Grindr",
+ "group": "Social media",
+ "color": "#FFCC00",
+ "domain": "grindr.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Grindr Privacy Policy (last updated July 6, 2026)",
+   "url": "https://trust.grindr.com/en-US/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.grindrapp.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies, per the label. Collects precise location, device IDs, app interactions, email and purchase history for advertising, plus photos, messages and optional HIV status, race and sexual orientation.",
+ "grades": {
+  "sell": {
+   "level": null,
+   "reason": "The policy says Grindr may share personal information with advertising and marketing partners, but the label says nothing is shared. They don't agree.",
+   "quote": "We also may share your personal information with advertising and marketing partners",
+   "optOut": "Grindr website footer > Do Not Sell or Share My Personal Information; Grindr app > Settings > Consent Preference Center."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Serves ads to free users, including through third-party cookies, and the label lists location, identifiers and activity as used for advertising.",
+   "quote": "such as through third-party cookies for the purposes of serving ads to free users of the Services.",
+   "optOut": "Grindr app > Settings > Consent Preference Center; or email privacy@grindr.com."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects your precise location, which the label lists as used for advertising. You can hide your distance.",
+   "quote": "we may collect your location information, including your precise geolocation",
+   "optOut": "Phone: Settings > Apps > Grindr > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Keeps your photos, videos and messages."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "HIV and vaccination status, race and other sensitive details are optional profile fields; verification uses biometric data.",
+   "quote": "you may share or not share health information like HIV and vaccination status"
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Deletes most data within 28 days of profile deletion, but keeps device IDs and some logs for up to two years after.",
+   "quote": "for a period of up to two years following account deletion",
+   "optOut": "Grindr > Settings > Delete profile."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses your information, including sensitive information, to build and improve AI features. You can withdraw consent or object.",
+   "quote": "you can withdraw your consent for certain AI-related uses of your sensitive data",
+   "optOut": "Grindr app > Settings > Consent Preference Center; or email privacy@grindr.com."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Grindr privacy request form",
+    "url": "https://help.grindr.com/hc/en-us/requests/new?ticket_form_id=360006692913"
+   }
+  ],
+  "email": [
+   "privacy@grindr.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content"
+ ]
+}

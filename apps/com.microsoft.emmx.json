@@ -1,0 +1,74 @@
+{
+ "packageName": "com.microsoft.emmx",
+ "name": "Microsoft Edge",
+ "developer": "Microsoft Corporation",
+ "group": "Utilities",
+ "color": "#0C59A4",
+ "domain": "microsoft.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Microsoft Privacy Statement (last updated November 2026)",
+   "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.microsoft.emmx&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate and precise location for app features, and user IDs for analytics. Collects optional browsing history, payment info, contacts, files and voice, plus user IDs and other info for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The label lists location and user IDs as shared, for app features and analytics, not advertising."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "The label lists user IDs and other info as used for advertising, and Microsoft shows personalized ads you can turn off.",
+   "quote": "To opt out of receiving personalized advertising from Microsoft (including Xandr) visit our Personalized ads and offers page.",
+   "optOut": "account.microsoft.com/privacy/ad-settings > turn off Personalized ads."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "The label lists approximate and precise location as shared with other companies, for app features.",
+   "optOut": "Phone: Settings > Apps > Edge > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Can sync your browsing history, files, photos and contacts to your Microsoft account if you turn on sync."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Payment info only if you save cards for autofill."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Microsoft keeps personal data as long as needed to provide its products and for other business and legal purposes, with no fixed periods stated.",
+   "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request.",
+   "optOut": "account.microsoft.com/privacy > clear activity data, or close your Microsoft account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Microsoft says it may use your data to develop and train its AI models. The privacy statement doesn't describe a way to opt out for Edge.",
+   "quote": "As part of our efforts to improve and develop our products, we may use your data to develop and train our AI models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Microsoft privacy dashboard",
+    "url": "https://account.microsoft.com/privacy"
+   },
+   {
+    "label": "Microsoft ad settings",
+    "url": "https://account.microsoft.com/privacy/ad-settings"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content",
+  "ai"
+ ]
+}

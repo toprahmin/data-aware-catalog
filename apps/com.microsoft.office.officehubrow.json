@@ -1,0 +1,76 @@
+{
+ "packageName": "com.microsoft.office.officehubrow",
+ "name": "Microsoft 365 Copilot",
+ "developer": "Microsoft Corporation",
+ "group": "Work and productivity",
+ "color": "#D83B01",
+ "domain": "microsoft.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Microsoft Privacy Statement (last updated November 2026)",
+   "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.microsoft.office.officehubrow&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, user IDs, approximate location, app interactions and other actions for advertising. Collects files, photos, videos, voice, purchase history and search history.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists device IDs, user IDs, approximate location and app activity as shared with other companies for advertising.",
+   "quote": "You can also see our third party ad partners and opt out of data sharing for personalized ads at our Third-party ad settings page.",
+   "optOut": "account.microsoft.com/privacy/ad-settings > Third-party ad settings."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares your identifiers and app activity with others for advertising, per the label. Microsoft offers an opt-out.",
+   "quote": "To opt out of receiving personalized advertising from Microsoft (including Xandr) visit our Personalized ads and offers page.",
+   "optOut": "account.microsoft.com/privacy/ad-settings > turn off Personalized ads."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location only, though the label says it's shared for advertising.",
+   "optOut": "Phone: Settings > Apps > Microsoft 365 Copilot > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your files and documents, and can access photos, videos and voice recordings."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Microsoft keeps personal data as long as needed to provide its products and for other business and legal purposes, with no fixed periods stated.",
+   "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request.",
+   "optOut": "account.microsoft.com/privacy > clear activity data, or close your Microsoft account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Microsoft says it may use your data to develop and train its AI models. The privacy statement doesn't describe a way to opt out for Microsoft 365 Copilot.",
+   "quote": "As part of our efforts to improve and develop our products, we may use your data to develop and train our AI models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Microsoft privacy dashboard",
+    "url": "https://account.microsoft.com/privacy"
+   },
+   {
+    "label": "Microsoft ad settings",
+    "url": "https://account.microsoft.com/privacy/ad-settings"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content",
+  "ai"
+ ]
+}

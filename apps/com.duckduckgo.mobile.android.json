@@ -1,0 +1,66 @@
+{
+ "packageName": "com.duckduckgo.mobile.android",
+ "name": "DuckDuckGo",
+ "developer": "DuckDuckGo",
+ "group": "Utilities",
+ "color": "#DE5833",
+ "domain": "duckduckgo.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "DuckDuckGo Privacy Policy (last updated June 3, 2026)",
+   "url": "https://duckduckgo.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.duckduckgo.mobile.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies. Collects app interactions, crash logs and diagnostics, and an optional email address.",
+ "grades": {
+  "sell": {
+   "level": 0,
+   "reason": "Doesn't sell your personal information, and the label lists no sharing.",
+   "quote": "We do not sell your personal information."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Shows search ads based on what you search for, not on a profile of you.",
+   "quote": "We make money through private search ads."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "For local results it sends a random nearby location instead of your precise one, and doesn't log it.",
+   "quote": "For local search results in particular, we've further engineered a solution to shield your precise location from us and our content providers that sends us a random location nearish to you, which we also never log to disk."
+  },
+  "content": {
+   "level": 0,
+   "reason": "The label lists no contacts, photos or messages."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "Doesn't save your searches, Duck.ai chats or browsing history.",
+   "quote": "We don’t save or share your search, chat, or browsing history when you search on DuckDuckGo, chat on Duck.ai, or use our apps and extensions."
+  },
+  "ai": {
+   "level": 0,
+   "reason": "Duck.ai chats aren't saved or shared, so they can't feed AI training by DuckDuckGo.",
+   "quote": "We don’t save or share your search, chat, or browsing history when you search on DuckDuckGo, chat on Duck.ai, or use our apps and extensions."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "DuckDuckGo privacy policy",
+    "url": "https://duckduckgo.com/privacy"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

@@ -1,0 +1,75 @@
+{
+ "packageName": "com.indeed.android.jobsearch",
+ "name": "Indeed",
+ "developer": "Indeed",
+ "group": "Work and productivity",
+ "color": "#2164F3",
+ "domain": "indeed.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Indeed Privacy Policy (last updated November 16, 2026)",
+   "url": "https://hrtechprivacy.com/brands/indeed#privacypolicy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.indeed.android.jobsearch&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies, per the label. Collects resumes and files, messages, emails, web browsing and search history, account info, and device IDs and approximate location for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The label lists no sharing with other companies. Indeed lets you object to your data being sent to third parties other than its service providers.",
+   "quote": "You also have the right to object or opt out of your personal data being sent to a third party.",
+   "optOut": "Email privacy-dept@indeed.com from your account email address."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "The label lists device IDs and approximate location as used for advertising and personalization.",
+   "optOut": "hrtechprivacy.com/ad-choices."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Precise location is collected but not stored against your account; the label lists approximate location.",
+   "quote": "“precise” location data is collected but not stored against your account.",
+   "optOut": "Phone: Settings > Apps > Indeed > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Keeps your resume, files, and messages with employers."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Demographic data only in limited cases and with your consent. Indeed says it doesn't collect biometric data.",
+   "quote": "Indeed does not collect or receive your biometric data or identifiers."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps most data for the life of your account, messages for 10 years and mock interview data for 2 years.",
+   "quote": "we retain such data until it is no longer necessary to fulfill the purpose it is being used for.",
+   "optOut": "Indeed > Settings > Account > Close my account."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses personal data to develop and train statistical models, including AI. You can object where it relies on legitimate interests.",
+   "quote": "we use personal data to develop, train, build and use statistical models, including artificial intelligence",
+   "optOut": "Email privacy-dept@indeed.com to object."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Indeed Ad Choices",
+    "url": "https://hrtechprivacy.com/ad-choices"
+   }
+  ],
+  "email": [
+   "privacy-dept@indeed.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ]
+}

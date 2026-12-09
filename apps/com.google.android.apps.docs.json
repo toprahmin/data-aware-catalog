@@ -1,0 +1,71 @@
+{
+ "packageName": "com.google.android.apps.docs",
+ "name": "Google Drive",
+ "developer": "Google LLC",
+ "group": "Work and productivity",
+ "color": "#1FA463",
+ "domain": "google.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Google Privacy Policy (effective November 30, 2026)",
+   "url": "https://policies.google.com/privacy?hl=en-US"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.docs&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies. Collects files, photos, contacts, messages, account info and approximate location, with no advertising purposes listed.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Google says it does not sell your personal information and does not \"share\" it as the California law defines it. The label lists no sharing with other companies.",
+   "quote": "Google does not sell your personal information."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "Drive shows no ads, and the label lists no advertising purpose for any data."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "The label lists only approximate location, for app functionality and analytics.",
+   "optOut": "Phone: Settings > Apps > Drive > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores the files, photos, videos and audio you upload, and can collect contacts and messages."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data, apart from purchase history."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Kept until you delete it from your Google Account. Google says some data is kept longer for security, fraud prevention or financial record-keeping.",
+   "quote": "And some data we retain for longer periods of time when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping.",
+   "optOut": "drive.google.com > Trash > Empty trash; myaccount.google.com > Data & privacy > Delete a Google service."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Google's policy says it uses publicly available information to train its AI models. It doesn't say whether your own Drive content is used, and this grading didn't find a Drive-specific answer."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Activity controls",
+    "url": "https://myactivity.google.com/activitycontrols"
+   },
+   {
+    "label": "My Ad Center",
+    "url": "https://myadcenter.google.com/"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ]
+}

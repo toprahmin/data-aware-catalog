@@ -1,0 +1,73 @@
+{
+ "packageName": "com.costco.app.android",
+ "name": "Costco",
+ "developer": "Costco Wholesale",
+ "group": "Shopping",
+ "color": "#E31837",
+ "domain": "costco.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Costco Privacy Policy (last updated October 22, 2026)",
+   "url": "https://www.costco.com/f/-/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.costco.app.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app interactions for advertising and other content you add. Collects web browsing history, app activity, emails and in-app messages, partly for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Discloses information to advertisers, social media platforms and ad-tech companies for targeted advertising, and the label lists app interactions as shared for advertising.",
+   "quote": "This includes advertisers, publishers, social media platforms, advertising technology providers, and measurement and analytics vendors that help us serve and measure the effectiveness of our targeted advertising and other marketing promtions.",
+   "optOut": "costco.com/f/-/privacy-policy#privacy-choices (Your Privacy Choices)."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses targeted advertising through ad-tech and social media partners, and collects web browsing history for advertising per the label.",
+   "optOut": "costco.com > Your Privacy Choices; or email Costcoprivacy@costco.com."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says Costco collects precise location when you allow it, but the app's label lists no location data. They don't agree.",
+   "quote": "Precise geolocation when you choose to provide our Online Services with access to this information, connect to the Wi-Fi in our warehouse, or otherwise choose to connect to a location-based feature we offer."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Collects emails and optional in-app messages, but not your contacts or photos."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "May capture facial images to verify your identity against your ID for memberships or restricted purchases.",
+   "quote": "Biometrics when you establish or access your membership, or purchase restricted products such as alcohol, facial images and telemetry may be captured and compared to images of your identification documents (such as a driver’s license) in order to verify your identity."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information for varying periods based on business and legal needs, with no fixed periods stated.",
+   "quote": "We retain personal information to support our business operations, meet legal and regulatory obligations, and provide products and services.",
+   "optOut": "Email Costcoprivacy@costco.com to request deletion."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses personal information to train AI tools and large language models. No opt-out is described.",
+   "quote": "To improve our products, develop, test, and enhance our systems, processes, products or features, and conduct research, including training Artificial Intelligence tools and Large Language Models used to support our business operations."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Your Privacy Choices",
+    "url": "https://www.costco.com/f/-/privacy-policy#privacy-choices"
+   }
+  ],
+  "email": [
+   "Costcoprivacy@costco.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

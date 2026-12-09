@@ -1,0 +1,73 @@
+{
+ "packageName": "com.strava",
+ "name": "Strava",
+ "developer": "Strava, Inc.",
+ "group": "Health and fitness",
+ "color": "#FC4C02",
+ "domain": "strava.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Strava Privacy Policy (effective January 1, 2026)",
+   "url": "https://www.strava.com/legal/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.strava&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, crash logs and diagnostics. Collects GPS activities, optional health and fitness info, photos and contacts, plus email, user IDs, purchases and activity partly for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares personal information for third-party targeted advertising unless you opt out.",
+   "quote": "You can opt out of us sharing your personal information for third-party targeted advertising",
+   "optOut": "Strava app > Settings > Privacy Controls > Personal Information Sharing; or the 'Do Not Share My Personal Information' link on strava.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "The label lists email, user IDs, activity, purchase history and fitness info as used for advertising, and Strava shares data for third-party targeted ads.",
+   "optOut": "Strava app > Settings > Privacy Controls > Personal Information Sharing > off."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Tracks your precise GPS location for activities, and your routes can be visible to other users or the public depending on your privacy controls.",
+   "quote": "For our core features to function (e.g., GPS activity tracking, routes, segments), you must grant us permission through your device to track your device's precise location.",
+   "optOut": "Strava app > Settings > Privacy Controls > set Activities and Map Visibility to Followers or Only You, and hide start/end points."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only photos you add to activities, and contacts if you choose to find friends."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Health data such as heart rate only if you provide it; Strava says data from connected devices isn't sold or used for advertising.",
+   "quote": "Activity Data can also include health data, such as heart rate, if you choose to provide it."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed; deletion after you close your account can take up to 45 days.",
+   "quote": "We retain information as long as needed to provide the Services, subject to our legal obligations.",
+   "optOut": "strava.com > Settings > My Account > Delete Your Account."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses your information to improve its AI features, and lets you choose whether to contribute to AI development.",
+   "quote": "We use information to enhance the quality, reliability, and/or accuracy of our AI Features.",
+   "optOut": "Strava app > Settings > Privacy Controls > turn off contributing to AI feature development."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Strava privacy policy",
+    "url": "https://www.strava.com/legal/privacy"
+   }
+  ],
+  "email": [
+   "DPO@strava.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": []
+}

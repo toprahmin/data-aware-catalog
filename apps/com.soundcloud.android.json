@@ -1,0 +1,69 @@
+{
+ "packageName": "com.soundcloud.android",
+ "name": "SoundCloud",
+ "developer": "SoundCloud",
+ "group": "Entertainment",
+ "color": "#FF5500",
+ "domain": "soundcloud.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "SoundCloud Privacy Policy",
+   "url": "https://soundcloud.com/pages/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.soundcloud.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app interactions, device IDs and other info for advertising, and payment info for payments. Collects app interactions, search history, content and device IDs, partly for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Discloses personal information to third parties to advertise to you on other sites and services, which state laws can treat as selling or sharing.",
+   "quote": "We disclose the following categories of personal information to third parties for the purpose of advertising to you on non-affiliated sites and services and to inform the ads we show you on our Platform",
+   "optOut": "Email dataprotection@soundcloud.com to opt out; SoundCloud > Settings > Privacy."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Links your app activity with data from other companies' apps and sites for targeted advertising, per the policy and label.",
+   "quote": "Tracking refers to the act of linking user or device data collected from our app with user or device data collected from other companies’ apps, websites, or offline properties for targeted advertising or advertising measurement purposes.",
+   "optOut": "SoundCloud app > Settings > Privacy > turn off personalized advertising; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "The label lists no location data; the policy mentions your IP address."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps the tracks, comments and messages you choose to post."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Says it doesn't use sensitive personal information to infer things about you; the label lists none."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps data while your account is open and then for 3 years after the end of the year your contract ends, for legal reasons.",
+   "quote": "We may need to retain some of your personal data even after you have closed your account if reasonably necessary to comply with our legal obligations (e.g. under applicable tax or commercial law or to prevent fraud and abuse and maintain and enhance security).",
+   "optOut": "soundcloud.com > Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy only mentions AI tools for customer support chats. It doesn't say whether your tracks or activity are used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "SoundCloud privacy policy",
+    "url": "https://soundcloud.com/pages/privacy"
+   }
+  ],
+  "email": [
+   "dataprotection@soundcloud.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}

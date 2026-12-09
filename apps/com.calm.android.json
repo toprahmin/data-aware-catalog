@@ -1,0 +1,68 @@
+{
+ "packageName": "com.calm.android",
+ "name": "Calm",
+ "developer": "Calm.com, Inc.",
+ "group": "Health and fitness",
+ "color": "#2D7FC1",
+ "domain": "calm.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Calm Privacy Policy (last updated October 13, 2026)",
+   "url": "https://www.calm.com/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.calm.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app interactions, device IDs, purchase history, email and user IDs for advertising. Collects fitness info, app activity, approximate location and account info.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists your activity, purchases, email and identifiers as shared with others for advertising. Calm lets you opt out of related \"sales\" and \"sharing\".",
+   "optOut": "calm.com/optout."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Turns your email or phone number into an identifier to show you ads on other platforms.",
+   "quote": "Some of our advertising partners enable us to convert your email address or phone number into an identifier to show ads that are more relevant to you on other platforms.",
+   "optOut": "calm.com/optout; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location only.",
+   "optOut": "Phone: Settings > Apps > Calm > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only journal entries, check-ins and feedback you choose to add."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects fitness info, and may infer health-related traits from how you say you feel, only for the purpose you gave it.",
+   "quote": "Some users also provide information about how they are feeling in connection with providing feedback or other messages to us; we may infer health-related characteristics from this information but will only process it consistent with the purpose for which it was provided."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps personal data no longer than necessary, unless the law requires longer.",
+   "quote": "We retain personal data for no longer than is necessary for the purposes for which it is processed, unless applicable law requires storage for a longer period of time.",
+   "optOut": "Calm app > Profile > Settings > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Calm opt-out",
+    "url": "https://calm.com/optout"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

@@ -1,0 +1,71 @@
+{
+ "packageName": "com.contextlogic.wish",
+ "name": "Wish",
+ "developer": "ContextLogic",
+ "group": "Shopping",
+ "color": "#2FB7EC",
+ "domain": "wish.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Wish Privacy Policy (last updated Aug 5, 2024)",
+   "url": "https://www.wish.com/privacy_policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.contextlogic.wish&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, email and phone number for advertising. Collects payment info, purchase history, address, precise location, search history and app activity, partly for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares your data with advertising partners such as Facebook and Google to advertise to you, and offers a 'Do Not Sell' link.",
+   "quote": "With our online advertising partners, such as Facebook and Google, for the purpose of advertising to you.",
+   "optOut": "Wish's 'Do Not Sell My Personal Information' form (linked in its privacy policy), or email DPO@wish.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your email, phone, identifiers and activity to target ads, including through Facebook and Google.",
+   "quote": "You may have the right to opt out of the sharing of your personal data or to targeted advertising generally.",
+   "optOut": "wish.com/privacy_policy > Your Rights to Opt-out of Advertising."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects general location, and precise GPS location if you allow it.",
+   "quote": "Location information such as general location and, if you provide permission, precise GPS location.",
+   "optOut": "Phone: Settings > Apps > Wish > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only reviews and photos you choose to post."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Payment info only to process your orders."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as reasonably necessary for business purposes or as the law requires.",
+   "quote": "We specify the retention periods for your personal data in our data retention policy.",
+   "optOut": "Wish app > Settings > Account Settings > Deactivate account; or email DPO@wish.com."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Your privacy rights (Wish)",
+    "url": "https://www.wish.com/privacy_policy#section-15"
+   }
+  ],
+  "email": [
+   "DPO@wish.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": []
+}

@@ -1,0 +1,76 @@
+{
+ "packageName": "com.expedia.bookings",
+ "name": "Expedia",
+ "developer": "Expedia Group",
+ "group": "Maps and travel",
+ "color": "#191E3B",
+ "domain": "expedia.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Expedia Privacy Statement (last updated 11-03-2026)",
+   "url": "https://www.expedia.com/p/info-other/privacy-policy.htm"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.expedia.bookings&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares emails, search history and device IDs for advertising. Collects emails, browsing and search history, payment info, account info and optional location, photos and calendar, much of it for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares personal data with advertising partners, which Expedia says may count as \"sharing\" under California law.",
+   "quote": "This may be considered to be \"sharing\" of data under California law.",
+   "optOut": "expedia.com/helpcenter/privacyrequest (Privacy Request Form)."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Gives personal data to advertising partners for ad targeting; the label lists emails, search history and device IDs as shared for advertising.",
+   "optOut": "expedia.com/helpcenter/privacyrequest > opt out of sharing; Expedia account > Settings > Communications."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects your exact, real-time location with your consent; the label lists approximate location as used for advertising.",
+   "quote": "exact, real-time location (with your consent)",
+   "optOut": "Phone: Settings > Apps > Expedia > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Collects emails (the label lists them as used for advertising) and optional photos, videos and calendar events."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Uses sensitive data, such as health or accessibility info, only for the purpose it was collected.",
+   "quote": "We will only use your sensitive personal data for the purposes for which it was collected."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as relevant to its purposes, or longer where the law requires or permits.",
+   "quote": "for as long as it may be relevant to fulfill the purposes set forth in this Privacy Statement",
+   "optOut": "expedia.com/helpcenter/privacyrequest > Delete my data."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Uses AI and machine learning for pricing, fraud detection, chatbots and recommendations, but doesn't say whether your data trains models.",
+   "quote": "We use artificial intelligence (AI) and machine learning (ML) for various purposes."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Expedia Privacy Request Form",
+    "url": "https://www.expedia.com/helpcenter/privacyrequest"
+   },
+   {
+    "label": "Expedia Group privacy rights",
+    "url": "https://legal.expediagroup.com/privacy/privacy-rights"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "packageName": "com.thehomedepot",
+ "name": "The Home Depot",
+ "developer": "The Home Depot",
+ "group": "Shopping",
+ "color": "#F96302",
+ "domain": "homedepot.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "The Home Depot Privacy and Security Statement (revised December 29, 2025)",
+   "url": "https://www.homedepot.com/privacy/privacy-and-security-statement"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.thehomedepot&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, search history, user IDs and other info for advertising, plus location, photos, voice, payment and purchase info for app features. Collects account, purchase and location data.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Discloses device identifiers and browsing data to advertising partners and says it may be paid for this information.",
+   "quote": "We may be compensated for this information.",
+   "optOut": "homedepot.com/privacy/Exercise-My-Privacy-Rights (Do Not Sell or Share My Personal Information)."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "The label lists device IDs, search history, user IDs and other info as shared with others for advertising.",
+   "optOut": "homedepot.com/privacy/Exercise-My-Privacy-Rights; youradchoices.com/control."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "The label lists approximate and precise location as shared with other companies, for app features and personalization.",
+   "optOut": "Phone: Settings > Apps > The Home Depot > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only photos and voice recordings you choose to add (for example, image or voice search)."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Holds payment and financial account info for purchases. The statement also lists facial recognition from cameras at select stores, for fraud prevention."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as reasonably necessary, with no fixed periods.",
+   "quote": "We retain the personal information we collect for as long as reasonably necessary to fulfill the purposes described above",
+   "optOut": "homedepot.com/privacy/Exercise-My-Privacy-Rights > request deletion; or call 1-800-394-1326."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The statement doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Do Not Sell or Share My Personal Information",
+    "url": "https://www.homedepot.com/privacy/Exercise-My-Privacy-Rights"
+   }
+  ],
+  "email": [
+   "privacy@homedepot.com"
+  ],
+  "gpc": true,
+  "phone": "1-800-394-1326"
+ },
+ "noOptOut": []
+}

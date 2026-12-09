@@ -1,0 +1,77 @@
+{
+ "packageName": "com.creditkarma.mobile",
+ "name": "Credit Karma",
+ "developer": "Intuit",
+ "group": "Banking and finance",
+ "color": "#00A6A0",
+ "domain": "creditkarma.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Intuit Global Privacy Statement, which covers Credit Karma (last updated March 9, 2026)",
+   "url": "https://www.intuit.com/privacy/statement/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.creditkarma.mobile&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, email and user IDs for advertising, and name, address, phone and other info for other purposes. Collects credit score and other financial info, name, address and user IDs for advertising and personalization.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Intuit says it doesn't sell data under the CCPA but does \"share\" it, which you can opt out of.",
+   "quote": "You can opt-out of the “sharing” of your Personal Information by visiting the “Your California Privacy Rights” link",
+   "optOut": "intuit.com/privacy/protect-your-privacy (Intuit Privacy Center); or email CCPArequests@creditkarma.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "The label lists your credit score, financial info, name, email and identifiers as used for advertising and personalization.",
+   "quote": "You may opt-out of tracking for targeted advertising by visiting the “Manage Cookies” or “Privacy Settings” link",
+   "optOut": "Credit Karma app > Profile & Settings > Privacy Settings; aboutads.info/choices."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Some features collect precise location if you allow it.",
+   "quote": "Certain features in the Intuit Platform may collect your precise location information",
+   "optOut": "Phone: Settings > Apps > Credit Karma > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only voice recordings or content you choose to add."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects your credit reports and financial details, uses them for personalized offers, and may share personal information with credit bureaus and partners for financial products.",
+   "quote": "In connection with our financial products, we may share personal information with collection agencies, credit bureaus"
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps personal information as long as needed for its retention requirements, with no fixed periods.",
+   "quote": "we retain your personal information as long as it is necessary to comply with our data retention requirements",
+   "optOut": "intuit.com/privacy/protect-your-privacy > request deletion; or call 1 (877) 261-6470."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses data to train its AI and machine learning models. No general opt-out is described.",
+   "quote": "by training our artificial intelligence models and other machine learning models"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Intuit Privacy Center",
+    "url": "https://www.intuit.com/privacy/protect-your-privacy/"
+   }
+  ],
+  "email": [
+   "CCPArequests@creditkarma.com"
+  ],
+  "gpc": false,
+  "phone": "1 (877) 261-6470"
+ },
+ "noOptOut": [
+  "sens",
+  "ai"
+ ]
+}

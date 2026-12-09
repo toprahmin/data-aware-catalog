@@ -1,0 +1,71 @@
+{
+ "packageName": "com.chickfila.cfaflagship",
+ "name": "Chick-fil-A",
+ "developer": "Chick-fil-A",
+ "group": "Shopping",
+ "color": "#E51636",
+ "domain": "chick-fil-a.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Chick-fil-A Privacy Policy (effective June 12, 2026)",
+   "url": "https://www.chick-fil-a.com/legal/privacy/chick-fil-a-privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.chickfila.cfaflagship&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies, per the label. Collects name, email, user IDs, purchase history and optional precise location, partly for advertising, plus payment info and phone.",
+ "grades": {
+  "sell": {
+   "level": null,
+   "reason": "The policy says Chick-fil-A doesn't sell your information but may share it for targeted advertising. The app's label says nothing is shared. They don't agree.",
+   "quote": "However, we do not sell your personal information to third parties for their marketing purposes.",
+   "optOut": "Chick-fil-A website footer > Do not sell or share my personal information; or turn on Global Privacy Control."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Processes and shares information for targeted advertising, and the label lists email, user IDs, purchase history and location as used for advertising.",
+   "quote": "We may process and share this information for targeted advertising.",
+   "optOut": "Chick-fil-A website footer > Cookie Preference Center; or email privacy@chick-fil-a.com."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Optionally collects precise location (for example, to find nearby restaurants), which the label says is used for advertising.",
+   "optOut": "Phone: Settings > Apps > Chick-fil-A > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Health information only if you include it in a support request; payment info for orders.",
+   "quote": "You may provide certain health-related data when submitting a customer support request or complaint to us related to your health."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information for the time needed for its purposes, with no fixed periods stated.",
+   "quote": "We retain personal information for the length of time needed to carry out the processing purposes described in the Privacy Policy.",
+   "optOut": "Chick-fil-A app > Account > Delete account; or email privacy@chick-fil-a.com."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Chick-fil-A privacy policy",
+    "url": "https://www.chick-fil-a.com/legal/privacy/chick-fil-a-privacy-policy"
+   }
+  ],
+  "email": [
+   "privacy@chick-fil-a.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": []
+}

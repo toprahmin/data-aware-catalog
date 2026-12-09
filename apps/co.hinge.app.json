@@ -1,0 +1,74 @@
+{
+ "packageName": "co.hinge.app",
+ "name": "Hinge",
+ "developer": "Hinge (Match Group)",
+ "group": "Social media",
+ "color": "#1A1A1A",
+ "domain": "hinge.co",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Hinge Privacy Policy (applies from November 24, 2025)",
+   "url": "https://hinge.co/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=co.hinge.app&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app interactions and device IDs for advertising, and photos, approximate location, name, email, user IDs and phone for app features. Collects optional sexual orientation, race, religion and political beliefs.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says its ad practices may count as targeted advertising, sharing or selling under state laws.",
+   "quote": "may constitute “targeted advertising,” “sharing,” or “selling” under applicable laws",
+   "optOut": "Hinge > Settings > Your Privacy Choices > turn off Sale or Sharing of Personal Information."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares your app activity and device IDs for advertising, per the label.",
+   "quote": "To opt out, please visit the “Your Privacy Choices” link in the footer of our website and in the Settings menu of the app",
+   "optOut": "Hinge > Settings > Your Privacy Choices."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects latitude and longitude if you allow it; the label lists approximate location as shared for app features.",
+   "quote": "If you give us permission, we collect your geolocation (latitude and longitude) from your device.",
+   "optOut": "Phone: Settings > Apps > Hinge > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Keeps your photos, videos, voice prompts and messages."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Sexual orientation, race, religion and health details are optional profile fields; face data for verification is deleted within 30 days.",
+   "quote": "Face Data (if provided) is deleted within 30 days"
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps transaction data for 10 years and customer care messages for 5 years. Closes your account after two years of inactivity.",
+   "quote": "we keep transaction data for 10 years to comply with tax and accounting legal requirements",
+   "optOut": "Hinge > Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses your data to develop new features, including through machine learning. No opt-out is described.",
+   "quote": "Developing and improving new features and services, including through machine learning and other technologies"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Hinge privacy policy",
+    "url": "https://hinge.co/privacy"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content",
+  "ai"
+ ]
+}

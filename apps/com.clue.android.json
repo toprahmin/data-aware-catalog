@@ -1,0 +1,75 @@
+{
+ "packageName": "com.clue.android",
+ "name": "Clue",
+ "developer": "BioWink GmbH",
+ "group": "Health and fitness",
+ "color": "#FF5A5F",
+ "domain": "helloclue.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Clue Privacy Policy (last updated September 29, 2026)",
+   "url": "https://helloclue.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.clue.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares email and device IDs for advertising, and name, crash logs and health info for other purposes. Collects cycle and health data you track, fitness info, app interactions and account info.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares a small amount of technical data with advertising networks; the label lists email and device IDs as shared for advertising.",
+   "quote": "We do share a minimal amount of technical data with advertising networks",
+   "optOut": "Clue app > Settings > Privacy > turn off ad-related processing."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Uses limited technical data with ad networks, based on your consent, which you can turn off in settings.",
+   "quote": "You can toggle this off at any time.",
+   "optOut": "Clue app > Settings > Privacy > toggle off."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Doesn't collect precise location; uses your IP address for approximate location.",
+   "quote": "We do not collect your precise location.",
+   "optOut": "Phone: Settings > Apps > Clue > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only what you track or add in the app."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects the cycle and health data you track. The label lists health info as shared; Clue says it's never shared with advertisers, and goes to researchers only de-identified and only if you opt in.",
+   "quote": "the sensitive health data you track in the Clue app is never shared with or sold to advertisers",
+   "optOut": "Clue app > Settings > Privacy > keep research sharing off."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "Deletes data when no longer needed, and within 1 month if you ask.",
+   "quote": "Your data will be deleted within 1 month.",
+   "optOut": "Clue app > Settings > Privacy > Delete my data."
+  },
+  "ai": {
+   "level": 1,
+   "reason": "AI features run on Clue's own model, and interactions may improve predictions only with your consent, which you can withdraw.",
+   "quote": "I can withdraw my consent at any time in my privacy settings.",
+   "optOut": "Clue app > Settings > Privacy > turn off AI features."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Clue privacy policy",
+    "url": "https://helloclue.com/privacy"
+   }
+  ],
+  "email": [
+   "trust@helloclue.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}

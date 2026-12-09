@@ -1,0 +1,71 @@
+{
+ "packageName": "com.coinbase.android",
+ "name": "Coinbase",
+ "developer": "Coinbase",
+ "group": "Banking and finance",
+ "color": "#0052FF",
+ "domain": "coinbase.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Coinbase Global Privacy Policy (last updated March 26, 2024)",
+   "url": "https://www.coinbase.com/legal/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.coinbase.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies, per the label. Collects payment info, purchase history, app interactions, name, email, approximate location and other account info, partly for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The label lists no sharing. The policy says data goes to other Coinbase companies, trusted third parties and service providers.",
+   "quote": "We share your information with other Coinbase companies, as well as trusted third parties and service providers."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "The label lists purchase history, app interactions, name, email and approximate location as used for advertising.",
+   "optOut": "Coinbase > Settings > Privacy > turn off personalized advertising and marketing."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location, which the label lists as used for advertising.",
+   "optOut": "Phone: Settings > Apps > Coinbase > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only photos you add, such as for ID verification."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Third-party identity verification providers collect and keep your biometric information, and Coinbase holds your financial and payment details.",
+   "quote": "Our third-party electronic identity verification providers collect and retain biometric information"
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as needed for its services and legal obligations, such as anti-money-laundering rules.",
+   "quote": "We retain your information as needed to provide our Services, comply with legal obligations",
+   "optOut": "Coinbase > Settings > Privacy Rights Dashboard > Delete account; or email dpo@coinbase.com."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Coinbase privacy policy",
+    "url": "https://www.coinbase.com/legal/privacy"
+   }
+  ],
+  "email": [
+   "dpo@coinbase.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sens"
+ ]
+}

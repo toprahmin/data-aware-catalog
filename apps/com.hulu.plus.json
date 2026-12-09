@@ -1,0 +1,74 @@
+{
+ "packageName": "com.hulu.plus",
+ "name": "Hulu",
+ "developer": "Disney",
+ "group": "Entertainment",
+ "color": "#1CE783",
+ "domain": "hulu.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "The Walt Disney Company Privacy Policy",
+   "url": "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  },
+  {
+   "title": "Hulu California privacy rights",
+   "url": "https://www.hulu.com/ca-privacy-rights"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.hulu.plus&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies, per the label. Collects precise and approximate location, device IDs, app activity, name, email and user IDs, all for advertising and personalization.",
+ "grades": {
+  "sell": {
+   "level": null,
+   "reason": "Disney's policy says it uses personal information for targeted advertising, selling or sharing, which may send it to third parties. The Hulu label says nothing is shared. They don't agree.",
+   "quote": "We may use personal information to support “targeted advertising,” “selling,” or “sharing,” as defined by applicable privacy laws, which may result in third parties receiving your personal information.",
+   "optOut": "usprivacy.disney.com/dnssmpi, or 'Do Not Sell or Share My Personal Information' in Hulu account settings."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Disney uses your information for targeted advertising as state laws define it. The label lists location, device IDs, activity and account info as used for advertising.",
+   "quote": "request to opt out of targeted advertising and/or the sale or sharing of your personal information (as defined under applicable laws and regulations);",
+   "optOut": "Disney Privacy Choices: privacychoices.thewaltdisneycompany.com."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location, which the label lists as used for advertising and personalization (for example, live TV in your area).",
+   "optOut": "Phone: Settings > Apps > Hulu > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": null,
+   "reason": "Disney's policy summary doesn't say how long data is kept."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Do Not Sell or Share My Personal Information",
+    "url": "https://usprivacy.disney.com/dnssmpi"
+   },
+   {
+    "label": "Disney Privacy Choices",
+    "url": "https://privacychoices.thewaltdisneycompany.com/en-US"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

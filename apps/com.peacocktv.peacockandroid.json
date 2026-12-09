@@ -1,0 +1,69 @@
+{
+ "packageName": "com.peacocktv.peacockandroid",
+ "name": "Peacock",
+ "developer": "NBCUniversal",
+ "group": "Entertainment",
+ "color": "#000000",
+ "domain": "peacocktv.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "NBCUniversal Privacy Policy (last updated November 17, 2025)",
+   "url": "https://www.nbcuniversalprivacy.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.peacocktv.peacockandroid&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate location, device IDs, app interactions, name, email, user IDs and address for advertising. Collects viewing and search activity, installed apps and account info, almost all for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares your name, email, address, identifiers and location with other companies for advertising, per the label.",
+   "optOut": "nbcuniversalprivacy.com/privacy/notrtoo (Your Privacy Choices), or email privacy@nbcuni.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your information for personalized marketing and advertising for its own and others' products, and shares it for advertising per the label.",
+   "optOut": "nbcuniversalprivacy.com/privacy/notrtoo (Your Privacy Choices)."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location, which the label lists as shared for advertising. The policy says it asks before using precise GPS location.",
+   "quote": "We will ask for your permission before using your precise location from GPS-based functionality on your mobile devices.",
+   "optOut": "Phone: Settings > Apps > Peacock > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information only as long as needed, unless the law requires or permits longer.",
+   "quote": "We will keep your information only for as long as it is necessary to fulfill the purposes described above, unless a longer retention is required or permitted by law.",
+   "optOut": "Email privacy@nbcuni.com or use Your Privacy Choices to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Your Privacy Choices",
+    "url": "https://www.nbcuniversalprivacy.com/privacy/notrtoo"
+   }
+  ],
+  "email": [
+   "privacy@nbcuni.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": []
+}

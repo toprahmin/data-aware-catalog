@@ -1,0 +1,73 @@
+{
+ "packageName": "com.etsy.android",
+ "name": "Etsy",
+ "developer": "Etsy, Inc.",
+ "group": "Shopping",
+ "color": "#F1641E",
+ "domain": "etsy.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Etsy Privacy Policy (last updated Oct 26, 2026)",
+   "url": "https://www.etsy.com/legal/privacy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.etsy.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app interactions and search history for advertising, and precise location, device IDs, email and phone for app features and fraud prevention. Collects messages, purchase history and optional payment info and photos.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Etsy says its personalized advertising may count as a sale or sharing of information.",
+   "quote": "Personalized advertising may be considered a “sale” or “sharing” of information.",
+   "optOut": "Etsy > You > Settings > Privacy > turn off Personalized Advertising."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares your app activity and searches with other companies for advertising, per the label.",
+   "quote": "Turning off personalized advertising allows you to exercise your right to opt out.",
+   "optOut": "Etsy > You > Settings > Privacy > turn off Personalized Advertising."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "The label lists precise location as shared with other companies, for app features, fraud prevention and personalization.",
+   "quote": "can revoke that consent through the settings on your mobile device.",
+   "optOut": "Phone: Settings > Apps > Etsy > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Keeps your messages with sellers, plus optional photos and videos you post."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Payment info only if you save it for purchases."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Decides retention case by case, with no fixed periods.",
+   "quote": "We decide how long we need information on a case-by-case basis and depending on the retention laws applicable.",
+   "optOut": "Etsy > You > Settings > Account > Close your account; or email dpo@etsy.com."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Etsy privacy settings",
+    "url": "https://www.etsy.com/your/account/privacy"
+   }
+  ],
+  "email": [
+   "dpo@etsy.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ]
+}

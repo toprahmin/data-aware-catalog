@@ -1,0 +1,75 @@
+{
+ "packageName": "com.bestbuy.android",
+ "name": "Best Buy",
+ "developer": "Best Buy",
+ "group": "Shopping",
+ "color": "#0046BE",
+ "domain": "bestbuy.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Best Buy Privacy Policy (last updated 1/1/26)",
+   "url": "https://www.bestbuy.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.bestbuy.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares payment info, search history, email and phone for advertising, and device IDs, name, address, photos and precise location for other purposes. Collects purchase history and account info, largely for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares information for advertising, which several state laws call a sale. Best Buy offers a Do Not Sell/Share link.",
+   "quote": "Some states have nuanced requirements that, for Best Buy, impact sharing of information for advertising purposes.",
+   "optOut": "bestbuy.com/sentry/landing?type=ca_donotsell (Do Not Sell/Share My Personal Information)."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "The label lists payment info, search history, email address and phone number as shared with others for advertising.",
+   "optOut": "bestbuy.com/sentry/landing?type=donottarget (Targeted Advertising Opt Out)."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects location (for nearby stores), and the label lists precise location as shared with other companies for analytics.",
+   "quote": "don’t give our app permission if you don’t want that information collected.",
+   "optOut": "Phone: Settings > Apps > Best Buy > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only photos you choose to add (for example, for reviews or trade-ins)."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects payment info, which the label lists as shared (including for advertising), and in some cases health info (hearing aids) and fingerprints for trade-ins.",
+   "quote": "Health information (for example, if you purchase a hearing aid).",
+   "optOut": "Best Buy footer > Limit Use of My Sensitive Personal Information."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The policy gives no retention periods."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Do Not Sell/Share My Personal Information",
+    "url": "https://www.bestbuy.com/sentry/landing?type=ca_donotsell"
+   },
+   {
+    "label": "Targeted Advertising Opt Out",
+    "url": "https://www.bestbuy.com/sentry/landing?type=donottarget"
+   }
+  ],
+  "email": [
+   "PrivacyManager@BestBuy.com"
+  ],
+  "gpc": false,
+  "phone": "1-888-237-8289"
+ },
+ "noOptOut": []
+}

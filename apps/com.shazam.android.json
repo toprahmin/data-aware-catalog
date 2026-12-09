@@ -1,0 +1,70 @@
+{
+ "packageName": "com.shazam.android",
+ "name": "Shazam",
+ "developer": "Apple",
+ "group": "Entertainment",
+ "color": "#0088FF",
+ "domain": "shazam.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Apple Privacy Policy, which covers Shazam (last updated July 30, 2025)",
+   "url": "https://www.apple.com/legal/privacy/en-ww/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.shazam.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies. Collects crash logs, diagnostics, app interactions, search history, approximate location, and optional device IDs, email and purchase history, some for personalization.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Apple says it doesn't sell or \"share\" your personal data, and the label lists no sharing.",
+   "quote": "Apple does not sell your personal data including as \"sale\" is defined in Nevada and California."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "Shazam shows no ads, and the label lists no advertising purpose for any data."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location only, per the label.",
+   "optOut": "Phone: Settings > Apps > Shazam > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps personal data only as long as necessary, aiming for the shortest period the law allows.",
+   "quote": "work to retain the personal data for the shortest possible period permissible under law.",
+   "optOut": "shazam.com/privacy or privacy.apple.com > request deletion."
+  },
+  "ai": {
+   "level": 0,
+   "reason": "Apple says your private personal data isn't used to train its foundational AI models.",
+   "quote": "Your private personal data is not used to train our foundational AI models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Shazam privacy",
+    "url": "https://www.shazam.com/privacy"
+   },
+   {
+    "label": "Apple Data and Privacy",
+    "url": "https://privacy.apple.com/"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

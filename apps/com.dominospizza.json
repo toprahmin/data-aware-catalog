@@ -1,0 +1,73 @@
+{
+ "packageName": "com.dominospizza",
+ "name": "Domino's",
+ "developer": "Domino's Pizza",
+ "group": "Shopping",
+ "color": "#006491",
+ "domain": "dominos.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Domino's Privacy Policy",
+   "url": "https://www.dominos.com/content/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.dominospizza&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares installed apps for advertising, plus app interactions, user IDs and device IDs for analytics and marketing. Collects orders, payment info, address, optional precise location, and email and user IDs for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Discloses information to business and marketing partners and uses targeted advertising that state laws can treat as a sale or sharing. Domino's has a Do Not Sell or Share link.",
+   "quote": "We disclose information with our business partners in connection with offering you co-branded services, selling or distributing our products, or engaging in joint marketing or promotional activities.",
+   "optOut": "dominos.com/data-privacy-rights (Do Not Sell or Share My Personal Information)."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shows targeted ads based on your activity across other companies' services.",
+   "quote": "Some of the advertising we engage in may be “targeted advertising,” which is the practice of showing you more relevant or personalized ads based on your activity collected over time and across non-affiliated services.",
+   "optOut": "dominos.com/data-privacy-rights; or turn on Global Privacy Control in your browser."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "With your consent, Domino's and third parties it works with collect precise location from your device.",
+   "quote": "With your consent, we and third parties we work with collect information that may be considered sensitive under applicable law from your browser or device as follows:",
+   "optOut": "Phone: Settings > Apps > Domino's > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Payment info only to process your orders."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The policy refers to its data retention practices without giving periods.",
+   "optOut": "Email privacy@dominos.com to request deletion."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses information to train its models and algorithms, though it says it doesn't use personal data to train large language models. No opt-out is described.",
+   "quote": "We collect and use information to develop new features, enhance functionality, and train our models and algorithms."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Do Not Sell or Share My Personal Information",
+    "url": "https://www.dominos.com/data-privacy-rights"
+   }
+  ],
+  "email": [
+   "privacy@dominos.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

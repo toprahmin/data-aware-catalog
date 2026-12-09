@@ -1,0 +1,65 @@
+{
+ "packageName": "com.google.android.apps.translate",
+ "name": "Google Translate",
+ "developer": "Google LLC",
+ "group": "Utilities",
+ "color": "#4285F4",
+ "domain": "google.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Google Privacy Policy (effective November 30, 2026)",
+   "url": "https://policies.google.com/privacy?hl=en-US"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.translate&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies. Collects account info, approximate location, device IDs, app activity, and optionally photos and contacts. No advertising purposes listed.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Google says it does not sell your personal information and does not \"share\" it as the California law defines it. The label lists no sharing with other companies.",
+   "quote": "Google does not sell your personal information."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "Translate shows no ads, and the label lists no advertising purpose for any data."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "The label lists only approximate location.",
+   "optOut": "Phone: Settings > Apps > Translate > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Only what you choose to translate, plus optional photos (camera translation) and contacts."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Kept until you delete it from your Google Account. Google says some data is kept longer for security, fraud prevention or financial record-keeping.",
+   "quote": "And some data we retain for longer periods of time when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping.",
+   "optOut": "Translate app > History > Clear all history; myactivity.google.com to delete saved activity."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Google's policy says it uses publicly available information to train its AI models. It doesn't say whether your own Translate content is used, and this grading didn't find a Translate-specific answer."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Activity controls",
+    "url": "https://myactivity.google.com/activitycontrols"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}
