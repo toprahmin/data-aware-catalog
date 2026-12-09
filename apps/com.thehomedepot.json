@@ -66,5 +66,10 @@
   "gpc": true,
   "phone": "1-800-394-1326"
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Home Depot"
+  ]
+ }
 }

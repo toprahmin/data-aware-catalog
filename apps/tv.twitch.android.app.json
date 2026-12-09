@@ -70,5 +70,11 @@
  "noOptOut": [
   "content",
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Twitch Interactive",
+   "Twitch"
+  ]
+ }
 }

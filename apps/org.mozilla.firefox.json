@@ -65,5 +65,13 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "mozilla.com"
+  ],
+  "names": [
+   "Mozilla"
+  ]
+ }
 }

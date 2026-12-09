@@ -78,5 +78,14 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "domains": [
+   "facebook.com"
+  ],
+  "names": [
+   "Meta Platforms",
+   "Facebook"
+  ]
+ }
 }

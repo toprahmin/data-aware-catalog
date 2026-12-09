@@ -67,5 +67,11 @@
   ],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "ContextLogic",
+   "Wish.com"
+  ]
+ }
 }

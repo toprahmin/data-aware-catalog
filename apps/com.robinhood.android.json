@@ -71,5 +71,12 @@
  "noOptOut": [
   "sens",
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Robinhood Markets",
+   "Robinhood Financial",
+   "Robinhood"
+  ]
+ }
 }

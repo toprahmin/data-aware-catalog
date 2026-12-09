@@ -68,5 +68,10 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Capital One"
+  ]
+ }
 }

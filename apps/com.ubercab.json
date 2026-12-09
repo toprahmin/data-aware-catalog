@@ -74,5 +74,11 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Uber Technologies",
+   "Uber"
+  ]
+ }
 }

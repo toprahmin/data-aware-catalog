@@ -69,5 +69,11 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Costco Wholesale",
+   "Costco"
+  ]
+ }
 }

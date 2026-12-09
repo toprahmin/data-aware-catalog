@@ -63,5 +63,10 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Waze"
+  ]
+ }
 }

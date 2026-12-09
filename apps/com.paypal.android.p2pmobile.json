@@ -73,5 +73,10 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "PayPal"
+  ]
+ }
 }

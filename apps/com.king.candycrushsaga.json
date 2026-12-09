@@ -70,5 +70,11 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "King.com",
+   "King Digital Entertainment"
+  ]
+ }
 }

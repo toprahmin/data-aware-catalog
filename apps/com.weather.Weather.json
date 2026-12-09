@@ -68,5 +68,11 @@
  },
  "noOptOut": [
   "sell"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "The Weather Company",
+   "Weather Channel"
+  ]
+ }
 }

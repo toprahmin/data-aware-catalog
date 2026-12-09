@@ -70,5 +70,11 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Snap Inc",
+   "Snapchat"
+  ]
+ }
 }

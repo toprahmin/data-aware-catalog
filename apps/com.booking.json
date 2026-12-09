@@ -70,5 +70,11 @@
  "noOptOut": [
   "content",
   "sens"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Booking.com",
+   "Booking Holdings"
+  ]
+ }
 }

@@ -73,5 +73,14 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "twitter.com"
+  ],
+  "names": [
+   "X Corp",
+   "Twitter"
+  ]
+ }
 }

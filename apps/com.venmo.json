@@ -66,5 +66,10 @@
   ],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Venmo"
+  ]
+ }
 }

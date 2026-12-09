@@ -64,5 +64,15 @@
   "email": [],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "cbs.com"
+  ],
+  "names": [
+   "Paramount Global",
+   "Paramount Streaming",
+   "CBS Interactive"
+  ]
+ }
 }

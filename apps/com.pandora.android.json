@@ -70,5 +70,12 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Pandora Media",
+   "Sirius XM",
+   "SiriusXM"
+  ]
+ }
 }

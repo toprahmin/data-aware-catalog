@@ -1,0 +1,61 @@
+name: Refresh breach history
+
+# Free: GitHub Actions minutes are free for public repositories.
+# Reads only public breach lists about companies. Nothing about Data Aware's users.
+on:
+  schedule:
+    - cron: "17 9 * * 1"   # every Monday, 09:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-ff6ddn]   # first run, before this is merged; removed afterwards
+    paths: [tools/check_breaches.py, .github/workflows/breaches.yml]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: breaches
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Match breach lists to every app
+        run: python3 tools/check_breaches.py
+      - name: Rebuild catalog.json
+        run: python3 tools/build_catalog.py
+      - name: Commit any changes
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A apps breaches catalog.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes."
+            exit 0
+          fi
+          review_changed=false
+          git diff --cached --quiet -- breaches/review.json || review_changed=true
+          git commit -m "Refresh breach history" -q
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "review_changed=${review_changed}" >> "$GITHUB_OUTPUT"
+      - name: Open an issue when there are new matches to review
+        if: github.ref == 'refs/heads/main' && steps.commit.outputs.review_changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(python3 -c "import json;print(sum(map(len,json.load(open('breaches/review.json')).values())))")
+          [ "$count" = "0" ] && exit 0
+          body="breaches/review.json now has ${count} possible breach matches to check by hand. For each one, move it into that app's breaches.list (with accounts, data and kind) or breaches.ignored (with a why), then run python3 tools/build_catalog.py."
+          existing=$(gh issue list --state open --label breach-review --json number --jq '.[0].number' || true)
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh label create breach-review --color D93F0B --force >/dev/null 2>&1 || true
+            gh issue create --title "Breach matches to review" --label breach-review --body "$body"
+          fi

@@ -67,5 +67,11 @@
   ],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "McDonald's",
+   "McDonalds"
+  ]
+ }
 }

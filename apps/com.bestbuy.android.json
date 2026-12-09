@@ -71,5 +71,10 @@
   "gpc": false,
   "phone": "1-888-237-8289"
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Best Buy"
+  ]
+ }
 }

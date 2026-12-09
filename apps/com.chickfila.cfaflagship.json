@@ -67,5 +67,10 @@
   ],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Chick-fil-A"
+  ]
+ }
 }

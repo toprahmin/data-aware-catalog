@@ -78,5 +78,10 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Instagram"
+  ]
+ }
 }

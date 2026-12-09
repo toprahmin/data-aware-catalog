@@ -67,5 +67,11 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "JPMorgan Chase",
+   "Chase Bank"
+  ]
+ }
 }

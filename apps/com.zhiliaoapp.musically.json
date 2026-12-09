@@ -70,5 +70,10 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "TikTok"
+  ]
+ }
 }

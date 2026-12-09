@@ -76,5 +76,14 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "domains": [
+   "google.com"
+  ],
+  "names": [
+   "Google",
+   "YouTube"
+  ]
+ }
 }

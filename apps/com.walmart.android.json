@@ -72,5 +72,10 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Walmart"
+  ]
+ }
 }

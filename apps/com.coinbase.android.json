@@ -67,5 +67,11 @@
  },
  "noOptOut": [
   "sens"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Coinbase Global",
+   "Coinbase"
+  ]
+ }
 }

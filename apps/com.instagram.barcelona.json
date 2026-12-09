@@ -78,5 +78,14 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "domains": [
+   "instagram.com"
+  ],
+  "names": [
+   "Instagram",
+   "Threads"
+  ]
+ }
 }

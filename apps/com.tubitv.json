@@ -68,5 +68,13 @@
   ],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "tubi.tv"
+  ],
+  "names": [
+   "Tubi"
+  ]
+ }
 }

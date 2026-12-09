@@ -72,5 +72,13 @@
   "email": [],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "chatgpt.com"
+  ],
+  "names": [
+   "OpenAI"
+  ]
+ }
 }

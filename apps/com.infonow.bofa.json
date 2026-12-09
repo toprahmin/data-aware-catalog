@@ -64,5 +64,10 @@
   "email": [],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Bank of America"
+  ]
+ }
 }

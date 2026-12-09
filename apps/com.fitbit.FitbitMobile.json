@@ -67,5 +67,14 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "fitbit.com"
+  ],
+  "names": [
+   "Fitbit",
+   "Google"
+  ]
+ }
 }

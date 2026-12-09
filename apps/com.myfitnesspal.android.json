@@ -68,5 +68,11 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "MyFitnessPal",
+   "Under Armour"
+  ]
+ }
 }

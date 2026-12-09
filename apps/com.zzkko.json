@@ -68,5 +68,15 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "domains": [
+   "shein.co.uk"
+  ],
+  "names": [
+   "SHEIN",
+   "Zoetop Business",
+   "Roadget Business"
+  ]
+ }
 }

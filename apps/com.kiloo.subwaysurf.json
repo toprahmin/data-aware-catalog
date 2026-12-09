@@ -66,5 +66,11 @@
   ],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "SYBO Games",
+   "SYBO"
+  ]
+ }
 }

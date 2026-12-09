@@ -65,5 +65,10 @@
   ],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "AliExpress"
+  ]
+ }
 }

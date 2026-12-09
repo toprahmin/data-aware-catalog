@@ -75,5 +75,10 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Spotify"
+  ]
+ }
 }

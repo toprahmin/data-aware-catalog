@@ -65,5 +65,12 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Disney Streaming Services",
+   "Disney Streaming",
+   "Disney+"
+  ]
+ }
 }

@@ -71,5 +71,10 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Duolingo"
+  ]
+ }
 }

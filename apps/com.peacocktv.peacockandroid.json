@@ -65,5 +65,11 @@
   ],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Peacock TV",
+   "Peacock"
+  ]
+ }
 }

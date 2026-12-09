@@ -70,5 +70,10 @@
  "noOptOut": [
   "content",
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Hinge"
+  ]
+ }
 }
