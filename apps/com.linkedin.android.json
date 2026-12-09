@@ -98,6 +98,12 @@
     "url": "https://haveibeenpwned.com/Breach/LinkedIn"
    }
   ],
-  "checked": "2026-12-09"
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:linkedin:06/02/2016",
+    "why": "Notice about the 2012 LinkedIn breach, already listed from Have I Been Pwned."
+   }
+  ]
  }
 }

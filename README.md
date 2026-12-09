@@ -22,11 +22,35 @@ This repository holds only public information about apps: grades, reasons, quote
   "ads": {...}, "loc": {...}, "content": {...}, "sens": {...}, "ret": {...}, "ai": {...}
  },
  "optOut": {"web": [{"label": "...", "url": "https://..."}], "email": ["privacy@..."], "phone": "...", "gpc": true},
- "noOptOut": ["ai"]
+ "noOptOut": ["ai"],
+ "breaches": {
+  "domains": ["oldname.com"], "names": ["Example Inc."],
+  "checked": "2026-12-09",
+  "list": [{"id": "hibp:Example", "date": "2024-03", "title": "Example", "accounts": "1.2 million",
+            "data": "Email addresses, names", "kind": "breach", "source": "Have I Been Pwned",
+            "url": "https://haveibeenpwned.com/Breach/Example"}],
+  "ignored": [{"id": "ca:example:01/02/2020", "why": "Employee data, not users"}]
+ }
 }
 ```
 
-`level` is `null` when the policy doesn't say, and the reason explains what's missing. `quote` is only set when it's the policy's exact words. Breach history isn't graded yet; the app shows it as "Not checked yet" and doesn't count it.
+`level` is `null` when the policy doesn't say, and the reason explains what's missing. `quote` is only set when it's the policy's exact words.
+
+## Breach history
+
+`python3 tools/check_breaches.py` checks every app's company against three free, public lists. None needs an account or key, and nothing about Data Aware's users is sent or stored.
+
+| Source | Matched by | What happens |
+| --- | --- | --- |
+| [Have I Been Pwned](https://haveibeenpwned.com) breach list (CC BY 4.0) | `domain` plus `breaches.domains` | Verified breaches are added on their own. Unverified ones go to review. Spam lists, stealer logs and fabricated breaches are skipped. |
+| [California Attorney General](https://oag.ca.gov/privacy/databreach/list) breach list | the developer name, or `breaches.names` | Goes to `breaches/review.json` for a person to confirm |
+| [Washington Attorney General](https://data.wa.gov/d/sb4j-ca4h) breach notifications | same | Same |
+
+To review a match, move it into that app's `breaches.list` with `accounts` (or "Not stated"), `data` and `kind`, or into `breaches.ignored` with a `why`. Then run `python3 tools/build_catalog.py`. A breach counts when it exposed the company's customers or users (drivers included). Breaches of only employees' data, of unrelated businesses, and repeat filings are ignored.
+
+`kind` is `breach`, `scrape` (data collected through a public feature or API and leaked), or `vendor` (a breach at a company working for the app's company). The app shows every kind, and a breach fades from the score over five years.
+
+The **Refresh breach history** GitHub Action runs this every Monday and commits the result. It opens a "Breach matches to review" issue when new matches need a look. The last downloads are kept in `breaches/cache/` as a record of what was checked.
 
 ## How levels are chosen
 
@@ -44,6 +68,5 @@ Where the policy and the Play label disagree, the reason says so; if they contra
 
 ## Not covered yet
 
-- Breach history (planned: Have I Been Pwned).
 - Scheduled rechecks of policies for changes.
 - Apps whose sites block automated reading: Reddit, Amazon Shopping, Prime Video and Target were skipped in the first batch.

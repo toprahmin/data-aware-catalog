@@ -91,7 +91,7 @@
     "title": "Facebook Marketplace",
     "accounts": "77,267",
     "data": "Email addresses, geographic locations, names, passwords, phone numbers, social media profiles",
-    "kind": "breach",
+    "kind": "vendor",
     "source": "Have I Been Pwned",
     "url": "https://haveibeenpwned.com/Breach/FacebookMarketplace"
    },
@@ -101,11 +101,17 @@
     "title": "Facebook",
     "accounts": "509.5 million",
     "data": "Dates of birth, email addresses, employers, genders, geographic locations, names, phone numbers, relationship statuses",
-    "kind": "breach",
+    "kind": "scrape",
     "source": "Have I Been Pwned",
     "url": "https://haveibeenpwned.com/Breach/Facebook"
    }
   ],
-  "checked": "2026-12-09"
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:meta platforms:06/05/2026",
+    "why": "Affected Instagram accounts (account recovery bug), listed under Instagram."
+   }
+  ]
  }
 }

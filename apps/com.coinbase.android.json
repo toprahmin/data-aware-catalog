@@ -73,7 +73,34 @@
    "Coinbase Global",
    "Coinbase"
   ],
-  "list": [],
-  "checked": "2026-12-09"
+  "list": [
+   {
+    "id": "ca:coinbase:05/20/2025",
+    "date": "2024-12",
+    "title": "Coinbase (bribed support contractors)",
+    "accounts": "69,461",
+    "data": "Names, addresses, phone numbers, emails, partial Social Security numbers, ID images, balances",
+    "kind": "vendor",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Coinbase%2C%20Inc."
+   },
+   {
+    "id": "ca:coinbase:09/27/2021",
+    "date": "2021-03",
+    "title": "Coinbase (SMS recovery flaw)",
+    "accounts": "6,000",
+    "data": "Account access and funds",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Coinbase%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "wa:19131",
+    "why": "Washington notice for the 2024 Coinbase breach, already listed."
+   }
+  ]
  }
 }

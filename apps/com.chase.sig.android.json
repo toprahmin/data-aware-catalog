@@ -73,7 +73,64 @@
    "JPMorgan Chase",
    "Chase Bank"
   ],
-  "list": [],
-  "checked": "2026-12-09"
+  "list": [
+   {
+    "id": "ca:jpmorgan chase bank:04/29/2024",
+    "date": "2021-08",
+    "title": "Chase (retirement plan reporting bug)",
+    "accounts": "451,809",
+    "data": "Names, addresses, Social Security numbers, bank and payment details",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A."
+   },
+   {
+    "id": "ca:jpmorgan chase bank:08/13/2021",
+    "date": "2021-05",
+    "title": "Chase (shown to another customer)",
+    "accounts": "Not stated",
+    "data": "Personal and account information",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A."
+   },
+   {
+    "id": "ca:jpmorgan chase bank:12/23/2020",
+    "date": "2020-04",
+    "title": "Chase (call center employee)",
+    "accounts": "Not stated",
+    "data": "Names, addresses, account numbers, Social Security numbers, email addresses",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A."
+   },
+   {
+    "id": "ca:jpmorgan chase bank:08/10/2018",
+    "date": "2018-06",
+    "title": "Chase (employee copied data)",
+    "accounts": "Not stated",
+    "data": "Names, addresses, mortgage loan numbers, Social Security numbers",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A."
+   },
+   {
+    "id": "ca:jpmorgan chase bank:12/05/2013",
+    "date": "2013-12",
+    "title": "Chase UCard",
+    "accounts": "465,000",
+    "data": "Prepaid card holders' personal information",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A."
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "wa:16994",
+    "why": "Washington notice for the 2021 Chase breach, already listed."
+   }
+  ]
  }
 }

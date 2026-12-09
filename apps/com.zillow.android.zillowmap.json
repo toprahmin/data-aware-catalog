@@ -74,6 +74,12 @@
  "noOptOut": [],
  "breaches": {
   "list": [],
-  "checked": "2026-12-09"
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "wa:9706",
+    "why": "Wage and tax records (employee data), not Zillow users."
+   }
+  ]
  }
 }

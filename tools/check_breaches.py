@@ -82,8 +82,10 @@ def norm(name):
 
 
 def name_matches(org, aliases):
+    """Same name, or the alias followed by more words ("uber" matches "Uber Technologies").
+    Short one-word aliases ("x", "snap") must match exactly, so "Snap-on" isn't Snapchat."""
     o = norm(org)
-    return any(o == a or o.startswith(a + " ") for a in aliases if a)
+    return any(o == a or (o.startswith(a + " ") and (" " in a or len(a) > 4)) for a in aliases if a)
 
 
 def default_names(r):
@@ -119,7 +121,7 @@ def hibp_entry(b):
         "title": b["Title"],
         "accounts": accounts(b.get("PwnCount") or 0),
         "data": data[:1].upper() + data[1:].lower(),
-        "kind": "scrape" if "scrap" in desc else "breach",
+        "kind": "scrape" if "scrap" in desc else "vendor" if re.search(r"third.party|vendor|contractor|service provider", desc) else "breach",
         "source": "Have I Been Pwned",
         "url": "https://haveibeenpwned.com/Breach/" + b["Name"],
     }

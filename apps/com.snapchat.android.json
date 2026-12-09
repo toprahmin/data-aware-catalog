@@ -88,6 +88,12 @@
     "url": "https://haveibeenpwned.com/Breach/Snapchat"
    }
   ],
-  "checked": "2026-12-09"
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:snapchat:03/04/2016",
+    "why": "Snapchat employees' payroll data, not users."
+   }
+  ]
  }
 }

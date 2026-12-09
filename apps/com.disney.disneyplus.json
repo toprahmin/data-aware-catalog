@@ -73,6 +73,12 @@
    "Disney+"
   ],
   "list": [],
-  "checked": "2026-12-09"
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:disney consumer products and interactive media dcpi:07/30/2016",
+    "why": "Disney's Playdom game forums, not Disney+."
+   }
+  ]
  }
 }

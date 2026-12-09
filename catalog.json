@@ -196,7 +196,28 @@
    ],
    "dataSafety": "Shares videos (for app features). Collects device IDs, app interactions, search history, crash logs, and optional photos, videos, voice and files. No advertising purposes listed.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Bank of America (NCB Management Services)",
+     "accounts": "Not stated",
+     "data": "Names, addresses, Social Security numbers and loan details held by a debt-collection vendor",
+     "kind": "vendor",
+     "source": "Washington Attorney General",
+     "url": "https://www.atg.wa.gov/data-breach-notifications",
+     "year": 2023,
+     "month": 2
+    },
+    {
+     "title": "Bank of America (PPP loan applications)",
+     "accounts": "Not stated",
+     "data": "Business and owner details from Paycheck Protection Program applications",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Bank%20of%20America",
+     "year": 2020,
+     "month": 4
+    }
+   ]
   },
   {
    "packageName": "com.bestbuy.android",
@@ -265,7 +286,18 @@
    ],
    "dataSafety": "Shares payment info, search history, email and phone for advertising, and device IDs, name, address, photos and precise location for other purposes. Collects purchase history and account info, largely for advertising.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Best Buy ([24]7.ai chat vendor)",
+     "accounts": "Not stated",
+     "data": "Payment card details from online orders",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Best%20Buy%20Co.%2C%20Inc.",
+     "year": 2017,
+     "month": 9
+    }
+   ]
   },
   {
    "packageName": "com.booking",
@@ -667,7 +699,38 @@
    ],
    "dataSafety": "Shares name, email, user IDs, address, phone, other info, crash logs and diagnostics, not for advertising. The label's collected list shows only device IDs.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Capital One (ransomware)",
+     "accounts": "Not stated",
+     "data": "Names, dates of birth, Social Security numbers, bank account numbers and transaction history",
+     "kind": "breach",
+     "source": "Washington Attorney General",
+     "url": "https://www.atg.wa.gov/data-breach-notifications",
+     "year": 2023,
+     "month": 2
+    },
+    {
+     "title": "Capital One",
+     "accounts": "106 million",
+     "data": "Names, addresses, credit scores, balances; some Social Security and bank account numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Capital%20One",
+     "year": 2019,
+     "month": 3
+    },
+    {
+     "title": "Capital One (account takeovers)",
+     "accounts": "Not stated",
+     "data": "Names, addresses, account numbers and transaction history",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Capital%20One",
+     "year": 2017,
+     "month": 2
+    }
+   ]
   },
   {
    "packageName": "com.squareup.cash",
@@ -871,7 +934,58 @@
    ],
    "dataSafety": "Shares name, email, address, installed apps and financial info; several for advertising.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Chase (retirement plan reporting bug)",
+     "accounts": "451,809",
+     "data": "Names, addresses, Social Security numbers, bank and payment details",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A.",
+     "year": 2021,
+     "month": 8
+    },
+    {
+     "title": "Chase (shown to another customer)",
+     "accounts": "Not stated",
+     "data": "Personal and account information",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A.",
+     "year": 2021,
+     "month": 5
+    },
+    {
+     "title": "Chase (call center employee)",
+     "accounts": "Not stated",
+     "data": "Names, addresses, account numbers, Social Security numbers, email addresses",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A.",
+     "year": 2020,
+     "month": 4
+    },
+    {
+     "title": "Chase (employee copied data)",
+     "accounts": "Not stated",
+     "data": "Names, addresses, mortgage loan numbers, Social Security numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A.",
+     "year": 2018,
+     "month": 6
+    },
+    {
+     "title": "Chase UCard",
+     "accounts": "465,000",
+     "data": "Prepaid card holders' personal information",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A.",
+     "year": 2013,
+     "month": 12
+    }
+   ]
   },
   {
    "packageName": "com.openai.chatgpt",
@@ -1008,7 +1122,18 @@
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects name, email, user IDs, purchase history and optional precise location, partly for advertising, plus payment info and phone.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Chick-fil-A (account takeovers)",
+     "accounts": "71,473",
+     "data": "Names, email addresses, membership numbers, partial payment card numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Chick-fil-A%2C%20Inc.",
+     "year": 2022,
+     "month": 12
+    }
+   ]
   },
   {
    "packageName": "com.clue.android",
@@ -1144,7 +1269,28 @@
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects payment info, purchase history, app interactions, name, email, approximate location and other account info, partly for advertising.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Coinbase (bribed support contractors)",
+     "accounts": "69,461",
+     "data": "Names, addresses, phone numbers, emails, partial Social Security numbers, ID images, balances",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Coinbase%2C%20Inc.",
+     "year": 2024,
+     "month": 12
+    },
+    {
+     "title": "Coinbase (SMS recovery flaw)",
+     "accounts": "6,000",
+     "data": "Account access and funds",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Coinbase%2C%20Inc.",
+     "year": 2021,
+     "month": 3
+    }
+   ]
   },
   {
    "packageName": "com.costco.app.android",
@@ -1212,7 +1358,18 @@
    ],
    "dataSafety": "Shares app interactions for advertising and other content you add. Collects web browsing history, app activity, emails and in-app messages, partly for advertising.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Costco Photo Center (vendor site)",
+     "accounts": "Not stated",
+     "data": "Photo Center account details",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Costco%20Photo%20Center",
+     "year": 2014,
+     "month": 6
+    }
+   ]
   },
   {
    "packageName": "com.creditkarma.mobile",
@@ -1350,7 +1507,18 @@
    ],
    "dataSafety": "Shares device IDs for advertising. Collects messages, contacts, approximate location and app activity; some for advertising.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Discord (support vendor)",
+     "accounts": "70,000",
+     "data": "Government ID photos, names, usernames, emails, support messages",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Discord%20Inc.",
+     "year": 2025,
+     "month": 9
+    }
+   ]
   },
   {
    "packageName": "com.disney.disneyplus",
@@ -1565,11 +1733,21 @@
      "title": "DoorDash",
      "accounts": "367,476",
      "data": "Email addresses, geographic locations, names, partial credit card data",
-     "kind": "breach",
+     "kind": "vendor",
      "source": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/DoorDash",
      "year": 2022,
      "month": 8
+    },
+    {
+     "title": "DoorDash",
+     "accounts": "4.9 million",
+     "data": "Names, email and delivery addresses, phone numbers, hashed passwords; some partial card and driver's license numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=DoorDash%2C%20Inc.",
+     "year": 2019,
+     "month": 5
     }
    ]
   },
@@ -1998,7 +2176,7 @@
      "title": "Facebook Marketplace",
      "accounts": "77,267",
      "data": "Email addresses, geographic locations, names, passwords, phone numbers, social media profiles",
-     "kind": "breach",
+     "kind": "vendor",
      "source": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/FacebookMarketplace",
      "year": 2023,
@@ -2008,7 +2186,7 @@
      "title": "Facebook",
      "accounts": "509.5 million",
      "data": "Dates of birth, email addresses, employers, genders, geographic locations, names, phone numbers, relationship statuses",
-     "kind": "breach",
+     "kind": "scrape",
      "source": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/Facebook",
      "year": 2019,
@@ -3394,6 +3572,16 @@
    "breachesChecked": true,
    "breaches": [
     {
+     "title": "Instagram (account recovery bug)",
+     "accounts": "20,225",
+     "data": "Account access: messages, posts, contact details, dates of birth",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Meta%20Platforms",
+     "year": 2026,
+     "month": 4
+    },
+    {
      "title": "Instagram",
      "accounts": "6.2 million",
      "data": "Display names, email addresses, geographic locations, phone numbers, usernames",
@@ -3784,7 +3972,7 @@
      "title": "Facebook Marketplace",
      "accounts": "77,267",
      "data": "Email addresses, geographic locations, names, passwords, phone numbers, social media profiles",
-     "kind": "breach",
+     "kind": "vendor",
      "source": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/FacebookMarketplace",
      "year": 2023,
@@ -3794,7 +3982,7 @@
      "title": "Facebook",
      "accounts": "509.5 million",
      "data": "Dates of birth, email addresses, employers, genders, geographic locations, names, phone numbers, relationship statuses",
-     "kind": "breach",
+     "kind": "scrape",
      "source": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/Facebook",
      "year": 2019,
@@ -4415,7 +4603,18 @@
    ],
    "dataSafety": "Shares name, email, user IDs, device IDs and app interactions for advertising, plus crash logs and in-app messages. Oddly, the same label also says no data is collected.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "CBS Interactive",
+     "accounts": "Not stated",
+     "data": "Names, usernames, passwords and dates of birth",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=CBS%20Interactive%2C%20Inc.",
+     "year": 2018,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.paypal.android.p2pmobile",
@@ -4486,7 +4685,18 @@
    ],
    "dataSafety": "Shares email for advertising. Collects payment info, credit score, purchases, contacts and location.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "PayPal (account takeovers)",
+     "accounts": "34,942",
+     "data": "Names, addresses, Social Security numbers, tax IDs, dates of birth",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=PayPal%2C%20Inc.",
+     "year": 2022,
+     "month": 12
+    }
+   ]
   },
   {
    "packageName": "com.peacocktv.peacockandroid",
@@ -4620,7 +4830,18 @@
    ],
    "dataSafety": "Shares name, email, purchase history, location, web browsing and app activity for advertising.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Pinterest (account takeovers)",
+     "accounts": "Not stated",
+     "data": "Email addresses and passwords reused from other sites",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Pinterest",
+     "year": 2017,
+     "month": 11
+    }
+   ]
   },
   {
    "packageName": "tv.pluto.android",
@@ -5341,7 +5562,18 @@
    ],
    "dataSafety": "Shares device IDs for advertising. Collects email, app activity, device IDs and other info for advertising; optional precise location, contacts and photos.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Spotify (bug shared data with partners)",
+     "accounts": "Not stated",
+     "data": "Email addresses, display names, passwords, gender, dates of birth",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Spotify%20USA%20Inc.",
+     "year": 2020,
+     "month": 4
+    }
+   ]
   },
   {
    "packageName": "com.starbucks.mobilecard",
@@ -5729,7 +5961,28 @@
    ],
    "dataSafety": "Shares device IDs, search history, user IDs and other info for advertising, plus location, photos, voice, payment and purchase info for app features. Collects account, purchase and location data.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "The Home Depot",
+     "accounts": "56 million cards",
+     "data": "Payment card details",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=The%20Home%20Depot%2C%20Inc.",
+     "year": 2014,
+     "month": 9
+    },
+    {
+     "title": "The Home Depot (insider)",
+     "accounts": "1,200+ in California",
+     "data": "Customer details from credit applications",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=The%20Home%20Depot%2C%20Inc.",
+     "year": 2014,
+     "month": 2
+    }
+   ]
   },
   {
    "packageName": "com.weather.Weather",
@@ -5874,6 +6127,16 @@
    "dataSafety": "Shares device IDs for advertising. Collects location, photos, contacts, app activity and web browsing for advertising and personalization.",
    "breachesChecked": true,
    "breaches": [
+    {
+     "title": "Instagram (account recovery bug)",
+     "accounts": "20,225",
+     "data": "Account access: messages, posts, contact details, dates of birth",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Meta%20Platforms",
+     "year": 2026,
+     "month": 4
+    },
     {
      "title": "Instagram",
      "accounts": "6.2 million",
@@ -6230,7 +6493,38 @@
    ],
    "dataSafety": "Shares app activity and search history for advertising. Collects precise location, payment info, contact details, messages and contacts; many for advertising.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Uber (service provider)",
+     "accounts": "149,346",
+     "data": "Driver's license images, names, addresses, dates of birth, license numbers",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2026,
+     "month": 10
+    },
+    {
+     "title": "Uber",
+     "accounts": "57 million",
+     "data": "Names, email addresses, phone numbers; driver's license numbers for 600,000 drivers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2016,
+     "month": 10
+    },
+    {
+     "title": "Uber (driver database)",
+     "accounts": "50,000 drivers",
+     "data": "Driver names and driver's license numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2014,
+     "month": 5
+    }
+   ]
   },
   {
    "packageName": "com.ubercab.eats",
@@ -6303,7 +6597,38 @@
    ],
    "dataSafety": "Shares device IDs, order history, searches and contact details for advertising. Collects precise location and contacts.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [
+    {
+     "title": "Uber (service provider)",
+     "accounts": "149,346",
+     "data": "Driver's license images, names, addresses, dates of birth, license numbers",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2026,
+     "month": 10
+    },
+    {
+     "title": "Uber",
+     "accounts": "57 million",
+     "data": "Names, email addresses, phone numbers; driver's license numbers for 600,000 drivers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2016,
+     "month": 10
+    },
+    {
+     "title": "Uber (driver database)",
+     "accounts": "50,000 drivers",
+     "data": "Driver names and driver's license numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2014,
+     "month": 5
+    }
+   ]
   },
   {
    "packageName": "com.venmo",
@@ -6707,7 +7032,7 @@
      "title": "Twitter",
      "accounts": "6.7 million",
      "data": "Bios, email addresses, geographic locations, names, phone numbers, profile photos, usernames",
-     "kind": "breach",
+     "kind": "scrape",
      "source": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/Twitter",
      "year": 2022,

@@ -89,6 +89,16 @@
   ],
   "list": [
    {
+    "id": "ca:meta platforms:06/05/2026",
+    "date": "2026-04",
+    "title": "Instagram (account recovery bug)",
+    "accounts": "20,225",
+    "data": "Account access: messages, posts, contact details, dates of birth",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Meta%20Platforms"
+   },
+   {
     "id": "hibp:Instagram",
     "date": "2026-01",
     "title": "Instagram",

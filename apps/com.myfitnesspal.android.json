@@ -86,6 +86,12 @@
     "url": "https://haveibeenpwned.com/Breach/MyFitnessPal"
    }
   ],
-  "checked": "2026-12-09"
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:under armour:03/29/2018",
+    "why": "The 2018 MyFitnessPal breach, already listed from Have I Been Pwned."
+   }
+  ]
  }
 }

@@ -78,7 +78,24 @@
   "names": [
    "PayPal"
   ],
-  "list": [],
-  "checked": "2026-12-09"
+  "list": [
+   {
+    "id": "ca:paypal:01/18/2023",
+    "date": "2022-12",
+    "title": "PayPal (account takeovers)",
+    "accounts": "34,942",
+    "data": "Names, addresses, Social Security numbers, tax IDs, dates of birth",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=PayPal%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "wa:14518",
+    "why": "Washington notice for the 2022 PayPal breach, already listed."
+   }
+  ]
  }
 }

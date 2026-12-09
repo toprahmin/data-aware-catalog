@@ -89,7 +89,7 @@
     "title": "Twitter",
     "accounts": "6.7 million",
     "data": "Bios, email addresses, geographic locations, names, phone numbers, profile photos, usernames",
-    "kind": "breach",
+    "kind": "scrape",
     "source": "Have I Been Pwned",
     "url": "https://haveibeenpwned.com/Breach/Twitter"
    },

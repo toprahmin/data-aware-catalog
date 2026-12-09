@@ -76,7 +76,24 @@
   "names": [
    "Best Buy"
   ],
-  "list": [],
-  "checked": "2026-12-09"
+  "list": [
+   {
+    "id": "ca:best buy:04/13/2018",
+    "date": "2017-09",
+    "title": "Best Buy ([24]7.ai chat vendor)",
+    "accounts": "Not stated",
+    "data": "Payment card details from online orders",
+    "kind": "vendor",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Best%20Buy%20Co.%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "wa:9562",
+    "why": "Washington notice for the 2017 Best Buy breach, already listed."
+   }
+  ]
  }
 }

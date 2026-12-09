@@ -6,9 +6,6 @@ on:
   schedule:
     - cron: "17 9 * * 1"   # every Monday, 09:17 UTC
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-ff6ddn]   # first run, before this is merged; removed afterwards
-    paths: [tools/check_breaches.py, .github/workflows/breaches.yml]
 
 permissions:
   contents: write
