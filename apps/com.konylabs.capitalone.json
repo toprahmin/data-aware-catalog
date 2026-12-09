@@ -68,5 +68,57 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Capital One"
+  ],
+  "list": [
+   {
+    "id": "wa:15171",
+    "date": "2023-02",
+    "title": "Capital One (ransomware)",
+    "accounts": "Not stated",
+    "data": "Names, dates of birth, Social Security numbers, bank account numbers and transaction history",
+    "kind": "breach",
+    "source": "Washington Attorney General",
+    "url": "https://www.atg.wa.gov/data-breach-notifications"
+   },
+   {
+    "id": "ca:capital one:08/12/2019",
+    "date": "2019-03",
+    "title": "Capital One",
+    "accounts": "106 million",
+    "data": "Names, addresses, credit scores, balances; some Social Security and bank account numbers",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Capital%20One"
+   },
+   {
+    "id": "ca:capital one:02/06/2017",
+    "date": "2017-02",
+    "title": "Capital One (account takeovers)",
+    "accounts": "Not stated",
+    "data": "Names, addresses, account numbers and transaction history",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Capital%20One"
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:capital one:03/26/2021",
+    "why": "Follow-up filing for the 2019 Capital One breach, already listed."
+   },
+   {
+    "id": "ca:capital one:09/11/2019",
+    "why": "Follow-up filing for the 2019 Capital One breach, already listed."
+   },
+   {
+    "id": "wa:10498",
+    "why": "Capital One's merchant payment service, not consumer accounts."
+   }
+  ]
+ }
 }

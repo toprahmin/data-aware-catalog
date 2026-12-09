@@ -65,5 +65,17 @@
   ],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "nianticlabs.com",
+   "pokemongo.com"
+  ],
+  "names": [
+   "Niantic",
+   "Scopely"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

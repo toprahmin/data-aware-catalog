@@ -65,5 +65,20 @@
   ],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "list": [
+   {
+    "id": "hibp:SoundCloud",
+    "date": "2025-12",
+    "title": "SoundCloud",
+    "accounts": "29.8 million",
+    "data": "Avatars, email addresses, geographic locations, names, profile statistics, usernames",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/SoundCloud"
+   }
+  ],
+  "checked": "2026-12-09"
+ }
 }

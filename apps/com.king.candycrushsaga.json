@@ -70,5 +70,13 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "King.com",
+   "King Digital Entertainment"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

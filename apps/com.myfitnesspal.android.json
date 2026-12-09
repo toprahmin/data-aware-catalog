@@ -68,5 +68,30 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "MyFitnessPal",
+   "Under Armour"
+  ],
+  "list": [
+   {
+    "id": "hibp:MyFitnessPal",
+    "date": "2018-02",
+    "title": "MyFitnessPal",
+    "accounts": "143.6 million",
+    "data": "Email addresses, ip addresses, passwords, usernames",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/MyFitnessPal"
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:under armour:03/29/2018",
+    "why": "The 2018 MyFitnessPal breach, already listed from Have I Been Pwned."
+   }
+  ]
+ }
 }

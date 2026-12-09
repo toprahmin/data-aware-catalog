@@ -67,5 +67,12 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "CapCut"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

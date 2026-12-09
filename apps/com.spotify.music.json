@@ -75,5 +75,23 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Spotify"
+  ],
+  "list": [
+   {
+    "id": "ca:spotify:12/09/2020",
+    "date": "2020-04",
+    "title": "Spotify (bug shared data with partners)",
+    "accounts": "Not stated",
+    "data": "Email addresses, display names, passwords, gender, dates of birth",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Spotify%20USA%20Inc."
+   }
+  ],
+  "checked": "2026-12-09"
+ }
 }

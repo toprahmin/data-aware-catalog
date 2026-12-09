@@ -63,5 +63,12 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Telegram"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

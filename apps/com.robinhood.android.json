@@ -71,5 +71,25 @@
  "noOptOut": [
   "sens",
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Robinhood Markets",
+   "Robinhood Financial",
+   "Robinhood"
+  ],
+  "list": [
+   {
+    "id": "hibp:Robinhood",
+    "date": "2021-11",
+    "title": "Robinhood",
+    "accounts": "5 million",
+    "data": "Email addresses",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Robinhood"
+   }
+  ],
+  "checked": "2026-12-09"
+ }
 }

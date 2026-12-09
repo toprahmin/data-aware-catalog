@@ -67,5 +67,16 @@
   "gpc": false,
   "phone": "+1-888-799-0566"
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "zoom.us"
+  ],
+  "names": [
+   "Zoom Video Communications",
+   "Zoom Communications"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

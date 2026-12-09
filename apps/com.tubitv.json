@@ -68,5 +68,15 @@
   ],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "tubi.tv"
+  ],
+  "names": [
+   "Tubi"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

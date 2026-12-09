@@ -73,5 +73,12 @@
  "noOptOut": [
   "sens",
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Credit Karma"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

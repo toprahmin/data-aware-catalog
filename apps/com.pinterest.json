@@ -71,5 +71,20 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "ca:pinterest:12/19/2017",
+    "date": "2017-11",
+    "title": "Pinterest (account takeovers)",
+    "accounts": "Not stated",
+    "data": "Email addresses and passwords reused from other sites",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Pinterest"
+   }
+  ],
+  "checked": "2026-12-09"
+ }
 }

@@ -71,5 +71,39 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "LinkedIn"
+  ],
+  "list": [
+   {
+    "id": "hibp:LinkedInScrape",
+    "date": "2021-04",
+    "title": "LinkedIn Scraped Data (2021)",
+    "accounts": "125.7 million",
+    "data": "Education levels, email addresses, genders, geographic locations, job titles, names, social media profiles",
+    "kind": "scrape",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/LinkedInScrape"
+   },
+   {
+    "id": "hibp:LinkedIn",
+    "date": "2012-05",
+    "title": "LinkedIn",
+    "accounts": "164.6 million",
+    "data": "Email addresses, passwords",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/LinkedIn"
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:linkedin:06/02/2016",
+    "why": "Notice about the 2012 LinkedIn breach, already listed from Have I Been Pwned."
+   }
+  ]
+ }
 }

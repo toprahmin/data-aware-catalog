@@ -70,5 +70,30 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Snap Inc",
+   "Snapchat"
+  ],
+  "list": [
+   {
+    "id": "hibp:Snapchat",
+    "date": "2014-01",
+    "title": "Snapchat",
+    "accounts": "4.6 million",
+    "data": "Geographic locations, phone numbers, usernames",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Snapchat"
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:snapchat:03/04/2016",
+    "why": "Snapchat employees' payroll data, not users."
+   }
+  ]
+ }
 }

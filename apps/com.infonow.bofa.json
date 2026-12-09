@@ -64,5 +64,39 @@
   "email": [],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Bank of America"
+  ],
+  "list": [
+   {
+    "id": "wa:14891",
+    "date": "2023-02",
+    "title": "Bank of America (NCB Management Services)",
+    "accounts": "Not stated",
+    "data": "Names, addresses, Social Security numbers and loan details held by a debt-collection vendor",
+    "kind": "vendor",
+    "source": "Washington Attorney General",
+    "url": "https://www.atg.wa.gov/data-breach-notifications"
+   },
+   {
+    "id": "ca:bank of america:05/18/2020",
+    "date": "2020-04",
+    "title": "Bank of America (PPP loan applications)",
+    "accounts": "Not stated",
+    "data": "Business and owner details from Paycheck Protection Program applications",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Bank%20of%20America"
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:bank of america merchant services:05/29/2012",
+    "why": "Bank of America's merchant card processing business, not consumer bank accounts."
+   }
+  ]
+ }
 }

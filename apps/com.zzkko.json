@@ -68,5 +68,42 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "domains": [
+   "shein.co.uk"
+  ],
+  "names": [
+   "SHEIN",
+   "Zoetop Business",
+   "Roadget Business"
+  ],
+  "list": [
+   {
+    "id": "hibp:SHEIN",
+    "date": "2018-06",
+    "title": "SHEIN",
+    "accounts": "39.1 million",
+    "data": "Email addresses, passwords",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/SHEIN"
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:zoetop business:12/30/2020",
+    "why": "The 2018 SHEIN breach, already listed from Have I Been Pwned."
+   },
+   {
+    "id": "ca:shein:10/10/2018",
+    "why": "The 2018 SHEIN breach, already listed from Have I Been Pwned."
+   },
+   {
+    "id": "wa:10195",
+    "why": "The 2018 SHEIN breach, already listed from Have I Been Pwned."
+   }
+  ]
+ }
 }

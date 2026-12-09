@@ -65,5 +65,13 @@
   ],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Peacock TV",
+   "Peacock"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

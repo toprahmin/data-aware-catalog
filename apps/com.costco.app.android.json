@@ -69,5 +69,30 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Costco Wholesale",
+   "Costco"
+  ],
+  "list": [
+   {
+    "id": "ca:costco photo center:09/23/2015",
+    "date": "2014-06",
+    "title": "Costco Photo Center (vendor site)",
+    "accounts": "Not stated",
+    "data": "Photo Center account details",
+    "kind": "vendor",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Costco%20Photo%20Center"
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "wa:9587",
+    "why": "Washington notice for the 2014 Costco Photo Center breach, already listed."
+   }
+  ]
+ }
 }

@@ -64,5 +64,28 @@
   "email": [],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "cbs.com"
+  ],
+  "names": [
+   "Paramount Global",
+   "Paramount Streaming",
+   "CBS Interactive"
+  ],
+  "list": [
+   {
+    "id": "ca:cbs interactive:05/24/2018",
+    "date": "2018-01",
+    "title": "CBS Interactive",
+    "accounts": "Not stated",
+    "data": "Names, usernames, passwords and dates of birth",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=CBS%20Interactive%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-09"
+ }
 }

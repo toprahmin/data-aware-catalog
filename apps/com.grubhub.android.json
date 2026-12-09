@@ -66,5 +66,12 @@
   ],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Grubhub"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

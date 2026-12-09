@@ -72,5 +72,9 @@
  "noOptOut": [
   "content",
   "ai"
- ]
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

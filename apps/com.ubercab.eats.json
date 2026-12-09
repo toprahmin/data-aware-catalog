@@ -74,5 +74,58 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Uber Technologies",
+   "Uber"
+  ],
+  "list": [
+   {
+    "id": "ca:uber technologies:11/10/2026",
+    "date": "2026-10",
+    "title": "Uber (service provider)",
+    "accounts": "149,346",
+    "data": "Driver's license images, names, addresses, dates of birth, license numbers",
+    "kind": "vendor",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc."
+   },
+   {
+    "id": "ca:uber technologies:11/21/2017",
+    "date": "2016-10",
+    "title": "Uber",
+    "accounts": "57 million",
+    "data": "Names, email addresses, phone numbers; driver's license numbers for 600,000 drivers",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc."
+   },
+   {
+    "id": "ca:uber technologies:02/27/2015",
+    "date": "2014-05",
+    "title": "Uber (driver database)",
+    "accounts": "50,000 drivers",
+    "data": "Driver names and driver's license numbers",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "wa:9752",
+    "why": "Washington notice for the 2016 Uber breach, already listed."
+   },
+   {
+    "id": "wa:9627",
+    "why": "Washington notice for the 2014 Uber breach, already listed."
+   },
+   {
+    "id": "wa:26246",
+    "why": "Washington notice for the 2026 Uber breach, already listed."
+   }
+  ]
+ }
 }

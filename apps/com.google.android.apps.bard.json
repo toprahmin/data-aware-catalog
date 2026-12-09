@@ -76,5 +76,15 @@
  },
  "noOptOut": [
   "content"
- ]
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "ca:google:05/06/2016",
+    "why": "Google employees' data at a benefits vendor, not users."
+   }
+  ]
+ }
 }

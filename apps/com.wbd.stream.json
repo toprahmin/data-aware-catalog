@@ -71,5 +71,17 @@
   ],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "max.com"
+  ],
+  "names": [
+   "Warner Bros. Discovery",
+   "Home Box Office",
+   "HBO"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

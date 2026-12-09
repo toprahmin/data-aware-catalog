@@ -69,5 +69,49 @@
   ],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "DoorDash"
+  ],
+  "list": [
+   {
+    "id": "hibp:DoorDash2026",
+    "date": "2026-10",
+    "title": "DoorDash (2026)",
+    "accounts": "273.9 million",
+    "data": "Email addresses, names, phone numbers, physical addresses",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
+   },
+   {
+    "id": "hibp:DoorDash",
+    "date": "2022-08",
+    "title": "DoorDash",
+    "accounts": "367,476",
+    "data": "Email addresses, geographic locations, names, partial credit card data",
+    "kind": "vendor",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/DoorDash"
+   },
+   {
+    "id": "ca:doordash:09/27/2019",
+    "date": "2019-05",
+    "title": "DoorDash",
+    "accounts": "4.9 million",
+    "data": "Names, email and delivery addresses, phone numbers, hashed passwords; some partial card and driver's license numbers",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=DoorDash%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-09",
+  "ignored": [
+   {
+    "id": "wa:10511",
+    "why": "Washington notice for the 2019 DoorDash breach, already listed."
+   }
+  ]
+ }
 }

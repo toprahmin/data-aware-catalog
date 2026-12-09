@@ -67,5 +67,13 @@
   ],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Maplebear",
+   "Instacart"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

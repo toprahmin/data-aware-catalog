@@ -67,5 +67,23 @@
   ],
   "gpc": true
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Chick-fil-A"
+  ],
+  "list": [
+   {
+    "id": "ca:chick fil:03/02/2023",
+    "date": "2022-12",
+    "title": "Chick-fil-A (account takeovers)",
+    "accounts": "71,473",
+    "data": "Names, email addresses, membership numbers, partial payment card numbers",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Chick-fil-A%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-09"
+ }
 }

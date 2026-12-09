@@ -69,5 +69,15 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "domains": [
+   "gotinder.com"
+  ],
+  "names": [
+   "Tinder"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

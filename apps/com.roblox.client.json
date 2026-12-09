@@ -66,5 +66,20 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "hibp:Roblox",
+    "date": "2016-07",
+    "title": "Roblox",
+    "accounts": "52,458",
+    "data": "Account balances, email addresses, ip addresses, purchases, usernames",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Roblox"
+   }
+  ],
+  "checked": "2026-12-09"
+ }
 }

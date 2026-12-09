@@ -1,7 +1,7 @@
 {
  "version": 2,
  "sample": false,
- "note": "Grades come from each app's own privacy policy and Google Play data safety label. Breach history isn't checked yet.",
+ "note": "Grades come from each app's own privacy policy and Google Play data safety label. Breach history comes from Have I Been Pwned (CC BY 4.0, haveibeenpwned.com) and the California and Washington attorney general breach lists.",
  "updated": "2026-12-09",
  "apps": [
   {
@@ -68,7 +68,8 @@
     }
    ],
    "dataSafety": "Shares payment info, user IDs, address, device IDs, app activity and approximate location; several for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.alibaba.aliexpresshd",
@@ -131,7 +132,8 @@
     }
    ],
    "dataSafety": "Shares your name and email for advertising, and purchase history, address and phone to fulfil orders. Collects web browsing history, app activity, search history and account info for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.infonow.bofa",
@@ -193,7 +195,29 @@
     }
    ],
    "dataSafety": "Shares videos (for app features). Collects device IDs, app interactions, search history, crash logs, and optional photos, videos, voice and files. No advertising purposes listed.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Bank of America (NCB Management Services)",
+     "accounts": "Not stated",
+     "data": "Names, addresses, Social Security numbers and loan details held by a debt-collection vendor",
+     "kind": "vendor",
+     "source": "Washington Attorney General",
+     "url": "https://www.atg.wa.gov/data-breach-notifications",
+     "year": 2023,
+     "month": 2
+    },
+    {
+     "title": "Bank of America (PPP loan applications)",
+     "accounts": "Not stated",
+     "data": "Business and owner details from Paycheck Protection Program applications",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Bank%20of%20America",
+     "year": 2020,
+     "month": 4
+    }
+   ]
   },
   {
    "packageName": "com.bestbuy.android",
@@ -261,7 +285,19 @@
     }
    ],
    "dataSafety": "Shares payment info, search history, email and phone for advertising, and device IDs, name, address, photos and precise location for other purposes. Collects purchase history and account info, largely for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Best Buy ([24]7.ai chat vendor)",
+     "accounts": "Not stated",
+     "data": "Payment card details from online orders",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Best%20Buy%20Co.%2C%20Inc.",
+     "year": 2017,
+     "month": 9
+    }
+   ]
   },
   {
    "packageName": "com.booking",
@@ -329,7 +365,8 @@
     }
    ],
    "dataSafety": "Shares device IDs and name for advertising, and photos, videos, voice, calendar, files, address, phone, payment and financial info with others, for bookings. Collects app and search activity, email and account info.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.bumble.app",
@@ -396,7 +433,8 @@
     }
    ],
    "dataSafety": "Shares app interactions, device IDs, email, user IDs and other info for advertising, and approximate location, messages, purchases, name and phone for app features. Collects photos, precise location, contacts (optional), sexual orientation and other sensitive details.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.calm.android",
@@ -458,7 +496,8 @@
     }
    ],
    "dataSafety": "Shares app interactions, device IDs, purchase history, email and user IDs for advertising. Collects fitness info, app activity, approximate location and account info.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.king.candycrushsaga",
@@ -526,7 +565,8 @@
     }
    ],
    "dataSafety": "Shares email, approximate location and device IDs for advertising. Collects installed apps, purchases and app activity for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.lemon.lvoverseas",
@@ -591,7 +631,8 @@
     }
    ],
    "dataSafety": "Shares installed apps for app functionality. Collects approximate location, photos and voice recordings.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.konylabs.capitalone",
@@ -657,7 +698,39 @@
     }
    ],
    "dataSafety": "Shares name, email, user IDs, address, phone, other info, crash logs and diagnostics, not for advertising. The label's collected list shows only device IDs.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Capital One (ransomware)",
+     "accounts": "Not stated",
+     "data": "Names, dates of birth, Social Security numbers, bank account numbers and transaction history",
+     "kind": "breach",
+     "source": "Washington Attorney General",
+     "url": "https://www.atg.wa.gov/data-breach-notifications",
+     "year": 2023,
+     "month": 2
+    },
+    {
+     "title": "Capital One",
+     "accounts": "106 million",
+     "data": "Names, addresses, credit scores, balances; some Social Security and bank account numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Capital%20One",
+     "year": 2019,
+     "month": 3
+    },
+    {
+     "title": "Capital One (account takeovers)",
+     "accounts": "Not stated",
+     "data": "Names, addresses, account numbers and transaction history",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Capital%20One",
+     "year": 2017,
+     "month": 2
+    }
+   ]
   },
   {
    "packageName": "com.squareup.cash",
@@ -725,7 +798,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects payment and financial info, credit score, contacts, photos and approximate location.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "ai.character.app",
@@ -793,7 +867,8 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects email, device IDs, app interactions, search history, chats and other content, crash logs and diagnostics.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.chase.sig.android",
@@ -858,7 +933,59 @@
     }
    ],
    "dataSafety": "Shares name, email, address, installed apps and financial info; several for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Chase (retirement plan reporting bug)",
+     "accounts": "451,809",
+     "data": "Names, addresses, Social Security numbers, bank and payment details",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A.",
+     "year": 2021,
+     "month": 8
+    },
+    {
+     "title": "Chase (shown to another customer)",
+     "accounts": "Not stated",
+     "data": "Personal and account information",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A.",
+     "year": 2021,
+     "month": 5
+    },
+    {
+     "title": "Chase (call center employee)",
+     "accounts": "Not stated",
+     "data": "Names, addresses, account numbers, Social Security numbers, email addresses",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A.",
+     "year": 2020,
+     "month": 4
+    },
+    {
+     "title": "Chase (employee copied data)",
+     "accounts": "Not stated",
+     "data": "Names, addresses, mortgage loan numbers, Social Security numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A.",
+     "year": 2018,
+     "month": 6
+    },
+    {
+     "title": "Chase UCard",
+     "accounts": "465,000",
+     "data": "Prepaid card holders' personal information",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=JPMorgan%20Chase%20Bank%2C%20N.A.",
+     "year": 2013,
+     "month": 12
+    }
+   ]
   },
   {
    "packageName": "com.openai.chatgpt",
@@ -928,7 +1055,8 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising and security. Collects messages, email and approximate location.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.chickfila.cfaflagship",
@@ -993,7 +1121,19 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects name, email, user IDs, purchase history and optional precise location, partly for advertising, plus payment info and phone.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Chick-fil-A (account takeovers)",
+     "accounts": "71,473",
+     "data": "Names, email addresses, membership numbers, partial payment card numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Chick-fil-A%2C%20Inc.",
+     "year": 2022,
+     "month": 12
+    }
+   ]
   },
   {
    "packageName": "com.clue.android",
@@ -1062,7 +1202,8 @@
     }
    ],
    "dataSafety": "Shares email and device IDs for advertising, and name, crash logs and health info for other purposes. Collects cycle and health data you track, fitness info, app interactions and account info.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.coinbase.android",
@@ -1127,7 +1268,29 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects payment info, purchase history, app interactions, name, email, approximate location and other account info, partly for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Coinbase (bribed support contractors)",
+     "accounts": "69,461",
+     "data": "Names, addresses, phone numbers, emails, partial Social Security numbers, ID images, balances",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Coinbase%2C%20Inc.",
+     "year": 2024,
+     "month": 12
+    },
+    {
+     "title": "Coinbase (SMS recovery flaw)",
+     "accounts": "6,000",
+     "data": "Account access and funds",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Coinbase%2C%20Inc.",
+     "year": 2021,
+     "month": 3
+    }
+   ]
   },
   {
    "packageName": "com.costco.app.android",
@@ -1194,7 +1357,19 @@
     }
    ],
    "dataSafety": "Shares app interactions for advertising and other content you add. Collects web browsing history, app activity, emails and in-app messages, partly for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Costco Photo Center (vendor site)",
+     "accounts": "Not stated",
+     "data": "Photo Center account details",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Costco%20Photo%20Center",
+     "year": 2014,
+     "month": 6
+    }
+   ]
   },
   {
    "packageName": "com.creditkarma.mobile",
@@ -1264,7 +1439,8 @@
     }
    ],
    "dataSafety": "Shares device IDs, email and user IDs for advertising, and name, address, phone and other info for other purposes. Collects credit score and other financial info, name, address and user IDs for advertising and personalization.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.discord",
@@ -1330,7 +1506,19 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects messages, contacts, approximate location and app activity; some for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Discord (support vendor)",
+     "accounts": "70,000",
+     "data": "Government ID photos, names, usernames, emails, support messages",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Discord%20Inc.",
+     "year": 2025,
+     "month": 9
+    }
+   ]
   },
   {
    "packageName": "com.disney.disneyplus",
@@ -1393,7 +1581,8 @@
     }
    ],
    "dataSafety": "Shares approximate location, user IDs and device IDs for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.dominospizza",
@@ -1460,7 +1649,8 @@
     }
    ],
    "dataSafety": "Shares installed apps for advertising, plus app interactions, user IDs and device IDs for analytics and marketing. Collects orders, payment info, address, optional precise location, and email and user IDs for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.dd.doordash",
@@ -1527,7 +1717,39 @@
     }
    ],
    "dataSafety": "Shares location, contact details, messages, payment info and order history with other companies. Collects name, email and address for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "DoorDash (2026)",
+     "accounts": "273.9 million",
+     "data": "Email addresses, names, phone numbers, physical addresses",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+     "year": 2026,
+     "month": 10
+    },
+    {
+     "title": "DoorDash",
+     "accounts": "367,476",
+     "data": "Email addresses, geographic locations, names, partial credit card data",
+     "kind": "vendor",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/DoorDash",
+     "year": 2022,
+     "month": 8
+    },
+    {
+     "title": "DoorDash",
+     "accounts": "4.9 million",
+     "data": "Names, email and delivery addresses, phone numbers, hashed passwords; some partial card and driver's license numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=DoorDash%2C%20Inc.",
+     "year": 2019,
+     "month": 5
+    }
+   ]
   },
   {
    "packageName": "com.duckduckgo.mobile.android",
@@ -1586,7 +1808,8 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects app interactions, crash logs and diagnostics, and an optional email address.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.duolingo",
@@ -1655,7 +1878,19 @@
     }
    ],
    "dataSafety": "Shares device IDs and app activity for analytics and advertising. Collects contacts and voice recordings optionally.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Duolingo",
+     "accounts": "2.7 million",
+     "data": "Email addresses, names, spoken languages, usernames",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Duolingo",
+     "year": 2023,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.ebay.mobile",
@@ -1719,7 +1954,8 @@
     }
    ],
    "dataSafety": "Shares device IDs, app activity, contact details and approximate location, some for advertising. Collects messages, payment info and web browsing.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.etsy.android",
@@ -1786,7 +2022,8 @@
     }
    ],
    "dataSafety": "Shares app interactions and search history for advertising, and precise location, device IDs, email and phone for app features and fraud prevention. Collects messages, purchase history and optional payment info and photos.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.expedia.bookings",
@@ -1856,7 +2093,8 @@
     }
    ],
    "dataSafety": "Shares emails, search history and device IDs for advertising. Collects emails, browsing and search history, payment info, account info and optional location, photos and calendar, much of it for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.facebook.katana",
@@ -1932,7 +2170,29 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects contacts, photos, location, app activity and web browsing for advertising and personalization.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Facebook Marketplace",
+     "accounts": "77,267",
+     "data": "Email addresses, geographic locations, names, passwords, phone numbers, social media profiles",
+     "kind": "vendor",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/FacebookMarketplace",
+     "year": 2023,
+     "month": 10
+    },
+    {
+     "title": "Facebook",
+     "accounts": "509.5 million",
+     "data": "Dates of birth, email addresses, employers, genders, geographic locations, names, phone numbers, relationship statuses",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Facebook",
+     "year": 2019,
+     "month": 8
+    }
+   ]
   },
   {
    "packageName": "org.mozilla.firefox",
@@ -1995,7 +2255,8 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Optionally collects approximate location (for sponsored content), email and user IDs (for an account), device IDs, crash logs and app interactions.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.fitbit.FitbitMobile",
@@ -2060,7 +2321,8 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects fitness info, optional health info, photos, voice recordings and precise location, plus name, email, purchase history and app interactions partly for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "org.iggymedia.periodtracker",
@@ -2129,7 +2391,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects health and fitness info, approximate location and app activity; some for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.google.android.gm",
@@ -2198,7 +2461,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects emails, contacts, approximate location and app activity; location and activity are listed for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.android.chrome",
@@ -2268,7 +2532,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects approximate location, app activity and payment info, some for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.docs",
@@ -2333,7 +2598,8 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects files, photos, contacts, messages, account info and approximate location, with no advertising purposes listed.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.bard",
@@ -2407,7 +2673,8 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects chats, files, photos, contacts, calendar, emails, health and fitness info (optional), precise location (optional), and device IDs and app activity partly for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.maps",
@@ -2479,7 +2746,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects precise location, searches, app activity and web browsing, some for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.photos",
@@ -2550,7 +2818,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects photos, videos, contacts, location and device IDs; several for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.translate",
@@ -2609,7 +2878,8 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects account info, approximate location, device IDs, app activity, and optionally photos and contacts. No advertising purposes listed.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.walletnfcrel",
@@ -2676,7 +2946,8 @@
     }
    ],
    "dataSafety": "Shares payment info, name, IDs, address and phone with others for payments and fraud prevention, not advertising. Collects device IDs and app activity partly for advertising, precise location optional, emails and files.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.grindrapp.android",
@@ -2746,7 +3017,8 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects precise location, device IDs, app interactions, email and purchase history for advertising, plus photos, messages and optional HIV status, race and sexual orientation.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.grubhub.android",
@@ -2810,7 +3082,8 @@
     }
    ],
    "dataSafety": "Shares precise and approximate location, phone, device IDs, app activity, installed apps and purchase history for advertising. Collects orders, payment info, messages and optional photos and voice.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.wbd.stream",
@@ -2879,7 +3152,8 @@
     }
    ],
    "dataSafety": "Shares user IDs, other info, device IDs and approximate location for advertising. Collects account info, viewing activity, search history and purchase history, much of it for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.getsomeheadspace.android",
@@ -2944,7 +3218,8 @@
     }
    ],
    "dataSafety": "Shares name, email, user IDs, precise location, device IDs, crash logs and app interactions, none for advertising. Collects account info, approximate location, app activity and search history.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "co.hinge.app",
@@ -3012,7 +3287,8 @@
     }
    ],
    "dataSafety": "Shares app interactions and device IDs for advertising, and photos, approximate location, name, email, user IDs and phone for app features. Collects optional sexual orientation, race, religion and political beliefs.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.hulu.plus",
@@ -3080,7 +3356,8 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects precise and approximate location, device IDs, app activity, name, email and user IDs, all for advertising and personalization.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.indeed.android.jobsearch",
@@ -3149,7 +3426,8 @@
     }
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects resumes and files, messages, emails, web browsing and search history, account info, and device IDs and approximate location for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.instacart.client",
@@ -3214,7 +3492,8 @@
     }
    ],
    "dataSafety": "Shares purchase history, device IDs, contact details, app activity and approximate location for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.instagram.android",
@@ -3290,7 +3569,29 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects contacts, photos, location, app activity and web browsing for advertising and personalization.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Instagram (account recovery bug)",
+     "accounts": "20,225",
+     "data": "Account access: messages, posts, contact details, dates of birth",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Meta%20Platforms",
+     "year": 2026,
+     "month": 4
+    },
+    {
+     "title": "Instagram",
+     "accounts": "6.2 million",
+     "data": "Display names, email addresses, geographic locations, phone numbers, usernames",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Instagram",
+     "year": 2026,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.life360.android.safetymapd",
@@ -3354,7 +3655,19 @@
     }
    ],
    "dataSafety": "Shares precise location, approximate location and fitness info. Collects messages, contacts and photos.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Life360",
+     "accounts": "442,519",
+     "data": "Email addresses, names, phone numbers",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Life360",
+     "year": 2024,
+     "month": 3
+    }
+   ]
   },
   {
    "packageName": "com.linkedin.android",
@@ -3423,7 +3736,29 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects contacts, calendar, messages, approximate location and optional race, ethnicity and sexual orientation; many for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "LinkedIn Scraped Data (2021)",
+     "accounts": "125.7 million",
+     "data": "Education levels, email addresses, genders, geographic locations, job titles, names, social media profiles",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/LinkedInScrape",
+     "year": 2021,
+     "month": 4
+    },
+    {
+     "title": "LinkedIn",
+     "accounts": "164.6 million",
+     "data": "Email addresses, passwords",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/LinkedIn",
+     "year": 2012,
+     "month": 5
+    }
+   ]
   },
   {
    "packageName": "me.lyft.android",
@@ -3488,7 +3823,8 @@
     }
    ],
    "dataSafety": "Shares approximate and precise location, name, email, phone and device IDs; some for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.mcdonalds.app",
@@ -3553,7 +3889,8 @@
     }
    ],
    "dataSafety": "Shares payment info, app activity, searches and device IDs, some for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.facebook.orca",
@@ -3629,7 +3966,29 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects messages, contacts, photos, location and app activity; many are listed for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Facebook Marketplace",
+     "accounts": "77,267",
+     "data": "Email addresses, geographic locations, names, passwords, phone numbers, social media profiles",
+     "kind": "vendor",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/FacebookMarketplace",
+     "year": 2023,
+     "month": 10
+    },
+    {
+     "title": "Facebook",
+     "accounts": "509.5 million",
+     "data": "Dates of birth, email addresses, employers, genders, geographic locations, names, phone numbers, relationship statuses",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Facebook",
+     "year": 2019,
+     "month": 8
+    }
+   ]
   },
   {
    "packageName": "com.microsoft.office.officehubrow",
@@ -3699,7 +4058,8 @@
     }
    ],
    "dataSafety": "Shares device IDs, user IDs, approximate location, app interactions and other actions for advertising. Collects files, photos, videos, voice, purchase history and search history.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.microsoft.emmx",
@@ -3767,7 +4127,8 @@
     }
    ],
    "dataSafety": "Shares approximate and precise location for app features, and user IDs for analytics. Collects optional browsing history, payment info, contacts, files and voice, plus user IDs and other info for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.microsoft.office.outlook",
@@ -3838,7 +4199,8 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects emails and contacts for app functionality.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.microsoft.teams",
@@ -3898,7 +4260,8 @@
     }
    ],
    "dataSafety": "Shares your name for app features only. Collects messages, files, photos, videos, voice recordings, calendar, contacts and optional precise location. No advertising purposes listed.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.myfitnesspal.android",
@@ -3964,7 +4327,19 @@
     }
    ],
    "dataSafety": "Shares user IDs, precise location and device IDs, some for advertising. Collects fitness info and email.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "MyFitnessPal",
+     "accounts": "143.6 million",
+     "data": "Email addresses, ip addresses, passwords, usernames",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/MyFitnessPal",
+     "year": 2018,
+     "month": 2
+    }
+   ]
   },
   {
    "packageName": "com.netflix.mediaclient",
@@ -4027,7 +4402,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects approximate location, app activity, device IDs and email for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.nextdoor",
@@ -4094,7 +4470,8 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising, and app interactions, crash logs, payment info, name and email for other purposes. Collects address, optional precise location and contacts, posts, messages, web browsing history and account info, much of it for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.pandora.android",
@@ -4162,7 +4539,8 @@
     }
    ],
    "dataSafety": "Shares device IDs, approximate location, email, user IDs, other info and voice recordings for advertising. Collects precise location (optional), purchase and search history, and app activity for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.cbs.app",
@@ -4224,7 +4602,19 @@
     }
    ],
    "dataSafety": "Shares name, email, user IDs, device IDs and app interactions for advertising, plus crash logs and in-app messages. Oddly, the same label also says no data is collected.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "CBS Interactive",
+     "accounts": "Not stated",
+     "data": "Names, usernames, passwords and dates of birth",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=CBS%20Interactive%2C%20Inc.",
+     "year": 2018,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.paypal.android.p2pmobile",
@@ -4294,7 +4684,19 @@
     }
    ],
    "dataSafety": "Shares email for advertising. Collects payment info, credit score, purchases, contacts and location.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "PayPal (account takeovers)",
+     "accounts": "34,942",
+     "data": "Names, addresses, Social Security numbers, tax IDs, dates of birth",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=PayPal%2C%20Inc.",
+     "year": 2022,
+     "month": 12
+    }
+   ]
   },
   {
    "packageName": "com.peacocktv.peacockandroid",
@@ -4357,7 +4759,8 @@
     }
    ],
    "dataSafety": "Shares approximate location, device IDs, app interactions, name, email, user IDs and address for advertising. Collects viewing and search activity, installed apps and account info, almost all for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.pinterest",
@@ -4426,7 +4829,19 @@
     }
    ],
    "dataSafety": "Shares name, email, purchase history, location, web browsing and app activity for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Pinterest (account takeovers)",
+     "accounts": "Not stated",
+     "data": "Email addresses and passwords reused from other sites",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Pinterest",
+     "year": 2017,
+     "month": 11
+    }
+   ]
   },
   {
    "packageName": "tv.pluto.android",
@@ -4488,7 +4903,19 @@
     }
    ],
    "dataSafety": "Shares approximate location and device IDs for advertising, and name, email, crash logs and diagnostics for other purposes. Collects optional account info, app actions, approximate location and device IDs.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Pluto TV",
+     "accounts": "3.2 million",
+     "data": "Dates of birth, device information, email addresses, genders, ip addresses, names, passwords, social media profiles, usernames",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/PlutoTV",
+     "year": 2018,
+     "month": 10
+    }
+   ]
   },
   {
    "packageName": "com.nianticlabs.pokemongo",
@@ -4551,7 +4978,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects precise location, device IDs, email and purchases for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.robinhood.android",
@@ -4620,7 +5048,19 @@
     }
    ],
    "dataSafety": "Shares payment and financial info, name, user IDs, address and phone, not for advertising. Collects device IDs, name, email, user IDs, approximate location and other info for advertising, plus optional contacts, photos and files.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Robinhood",
+     "accounts": "5 million",
+     "data": "Email addresses",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Robinhood",
+     "year": 2021,
+     "month": 11
+    }
+   ]
   },
   {
    "packageName": "com.roblox.client",
@@ -4683,7 +5123,19 @@
     }
    ],
    "dataSafety": "Shares user IDs, device IDs, voice recordings, purchases and approximate location; some for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Roblox",
+     "accounts": "52,458",
+     "data": "Account balances, email addresses, ip addresses, purchases, usernames",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Roblox",
+     "year": 2016,
+     "month": 7
+    }
+   ]
   },
   {
    "packageName": "com.shazam.android",
@@ -4747,7 +5199,8 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects crash logs, diagnostics, app interactions, search history, approximate location, and optional device IDs, email and purchase history, some for personalization.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.zzkko",
@@ -4813,7 +5266,19 @@
     }
    ],
    "dataSafety": "Shares name, email, address, user IDs and app activity, some for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "SHEIN",
+     "accounts": "39.1 million",
+     "data": "Email addresses, passwords",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/SHEIN",
+     "year": 2018,
+     "month": 6
+    }
+   ]
   },
   {
    "packageName": "org.thoughtcrime.securesms",
@@ -4867,7 +5332,8 @@
     }
    ],
    "dataSafety": "No data shared or collected, per the label.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.snapchat.android",
@@ -4935,7 +5401,19 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects contacts, precise location, purchases, installed apps and web browsing, many for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Snapchat",
+     "accounts": "4.6 million",
+     "data": "Geographic locations, phone numbers, usernames",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Snapchat",
+     "year": 2014,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.soundcloud.android",
@@ -4998,7 +5476,19 @@
     }
    ],
    "dataSafety": "Shares app interactions, device IDs and other info for advertising, and payment info for payments. Collects app interactions, search history, content and device IDs, partly for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "SoundCloud",
+     "accounts": "29.8 million",
+     "data": "Avatars, email addresses, geographic locations, names, profile statistics, usernames",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/SoundCloud",
+     "year": 2025,
+     "month": 12
+    }
+   ]
   },
   {
    "packageName": "com.spotify.music",
@@ -5071,7 +5561,19 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects email, app activity, device IDs and other info for advertising; optional precise location, contacts and photos.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Spotify (bug shared data with partners)",
+     "accounts": "Not stated",
+     "data": "Email addresses, display names, passwords, gender, dates of birth",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Spotify%20USA%20Inc.",
+     "year": 2020,
+     "month": 4
+    }
+   ]
   },
   {
    "packageName": "com.starbucks.mobilecard",
@@ -5136,7 +5638,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects device IDs, contact details, purchases and app activity for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.strava",
@@ -5203,7 +5706,8 @@
     }
    ],
    "dataSafety": "Shares device IDs, crash logs and diagnostics. Collects GPS activities, optional health and fitness info, photos and contacts, plus email, user IDs, purchases and activity partly for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.kiloo.subwaysurf",
@@ -5267,7 +5771,8 @@
     }
    ],
    "dataSafety": "Shares purchase history, approximate location, app interactions, other actions and user IDs for advertising, plus device IDs and diagnostics. Collects the same, mostly for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "org.telegram.messenger",
@@ -5328,7 +5833,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects messages, contacts, location and media only for app functionality.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.einnovation.temu",
@@ -5390,7 +5896,8 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects payment info, photos and approximate location.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.thehomedepot",
@@ -5453,7 +5960,29 @@
     }
    ],
    "dataSafety": "Shares device IDs, search history, user IDs and other info for advertising, plus location, photos, voice, payment and purchase info for app features. Collects account, purchase and location data.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "The Home Depot",
+     "accounts": "56 million cards",
+     "data": "Payment card details",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=The%20Home%20Depot%2C%20Inc.",
+     "year": 2014,
+     "month": 9
+    },
+    {
+     "title": "The Home Depot (insider)",
+     "accounts": "1,200+ in California",
+     "data": "Customer details from credit applications",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=The%20Home%20Depot%2C%20Inc.",
+     "year": 2014,
+     "month": 2
+    }
+   ]
   },
   {
    "packageName": "com.weather.Weather",
@@ -5519,7 +6048,8 @@
     }
    ],
    "dataSafety": "Shares approximate location for advertising, and app interactions, search history, device IDs, precise location, name, email and user IDs for other purposes. Collects optional approximate and precise location for advertising and personalization.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.instagram.barcelona",
@@ -5595,7 +6125,29 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects location, photos, contacts, app activity and web browsing for advertising and personalization.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Instagram (account recovery bug)",
+     "accounts": "20,225",
+     "data": "Account access: messages, posts, contact details, dates of birth",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Meta%20Platforms",
+     "year": 2026,
+     "month": 4
+    },
+    {
+     "title": "Instagram",
+     "accounts": "6.2 million",
+     "data": "Display names, email addresses, geographic locations, phone numbers, usernames",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Instagram",
+     "year": 2026,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.zhiliaoapp.musically",
@@ -5663,7 +6215,8 @@
     }
    ],
    "dataSafety": "Shares photos, videos, voice and user IDs for analytics. Collects contacts, location, web browsing, purchases and app activity, many for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.tinder",
@@ -5730,7 +6283,8 @@
     }
    ],
    "dataSafety": "Shares photos, device IDs, app activity, contact details and approximate location. Collects optional sexual orientation.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.tubitv",
@@ -5796,7 +6350,8 @@
     }
    ],
    "dataSafety": "Shares app interactions, other actions, device IDs, email and user IDs for advertising. Collects viewing and search activity, device IDs and optional location, mostly for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "tv.twitch.android.app",
@@ -5864,7 +6419,8 @@
     }
    ],
    "dataSafety": "Shares approximate location, device IDs, email, user IDs and other actions for advertising, and messages for safety. Collects photos, videos, messages, purchase history and app activity.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.ubercab",
@@ -5936,7 +6492,39 @@
     }
    ],
    "dataSafety": "Shares app activity and search history for advertising. Collects precise location, payment info, contact details, messages and contacts; many for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Uber (service provider)",
+     "accounts": "149,346",
+     "data": "Driver's license images, names, addresses, dates of birth, license numbers",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2026,
+     "month": 10
+    },
+    {
+     "title": "Uber",
+     "accounts": "57 million",
+     "data": "Names, email addresses, phone numbers; driver's license numbers for 600,000 drivers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2016,
+     "month": 10
+    },
+    {
+     "title": "Uber (driver database)",
+     "accounts": "50,000 drivers",
+     "data": "Driver names and driver's license numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2014,
+     "month": 5
+    }
+   ]
   },
   {
    "packageName": "com.ubercab.eats",
@@ -6008,7 +6596,39 @@
     }
    ],
    "dataSafety": "Shares device IDs, order history, searches and contact details for advertising. Collects precise location and contacts.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Uber (service provider)",
+     "accounts": "149,346",
+     "data": "Driver's license images, names, addresses, dates of birth, license numbers",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2026,
+     "month": 10
+    },
+    {
+     "title": "Uber",
+     "accounts": "57 million",
+     "data": "Names, email addresses, phone numbers; driver's license numbers for 600,000 drivers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2016,
+     "month": 10
+    },
+    {
+     "title": "Uber (driver database)",
+     "accounts": "50,000 drivers",
+     "data": "Driver names and driver's license numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Uber%20Technologies%2C%20Inc.",
+     "year": 2014,
+     "month": 5
+    }
+   ]
   },
   {
    "packageName": "com.venmo",
@@ -6072,7 +6692,8 @@
     }
    ],
    "dataSafety": "No data shared, per the label. Collects contacts optionally.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.walmart.android",
@@ -6142,7 +6763,8 @@
     }
    ],
    "dataSafety": "Shares email, user IDs and device IDs for advertising. Collects precise location, health and payment info, app activity and searches.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.waze",
@@ -6203,7 +6825,8 @@
     }
    ],
    "dataSafety": "Shares device IDs for analytics and advertising. Collects precise location, searches and address for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.whatsapp",
@@ -6265,7 +6888,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects location, user IDs, device IDs and app activity, some for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.contextlogic.wish",
@@ -6330,7 +6954,8 @@
     }
    ],
    "dataSafety": "Shares device IDs, email and phone number for advertising. Collects payment info, purchase history, address, precise location, search history and app activity, partly for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.twitter.android",
@@ -6401,7 +7026,29 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects location, contacts, messages, web browsing and installed apps; several are listed for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Twitter",
+     "accounts": "6.7 million",
+     "data": "Bios, email addresses, geographic locations, names, phone numbers, profile photos, usernames",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Twitter",
+     "year": 2022,
+     "month": 1
+    },
+    {
+     "title": "Twitter (200M)",
+     "accounts": "211.5 million",
+     "data": "Email addresses, names, social media profiles, usernames",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Twitter200M",
+     "year": 2021,
+     "month": 1
+    }
+   ]
   },
   {
    "packageName": "com.yelp.android",
@@ -6468,7 +7115,8 @@
     }
    ],
    "dataSafety": "Shares email, user IDs, approximate and precise location, device IDs, app interactions and search history for advertising. Collects reviews, photos, messages, purchase history and account info, much of it for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.google.android.youtube",
@@ -6542,7 +7190,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects purchase history, web browsing, location, search history, installed apps and contact details for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.zillow.android.zillowmap",
@@ -6611,7 +7260,8 @@
     }
    ],
    "dataSafety": "Shares app interactions, search history, posts, email, user IDs and device IDs for advertising, and photos and files for app features. Collects optional precise location, contact details and files.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "us.zoom.videomeetings",
@@ -6675,7 +7325,8 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects messages, contacts, photos, audio and optional precise location for app functionality; name for advertising.",
-   "breachesChecked": false
+   "breachesChecked": true,
+   "breaches": []
   }
  ]
 }

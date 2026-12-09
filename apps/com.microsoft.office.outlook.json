@@ -73,5 +73,17 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "domains": [
+   "outlook.com",
+   "hotmail.com",
+   "live.com"
+  ],
+  "names": [
+   "Microsoft"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

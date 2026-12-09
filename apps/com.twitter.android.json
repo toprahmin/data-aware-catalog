@@ -73,5 +73,37 @@
   "email": [],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "twitter.com"
+  ],
+  "names": [
+   "X Corp",
+   "Twitter"
+  ],
+  "list": [
+   {
+    "id": "hibp:Twitter",
+    "date": "2022-01",
+    "title": "Twitter",
+    "accounts": "6.7 million",
+    "data": "Bios, email addresses, geographic locations, names, phone numbers, profile photos, usernames",
+    "kind": "scrape",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Twitter"
+   },
+   {
+    "id": "hibp:Twitter200M",
+    "date": "2021-01",
+    "title": "Twitter (200M)",
+    "accounts": "211.5 million",
+    "data": "Email addresses, names, social media profiles, usernames",
+    "kind": "scrape",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Twitter200M"
+   }
+  ],
+  "checked": "2026-12-09"
+ }
 }

@@ -70,5 +70,14 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "names": [
+   "Pandora Media",
+   "Sirius XM",
+   "SiriusXM"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

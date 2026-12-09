@@ -66,5 +66,23 @@
   ],
   "gpc": false
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Life360"
+  ],
+  "list": [
+   {
+    "id": "hibp:Life360",
+    "date": "2024-03",
+    "title": "Life360",
+    "accounts": "442,519",
+    "data": "Email addresses, names, phone numbers",
+    "kind": "scrape",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Life360"
+   }
+  ],
+  "checked": "2026-12-09"
+ }
 }

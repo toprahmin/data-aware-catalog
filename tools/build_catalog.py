@@ -15,6 +15,7 @@ import datetime
 import glob
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -37,6 +38,32 @@ def fail(path, msg):
 def pretty_date(iso):
     d = datetime.date.fromisoformat(iso)
     return f"{d.strftime('%b')} {d.day}, {d.year}"
+
+
+BREACH_KINDS = {"breach", "scrape", "vendor"}
+
+
+def check_breaches(path, b):
+    """Checks a record's breach history and returns (breaches for the app, whether it was checked)."""
+    out = []
+    for e in b.get("list", []):
+        for k in ("id", "date", "title", "accounts", "data", "kind", "source", "url"):
+            if not isinstance(e.get(k), str) or not e[k]:
+                fail(path, f"breach '{e.get('id')}' needs '{k}'")
+        if not re.fullmatch(r"\d{4}-\d{2}", e["date"]):
+            fail(path, f"breach '{e['id']}' date must be YYYY-MM")
+        if e["kind"] not in BREACH_KINDS:
+            fail(path, f"breach '{e['id']}' kind must be one of {sorted(BREACH_KINDS)}")
+        if not e["url"].startswith("https://"):
+            fail(path, f"breach '{e['id']}' needs an https url")
+        year, month = map(int, e["date"].split("-"))
+        out.append({k: e[k] for k in ("title", "accounts", "data", "kind", "source", "url")} | {"year": year, "month": month})
+    for e in b.get("ignored", []):
+        if not e.get("id") or not e.get("why"):
+            fail(path, "every ignored breach needs an 'id' and a 'why'")
+    if b.get("checked"):
+        datetime.date.fromisoformat(b["checked"])
+    return out, bool(b.get("checked"))
 
 
 def profile(path):
@@ -70,6 +97,7 @@ def profile(path):
     for key in r.get("noOptOut", []):
         if key not in LEVELS:
             fail(path, f"noOptOut has unknown key '{key}'")
+    breaches, checked = check_breaches(path, r.get("breaches") or {})
     o = r["optOut"]
     return {
         "packageName": r["packageName"],
@@ -92,7 +120,8 @@ def profile(path):
         },
         "sources": r["sources"],
         "dataSafety": r.get("dataSafety", ""),
-        "breachesChecked": False,
+        "breachesChecked": checked,
+        "breaches": breaches,
     }
 
 
@@ -105,7 +134,7 @@ def build():
     catalog = {
         "version": 2,
         "sample": False,
-        "note": "Grades come from each app's own privacy policy and Google Play data safety label. Breach history isn't checked yet.",
+        "note": "Grades come from each app's own privacy policy and Google Play data safety label. Breach history comes from Have I Been Pwned (CC BY 4.0, haveibeenpwned.com) and the California and Washington attorney general breach lists.",
         "updated": newest,
         "apps": apps,
     }

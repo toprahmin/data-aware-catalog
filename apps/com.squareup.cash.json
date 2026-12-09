@@ -70,5 +70,17 @@
  },
  "noOptOut": [
   "ai"
- ]
+ ],
+ "breaches": {
+  "domains": [
+   "squareup.com"
+  ],
+  "names": [
+   "Block, Inc.",
+   "Cash App",
+   "Square"
+  ],
+  "list": [],
+  "checked": "2026-12-09"
+ }
 }

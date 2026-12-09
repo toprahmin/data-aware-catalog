@@ -1,0 +1,110 @@
+{
+ "com.android.chrome": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.fitbit.FitbitMobile": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.apps.bard": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.apps.docs": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.apps.maps": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.apps.photos": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.apps.translate": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.apps.walletnfcrel": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.gm": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.youtube": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.konylabs.capitalone": [
+  {
+   "id": "ca:capital one:08/09/2018",
+   "date": "2017-01",
+   "title": "Capital One",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Capital%20One"
+  }
+ ],
+ "com.wbd.stream": [
+  {
+   "id": "ca:home box office:10/30/2017",
+   "date": "2017-05",
+   "title": "Home Box Office, Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Home%20Box%20Office%2C%20Inc."
+  }
+ ]
+}

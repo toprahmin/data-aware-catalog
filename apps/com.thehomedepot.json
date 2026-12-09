@@ -66,5 +66,33 @@
   "gpc": true,
   "phone": "1-800-394-1326"
  },
- "noOptOut": []
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Home Depot"
+  ],
+  "list": [
+   {
+    "id": "ca:home depot:09/09/2014",
+    "date": "2014-09",
+    "title": "The Home Depot",
+    "accounts": "56 million cards",
+    "data": "Payment card details",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=The%20Home%20Depot%2C%20Inc."
+   },
+   {
+    "id": "ca:home depot:02/10/2014",
+    "date": "2014-02",
+    "title": "The Home Depot (insider)",
+    "accounts": "1,200+ in California",
+    "data": "Customer details from credit applications",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=The%20Home%20Depot%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-09"
+ }
 }
