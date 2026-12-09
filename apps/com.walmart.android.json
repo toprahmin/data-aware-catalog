@@ -1,0 +1,76 @@
+{
+ "packageName": "com.walmart.android",
+ "name": "Walmart",
+ "developer": "Walmart",
+ "group": "Shopping",
+ "color": "#0071DC",
+ "domain": "walmart.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Walmart Customer Privacy Notice",
+   "url": "https://corporate.walmart.com/privacy-security/walmart-privacy-notice"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.walmart.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares email, user IDs and device IDs for advertising. Collects precise location, health and payment info, app activity and searches.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Discloses information to advertising technology providers for targeted advertising. The label lists email, user IDs and device IDs as shared for advertising.",
+   "quote": "Advertising Technology Providers include ad servers, advertising agencies, technology vendors that support media buying and selling, and research firms.",
+   "optOut": "Use 'Your Privacy Choices' at the bottom of walmart.com, or email globalprivacy@wal-mart.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your information for targeted and interest-based advertising.",
+   "quote": "Performing and providing advertising and marketing services, including targeted advertising.",
+   "optOut": "See 'Interest-Based Advertising Preferences' in the notice; use 'Your Privacy Choices' on walmart.com."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location with your consent, for store and app features. The label lists it for app functionality and personalization, not shared.",
+   "quote": "Also, depending on your device’s settings and with your consent, we may collect precise geolocation information.",
+   "optOut": "Phone: Settings > Apps > Walmart > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Can import your phone contacts if you allow it, for app features.",
+   "quote": "such as voice search, scanning bar codes for online search or mobile scan & go, or importing your mobile contacts.",
+   "optOut": "Phone: Settings > Apps > Walmart > Permissions > Contacts > Don't allow."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects data such as biometrics (for eyeglass try-on) and family health details, and says it may make inferences from sensitive data to promote products. It says it doesn't sell or share biometrics.",
+   "quote": "We use information that may be considered Sensitive Personal Information under state laws for each of the purposes described above and may make inferences about customers, which we may use to promote certain products or services."
+  },
+  "ret": {
+   "level": null,
+   "reason": "Says only that data is disposed of according to internal retention policies, with no periods given.",
+   "quote": "We dispose of the personal information we collect in accordance with Walmart’s retention policies and procedures."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses information to improve its services, including training its AI. No opt-out is described.",
+   "quote": "Undertaking activities to verify or maintain the quality or safety of our services or devices and to improve, upgrade, or enhance them, such as training our AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Walmart privacy notice",
+    "url": "https://corporate.walmart.com/privacy-security/walmart-privacy-notice"
+   }
+  ],
+  "email": [
+   "globalprivacy@wal-mart.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

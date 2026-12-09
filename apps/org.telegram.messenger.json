@@ -1,0 +1,67 @@
+{
+ "packageName": "org.telegram.messenger",
+ "name": "Telegram",
+ "developer": "Telegram FZ-LLC",
+ "group": "Messaging",
+ "color": "#26A5E4",
+ "domain": "telegram.org",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Telegram Privacy Policy",
+   "url": "https://telegram.org/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=org.telegram.messenger&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects messages, contacts, location and media only for app functionality.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The policy doesn't describe selling data, and the label says nothing is shared with other companies."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Shows ads only in large public channels, based on the channel's language and an area guessed from your phone number, not a personal profile.",
+   "quote": "In large public one-to-many channels (with 1,000 subscribers or more), and public search results, ads may be shown based on the language of the content – however, that language may be common to several different countries."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location only when you use location features. The label lists location as optional and for app functionality only.",
+   "optOut": "Phone: Settings > Apps > Telegram > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores cloud chats and media on its servers, and syncs your contacts with your permission.",
+   "quote": "We ask your permission before syncing your contacts.",
+   "optOut": "In Telegram: Settings > Privacy and Security > Data Settings > turn off Sync Contacts and Delete Synced Contacts."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "Deleting your account removes all messages, media and contacts stored in the Telegram cloud.",
+   "quote": "Deleting your account removes all messages, media, contacts and every other piece of data you store in the Telegram cloud.",
+   "optOut": "telegram.org deactivation page, or Settings > Privacy and Security > Delete my account If away for."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The privacy policy doesn't say whether your messages or content are used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Account deletion",
+    "url": "https://my.telegram.org/auth?to=delete"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

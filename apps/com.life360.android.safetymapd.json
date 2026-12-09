@@ -1,0 +1,70 @@
+{
+ "packageName": "com.life360.android.safetymapd",
+ "name": "Life360",
+ "developer": "Life360",
+ "group": "Maps and travel",
+ "color": "#7A4DFF",
+ "domain": "life360.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Life360 Privacy Policy",
+   "url": "https://legal.corp.life360.com/hc/en-us/articles/16038777217175-Life360-Privacy-Policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.life360.android.safetymapd&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares precise location, approximate location and fitness info. Collects messages, contacts and photos.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Discloses precise location, movement data and other information to business partners for their own monetization, where the law allows.",
+   "quote": "we also disclose certain information, including precise geolocation data, movement data, and other information, about your use of our Services to select business partners for their own uses, including to combine with other information to derive insights and analytics and use for their own monetization purposes.",
+   "optOut": "In Life360: Settings > Privacy > Your Privacy Choices > turn off sharing with partners. Or email privacy@life360.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Gives device IDs, activity and a hashed email to advertising partners for ads on Life360 and on other companies' sites and apps.",
+   "quote": "We also disclose certain information, such as device and advertising identifiers and activity information collected through Tracking Technologies and a hashed version of your email, to advertising partners",
+   "optOut": "In Life360: Settings > Privacy > Your Privacy Choices."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise GPS location and motion data constantly, and discloses it to business partners.",
+   "optOut": "In Life360: Settings > Privacy > Your Privacy Choices."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores messages, photos and videos you send to your Circle.",
+   "quote": "We collect information when you message other members of your Circle through use of our Services, and any photos or videos you send via the app to other members of your Circles."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects driving events and motion activity, and shares movement data with business partners."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as reasonably necessary, with periods depending on purpose.",
+   "optOut": "Email privacy@life360.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Life360 privacy policy",
+    "url": "https://legal.corp.life360.com/hc/en-us/articles/16038777217175-Life360-Privacy-Policy"
+   }
+  ],
+  "email": [
+   "privacy@life360.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}

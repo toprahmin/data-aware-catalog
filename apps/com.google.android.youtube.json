@@ -1,0 +1,80 @@
+{
+ "packageName": "com.google.android.youtube",
+ "name": "YouTube",
+ "developer": "Google LLC",
+ "group": "Entertainment",
+ "color": "#FF0000",
+ "domain": "youtube.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Google Privacy Policy (effective November 30, 2026)",
+   "url": "https://policies.google.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.youtube&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects purchase history, web browsing, location, search history, installed apps and contact details for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Google says it does not sell your personal information and does not \"share\" it as California law defines it. It discloses data to service providers.",
+   "quote": "Google does not sell your personal information."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Personalized ads draw on activity across Google services. The data safety label lists web browsing history, installed apps and search history as used for advertising.",
+   "quote": "Depending on your settings, we may also show you personalized ads based on your interests, activity, or personalized content from Google services.",
+   "optOut": "myadcenter.google.com > Personalized ads > Off."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects approximate location, and precise location if you allow it. Google says it doesn't share it with other companies.",
+   "quote": "Depending on these settings, this may include precise location data, for example GPS data for Android features like navigation or finding your phone.",
+   "optOut": "Phone: Settings > Apps > YouTube > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores the videos, comments and other content you upload."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Doesn't use sensitive categories like health or religion for ads. Health data covered by state health laws is processed with consent.",
+   "quote": "We don’t show you personalized ads based on sensitive categories, such as race, religion, sexual orientation, or health."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "You can delete activity yourself at any time, set it to auto-delete, or delete your whole account.",
+   "quote": "Across many of our services, you can adjust history and personalization controls to make choices about whether we save some types of data in your Google Account and how we use it to personalize your experience.",
+   "optOut": "myactivity.google.com > Web & App Activity / YouTube History / Timeline > Auto-delete, or Delete activity."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Google uses publicly available information, which includes public YouTube videos and comments, to train its AI models. There's no opt-out for Google's own training.",
+   "quote": "For example, we use publicly available information to help train Google’s AI models and build products and features like Google Translate, Gemini Apps, and Cloud AI capabilities."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "My Ad Center",
+    "url": "https://myadcenter.google.com/"
+   },
+   {
+    "label": "Activity controls",
+    "url": "https://myactivity.google.com/activitycontrols"
+   },
+   {
+    "label": "Delete your Google data",
+    "url": "https://myaccount.google.com/delete-services-or-account"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "packageName": "com.whatsapp",
+ "name": "WhatsApp",
+ "developer": "WhatsApp LLC",
+ "group": "Messaging",
+ "color": "#25D366",
+ "domain": "whatsapp.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "WhatsApp Privacy Policy (effective January 4, 2021)",
+   "url": "https://www.whatsapp.com/legal/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.whatsapp&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects location, user IDs, device IDs and app activity, some for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The policy doesn't mention selling. It shares information with service providers and the other Meta companies."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "The 2021 policy doesn't describe ads, but the data safety label now lists location, user IDs and device IDs as used for advertising, for the ads in the Updates tab.",
+   "optOut": "In WhatsApp: Settings > Accounts Center > Ad preferences."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location only with your permission when you use location features like sharing your location; approximate location otherwise.",
+   "quote": "We collect and use precise location information from your device with your permission when you choose to use location-related features, like when you decide to share your location with your contacts or view locations nearby or locations others have shared with you.",
+   "optOut": "Phone: Settings > Apps > WhatsApp > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "If you allow it, regularly uploads the phone numbers in your address book, including people who don't use WhatsApp. Messages are end-to-end encrypted.",
+   "quote": "You can use the contact upload feature and provide us, if permitted by applicable laws, with the phone numbers in your address book on a regular basis, including those of users of our Services and your other contacts.",
+   "optOut": "Phone: Settings > Apps > WhatsApp > Permissions > Contacts > Don't allow."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Doesn't collect health, biometric or financial account data beyond optional payments."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as necessary. Deleting your account in the app deletes undelivered messages and other information.",
+   "quote": "You can delete your WhatsApp account at any time (including if you want to revoke your consent to our use of your information pursuant to applicable law) using our in-app delete my account feature.",
+   "optOut": "In WhatsApp: Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The privacy policy, last updated in 2021, says nothing about AI or Meta AI chats."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "WhatsApp privacy policy",
+    "url": "https://www.whatsapp.com/legal/privacy-policy"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

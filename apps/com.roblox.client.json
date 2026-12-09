@@ -1,0 +1,70 @@
+{
+ "packageName": "com.roblox.client",
+ "name": "Roblox",
+ "developer": "Roblox Corporation",
+ "group": "Games",
+ "color": "#E2231A",
+ "domain": "roblox.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Roblox Privacy and Cookie Policy",
+   "url": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.roblox.client&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares user IDs, device IDs, voice recordings, purchases and approximate location; some for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "With your consent, discloses information to advertisers. The label lists user IDs, device IDs and approximate location as shared for advertising.",
+   "quote": "With your consent, Roblox will disclose information collected from or about you with advertisers"
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Uses your information to pick ads for you and measure them.",
+   "quote": "to select advertisements for you, or measure and improve advertising effectiveness"
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects location only at the country or region level, never precise location.",
+   "quote": "We collect location at the country or region level; we do not collect precise geolocation data."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores voice chat recordings, and can import contacts if you opt in, keeping only those that match Roblox users.",
+   "quote": "Such information will only be retained in case of matches with existing Roblox users."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Monitors and stores voice chat recordings. Camera video for avatar animation is processed on your phone and not shared.",
+   "quote": "Video used to generate animation key frames is processed on your device and is not shared with Roblox or any third parties."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "De-identifies or deletes data when it's no longer needed, with no set periods.",
+   "quote": "When we no longer require your Personal Information, we will de-identify or delete the information."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "May use content that you and other users post for AI training. No opt-out is described.",
+   "quote": "we may use the content you and other users have posted for training"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Roblox privacy policy",
+    "url": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

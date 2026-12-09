@@ -1,0 +1,71 @@
+{
+ "packageName": "com.starbucks.mobilecard",
+ "name": "Starbucks",
+ "developer": "Starbucks Coffee Company",
+ "group": "Shopping",
+ "color": "#00704A",
+ "domain": "starbucks.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Starbucks Privacy Notice (revised January 22, 2026)",
+   "url": "https://www.starbucks.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.starbucks.mobilecard&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects device IDs, contact details, purchases and app activity for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it may sell or share personal information for targeted advertising, with an opt-out. It doesn't knowingly do this for customers under 18.",
+   "quote": "You may have the right to opt-out of your personal information being sold or shared for purposes of targeted advertising.",
+   "optOut": "'Do Not Sell or Share My Personal Information' link on starbucks.com, or email privacy@starbucks.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your information for targeted advertising, which it describes as cross-contextual and online behavioral advertising.",
+   "quote": "We may process your information to provide you with targeted advertising (also known as cross-contextual advertising and online behavioral advertising) and offers and promotions that you may be interested in.",
+   "optOut": "'Your Privacy Choices' on starbucks.com."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects approximate location, and precise location if you allow it, for features like finding stores. The label lists location for app functionality only.",
+   "optOut": "Phone: Settings > Apps > Starbucks > Permissions > Location."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access contacts. The label lists only optional photos."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects health details only if you report a health event related to Starbucks, and treats precise location as sensitive.",
+   "quote": "Consumer Health Related Data – We may collect information that you provide to us when reporting an event related to your health as a result of an experience at Starbucks."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed for the services and legal requirements. You can ask for deletion.",
+   "quote": "Deletion – You may have the right to request that we delete information that we collected from you and retained, subject to certain exceptions.",
+   "optOut": "Email privacy@starbucks.com, or use 'Your Privacy Choices' on starbucks.com."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The notice doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Starbucks privacy notice",
+    "url": "https://www.starbucks.com/privacy"
+   }
+  ],
+  "email": [
+   "privacy@starbucks.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}

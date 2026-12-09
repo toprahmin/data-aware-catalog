@@ -1,0 +1,76 @@
+{
+ "packageName": "com.openai.chatgpt",
+ "name": "ChatGPT",
+ "developer": "OpenAI",
+ "group": "Work and productivity",
+ "color": "#10A37F",
+ "domain": "openai.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "OpenAI US Privacy Policy (last updated September 10, 2026)",
+   "url": "https://openai.com/policies/us-privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.openai.chatgpt&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for advertising and security. Collects messages, email and approximate location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Doesn't sell data, but depending on your choices shares limited data with marketing partners to promote OpenAI on other sites.",
+   "quote": "Depending upon your choices, we may share limited data with select marketing partners for purposes of promoting our products and services to you on third-party properties.",
+   "optOut": "ChatGPT: Settings > Data Controls > marketing privacy control. Global Privacy Control is honored."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Shows personalized ads inside ChatGPT to Free and Go users, subject to your settings.",
+   "quote": "For Free and Go users, to personalize the ads you see on our Services (subject to your settings)",
+   "optOut": "ChatGPT: Settings > advertising controls."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses approximate location. You can choose to give more precise location for some features.",
+   "quote": "some of our Services allow you to choose to provide more precise location information from your device"
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your conversations and files, and uploads your address book if you connect contacts.",
+   "quote": "If you choose to connect your device contacts, we upload information from your device address books"
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Says it doesn't process sensitive data to infer characteristics about you, though you may share sensitive details in chats.",
+   "quote": "We don’t process sensitive data for the purpose of inferring characteristics about you."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "You can delete chats, memories or your account, and deleted data is removed within 30 days.",
+   "quote": "Once you choose to delete Personal Data, we will remove it from our systems within 30 days",
+   "optOut": "ChatGPT: Settings > Data Controls > Delete account, or delete individual chats."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses your conversations to train models unless you turn it off.",
+   "quote": "choose whether your Content can be used to improve and train our models",
+   "optOut": "ChatGPT: Settings > Data Controls > turn off Improve the model for everyone."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "How your data improves model performance",
+    "url": "https://help.openai.com/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+   },
+   {
+    "label": "Delete your account",
+    "url": "https://help.openai.com/articles/6378407-how-to-delete-your-account"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": []
+}

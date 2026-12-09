@@ -1,0 +1,75 @@
+{
+ "packageName": "com.duolingo",
+ "name": "Duolingo",
+ "developer": "Duolingo",
+ "group": "Other",
+ "color": "#58CC02",
+ "domain": "duolingo.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Duolingo Privacy Policy",
+   "url": "https://www.duolingo.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.duolingo&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs and app activity for analytics and advertising. Collects contacts and voice recordings optionally.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares personal information with advertising networks such as Unity, Meta, Pangle, Moloco and Google for personalized ads.",
+   "quote": "To provide personalized advertising, we may work with a variety of marketing analytics service providers, website analysis firms, and third-party advertising networks, such as Unity, Meta, LiftOff, Pangle, Moloco, and Google.",
+   "optOut": "In Duolingo: Settings > Privacy > turn off personalized advertising."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses targeting cookies from Google, Meta, Amazon and others that track you across websites for personalized ads.",
+   "quote": "Please note that our cookies include Targeting Cookies from Google, Meta, Amazon, and other companies, which these companies may use to track your activities across multiple websites to deliver personalized advertising to you.",
+   "optOut": "In Duolingo: Settings > Privacy > turn off personalized ads."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Keeps your IP address for no more than 30 days. The label lists no location collection.",
+   "quote": "We will retain your IP address for no more than thirty (30) days, unless exceptional circumstances require longer retention."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Contact Sync reads names, numbers and photos from your phone's contacts to find friends who use Duolingo.",
+   "quote": "Duolingo has a Contact Sync feature, which allows you to find your contacts who also use Duolingo.",
+   "optOut": "In Duolingo: Profile > Settings > Privacy > turn off Contact sync."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Records your voice for speaking exercises and Video Call, and says it won't use it for voice cloning.",
+   "quote": "We will not use your audio recordings to develop any voice cloning technology."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps transcripts of AI features and shares them with AI vendors. IP addresses are kept up to 30 days.",
+   "optOut": "In Duolingo: Settings > Privacy > Delete account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Records and stores your audio and text from AI features to train its own AI models. No opt-out is described.",
+   "quote": "use these recordings or transcripts for product improvement and personalization purposes, including training and running Duolingo’s own artificial intelligence models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Duolingo privacy policy",
+    "url": "https://www.duolingo.com/privacy"
+   }
+  ],
+  "email": [
+   "privacy@duolingo.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

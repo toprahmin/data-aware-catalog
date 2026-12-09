@@ -1,0 +1,74 @@
+{
+ "packageName": "com.squareup.cash",
+ "name": "Cash App",
+ "developer": "Block, Inc.",
+ "group": "Banking and finance",
+ "color": "#00D632",
+ "domain": "cash.app",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Cash App Privacy Notice (effective June 8, 2026)",
+   "url": "https://cash.app/legal/us/en-us/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.squareup.cash&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects payment and financial info, credit score, contacts, photos and approximate location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares personal information for advertising using cookies and similar technologies.",
+   "quote": "we “share” personal information for advertising purposes, using cookies and similar technologies",
+   "optOut": "'Your Privacy Choices' at the bottom of cash.app."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses targeted advertising based on activity across other sites, and runs a commerce media ad network.",
+   "quote": "Advertising based on your activity across other sites and services is called “targeted advertising”",
+   "optOut": "In Cash App: Account & Settings > Privacy > ad preferences."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "May collect precise location. The label lists approximate location, for app functionality, security and personalization.",
+   "quote": "This may include precise geolocation information.",
+   "optOut": "Phone: Settings > Apps > Cash App > Permissions > Location."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Can collect your phone contacts until you turn it off in settings.",
+   "quote": "You can update your settings to stop sharing your phone contacts with us at any time.",
+   "optOut": "In Cash App: Account & Settings > Privacy > turn off Contacts."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects photos and facial scans for identity verification, and financial account data to run payments.",
+   "quote": "photographs, facial scan and biometric information extracted from such images for verification purposes"
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as necessary for its purposes, with no specific periods given.",
+   "quote": "We keep your information as long as is necessary for the purposes identified in this Privacy Notice"
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses personal information to train AI and machine learning models. No opt-out is described.",
+   "quote": "including by training artificial intelligence (AI) and other machine learning models;"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Cash App privacy notice",
+    "url": "https://cash.app/legal/us/en-us/privacy"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

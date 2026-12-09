@@ -1,0 +1,78 @@
+{
+ "packageName": "com.google.android.apps.maps",
+ "name": "Google Maps",
+ "developer": "Google LLC",
+ "group": "Maps and travel",
+ "color": "#34A853",
+ "domain": "google.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Google Privacy Policy (effective November 30, 2026)",
+   "url": "https://policies.google.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.maps&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects precise location, searches, app activity and web browsing, some for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Google says it does not sell your personal information and does not \"share\" it as California law defines it. It discloses data to service providers.",
+   "quote": "Google does not sell your personal information."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Your activity in Maps feeds your Google ad profile. The label lists location, searches and app activity as used for advertising.",
+   "quote": "Depending on your settings, we may also show you personalized ads based on your interests, activity, or personalized content from Google services.",
+   "optOut": "myadcenter.google.com > Personalized ads > Off."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise GPS location for navigation. Google says it doesn't sell or share it.",
+   "quote": "Geolocation data, such as may be determined by GPS, IP address, and other data from sensors on or around your device, depending in part on your device and account settings.",
+   "optOut": "In Maps: your profile picture > Your Timeline > turn off, or delete it."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores reviews, photos and lists you add. Can use your contacts to suggest people to share with.",
+   "quote": "We use your information to deliver our services, like processing the terms you search for in order to return results or helping you share content by suggesting recipients from your contacts."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Doesn't use sensitive categories like health or religion for ads. Health data covered by state health laws is processed with consent.",
+   "quote": "We don’t show you personalized ads based on sensitive categories, such as race, religion, sexual orientation, or health."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "You can delete activity yourself at any time, set it to auto-delete, or delete your whole account.",
+   "quote": "Across many of our services, you can adjust history and personalization controls to make choices about whether we save some types of data in your Google Account and how we use it to personalize your experience.",
+   "optOut": "myactivity.google.com > Web & App Activity / YouTube History / Timeline > Auto-delete, or Delete activity."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy says Google trains AI on publicly available information but doesn't say whether your Maps reviews and photos are part of it."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "My Ad Center",
+    "url": "https://myadcenter.google.com/"
+   },
+   {
+    "label": "Activity controls",
+    "url": "https://myactivity.google.com/activitycontrols"
+   },
+   {
+    "label": "Delete your Google data",
+    "url": "https://myaccount.google.com/delete-services-or-account"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

@@ -1,0 +1,73 @@
+{
+ "packageName": "com.tinder",
+ "name": "Tinder",
+ "developer": "Tinder LLC (Match Group)",
+ "group": "Social media",
+ "color": "#FE3C72",
+ "domain": "tinder.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Tinder Privacy Policy (applies from April 4, 2026)",
+   "url": "https://policies.tinder.com/privacy/intl/en/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.tinder&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares photos, device IDs, app activity, contact details and approximate location. Collects optional sexual orientation.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "May \"sell\" or \"share\" data for targeted advertising as state laws define it, with an opt-out toggle. The label lists device IDs and app activity as shared for advertising.",
+   "quote": "If we “sell” or “share” your data or use it for “targeted advertising,”",
+   "optOut": "In Tinder: Settings > Privacy > turn off Sale or Sharing of Personal Information."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Targets its ads at people similar to you, and shows relevant ads you can control in settings.",
+   "quote": "to target our ads at an audience that is similar to you in terms of background, interests or app usage.",
+   "optOut": "In Tinder: Settings > Privacy > ad preferences."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects latitude and longitude from your phone if you allow it, to show nearby matches.",
+   "quote": "If you give us permission, we can collect your geolocation (latitude and longitude) from your device.",
+   "optOut": "Phone: Settings > Apps > Tinder > Permissions > Location."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your photos and messages, and can use phone contacts for some features."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects sexual orientation and other sensitive details you choose to share, and face geometry for photo verification, deleted within 30 days.",
+   "quote": "Face Data is deleted within 30 days, unless continued retention is necessary"
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps data three months after you close your account for safety, and transaction data for 10 years.",
+   "quote": "we keep transaction data for 10 years to comply with tax and accounting legal requirements",
+   "optOut": "In Tinder: Settings > Delete Account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Develops and tests features with machine learning using your data. No specific opt-out is described.",
+   "quote": "including through machine learning and other technologies, and testing them out"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Tinder privacy policy",
+    "url": "https://policies.tinder.com/privacy/intl/en/"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

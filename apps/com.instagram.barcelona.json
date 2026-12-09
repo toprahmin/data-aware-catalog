@@ -1,0 +1,82 @@
+{
+ "packageName": "com.instagram.barcelona",
+ "name": "Threads",
+ "developer": "Instagram (Meta)",
+ "group": "Social media",
+ "color": "#000000",
+ "domain": "threads.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Meta Privacy Policy (effective July 23, 2026)",
+   "url": "https://www.facebook.com/privacy/policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.instagram.barcelona&hl=en_US"
+  },
+  {
+   "title": "Meta United States Regional Privacy Notice",
+   "url": "https://www.meta.com/legal/united-states/"
+  }
+ ],
+ "dataSafety": "Shares device IDs for advertising. Collects location, photos, contacts, app activity and web browsing for advertising and personalization.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Meta says it does not sell personal information and does not \"share\" it as California law defines it. It gives advertisers reports, not your identity.",
+   "quote": "We also do not sell any of your Personal Information, and we never will."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Ads are tailored using what you do across Meta apps and \"activity information from ad partners\": what you do on other apps and websites that send data to Meta.",
+   "quote": "When we show you ads through Meta Audience Network when you visit other apps, our systems automatically process the information we have collected and stored about you and others to identify you as a Meta Product user and tailor the ads you see.",
+   "optOut": "In Threads: Settings > Accounts Center > Ad preferences > Manage info > Activity information from ad partners > No, don't make my ads more relevant by using this information."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects GPS location you allow in your phone settings, plus location from your IP address. The data safety label lists location as used for advertising and personalization, but it is not shared with other companies.",
+   "quote": "Information you’ve shared through your device settings (like GPS location)",
+   "optOut": "Phone: Settings > Apps > Threads > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Uploads your posts, photos and videos, and your phone contacts if you allow it.",
+   "quote": "Content you provide through our camera feature or your camera roll settings, or through our voice-enabled features",
+   "optOut": "In Threads: Settings > Accounts Center > Your information and permissions > Upload contacts > turn off, then delete uploaded contacts."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects religious, political, health and similar details only if you choose to provide them, and uses them with your consent. The label lists health info as optional and not used for ads.",
+   "quote": "Any information with special protections that you choose to provide, such as your religious views, your sexual orientation, political views, health, racial or ethnic origin, philosophical beliefs or trade union membership, or as part of surveys you choose to participate in, or where you have given your explicit consent"
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as needed to run its products or meet legal duties. You can delete your account in the app, which deletes your data.",
+   "quote": "We keep Personal Information, including sensitive Personal Information, as long as we need it to provide our products, comply with legal obligations or protect our or other’s interests.",
+   "optOut": "In Threads: Settings > Accounts Center > Personal details > Account ownership and control > Deactivation or deletion."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses information from its products to develop AI at Meta, including your interactions with Meta AI. The US policy offers no way to opt out.",
+   "quote": "Develop and improve AI at Meta for Meta Products and for third parties."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Meta Privacy Center",
+    "url": "https://www.facebook.com/privacy/center/"
+   },
+   {
+    "label": "US privacy rights requests",
+    "url": "https://www.meta.com/legal/united-states/"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

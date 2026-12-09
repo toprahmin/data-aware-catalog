@@ -1,0 +1,74 @@
+{
+ "packageName": "com.snapchat.android",
+ "name": "Snapchat",
+ "developer": "Snap Inc.",
+ "group": "Social media",
+ "color": "#FFFC00",
+ "domain": "snapchat.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Snap Privacy Policy (effective September 21, 2026)",
+   "url": "https://values.snap.com/privacy/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.snapchat.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects contacts, precise location, purchases, installed apps and web browsing, many for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The policy doesn't describe selling data, and the data safety label says nothing is shared with other companies."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your interests and activity to target ads. The data safety label lists web browsing history and installed apps as used for advertising.",
+   "quote": "We use your interests and preferences from the information we’ve collected to personalize, target, and measure ads.",
+   "optOut": "In Snapchat: Profile > Settings > Privacy Controls > Ads > turn off ad personalization options."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location with your permission, for Snap Map and other features. The label lists precise location for advertising and personalization, not shared.",
+   "optOut": "In Snapchat: Snap Map > Settings > Ghost Mode. Phone: Settings > Apps > Snapchat > Permissions > Location."
+  },
+  "content": {
+   "level": 2,
+   "reason": "With your permission, uploads your phone contacts and keeps them until you remove them in settings. Stores Memories you save.",
+   "quote": "Similarly, we keep your shared list of contacts until you ask us to remove them in our app settings",
+   "optOut": "In Snapchat: Settings > Contact Syncing > off, then Delete Contact Data."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The data safety label lists no health, financial account or biometric data."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "Chats are designed to be deleted within 24 hours after they're viewed by default, and you can delete Memories, My AI content and your account.",
+   "quote": "As a general rule, we keep information as long as you tell us to, and otherwise as long as we need it to provide our Services, or as required by law.",
+   "optOut": "accounts.snapchat.com > Delete my account."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses content you share with My AI and other AI features. You can delete what you've shared with My AI.",
+   "quote": "You can also delete some information within our Services, like content you’ve saved to Memories, content you’ve shared with My AI, Spotlight submissions, and more.",
+   "optOut": "In Snapchat: Settings > Privacy Controls > Clear Data > Clear My AI Data."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Snap Privacy Center",
+    "url": "https://values.snap.com/privacy/privacy-center"
+   },
+   {
+    "label": "Account deletion",
+    "url": "https://accounts.snapchat.com/"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

@@ -1,0 +1,71 @@
+{
+ "packageName": "com.instacart.client",
+ "name": "Instacart",
+ "developer": "Maplebear Inc. (Instacart)",
+ "group": "Shopping",
+ "color": "#43B02A",
+ "domain": "instacart.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Instacart Privacy Policy (last updated January 15, 2026)",
+   "url": "https://www.instacart.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.instacart.client&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares purchase history, device IDs, contact details, app activity and approximate location for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Sells or shares certain categories of personal information, with an opt-out. The label lists purchase history, contact details and location as shared for advertising.",
+   "quote": "We describe choices and rights you may have with respect to our use and disclosure of your Personal Information, including with respect to how we sell or share certain categories of Personal Information",
+   "optOut": "See 'Your Privacy Choices' in the policy, or email customerprivacy@instacart.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your information for targeted and interest-based advertising, with marketing and advertising partners.",
+   "quote": "Carry out our marketing and provide you with targeted advertising.",
+   "optOut": "'Your Privacy Choices' on instacart.com."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location if you allow it. The label lists approximate location as shared for advertising.",
+   "quote": "If you choose to allow the Services to access location services through the permission system used by your device’s operating system or browser, we may collect the precise location of your device.",
+   "optOut": "Phone: Settings > Apps > Instacart > Permissions > Location."
+  },
+  "content": {
+   "level": 1,
+   "reason": "The label lists only optional photos, for app functionality."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects health information when you get prescriptions delivered, under a separate section of the policy.",
+   "quote": "This Section governs our use and disclosure of your Personal Health Information."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data based on why it was collected and legal requirements, without set periods.",
+   "optOut": "Email customerprivacy@instacart.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Instacart privacy policy",
+    "url": "https://www.instacart.com/privacy"
+   }
+  ],
+  "email": [
+   "customerprivacy@instacart.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}

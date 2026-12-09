@@ -1,0 +1,70 @@
+{
+ "packageName": "com.ebay.mobile",
+ "name": "eBay",
+ "developer": "eBay Inc.",
+ "group": "Shopping",
+ "color": "#E53238",
+ "domain": "ebay.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "eBay User Privacy Notice (effective April 21, 2025)",
+   "url": "https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.ebay.mobile&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, app activity, contact details and approximate location, some for advertising. Collects messages, payment info and web browsing.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares data with third-party advertising partners such as Google, Meta, Microsoft, Pinterest and TikTok.",
+   "quote": "Third-party advertising partners such as Google, Meta, Microsoft, Pinterest, and TikTok, as listed on our Advertising and related preferences page",
+   "optOut": "ebay.com > My eBay > Account settings > Advertising preferences, or 'Your Privacy Choices' at the bottom of ebay.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "eBay and authorized third parties use cookies to show you personalized ads. The label lists web browsing history and messages as used for advertising.",
+   "quote": "authorized third parties make use of cookies and similar technologies (which we will refer to collectively as \"cookies\") to provide you with a better, faster and safer user experience or to show you personalized advertising.",
+   "optOut": "ebay.com > Account settings > Advertising preferences > turn off personalized ads."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location with your permission. The label lists approximate location as shared, including for advertising.",
+   "quote": "IP address, or region inferred from account or device information) and, with your permission, the precise location data from your mobile device.",
+   "optOut": "Phone: Settings > Apps > eBay > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your listings, photos and messages. The label lists emails, texts and in-app messages as collected."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects payment and identity-verification data to run the marketplace."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Deletes or anonymizes data per its retention policy unless law requires longer. In Europe, retention periods are generally 6 to 10 years.",
+   "quote": "In Europe, the retention periods are generally between 6 and 10 years (e.",
+   "optOut": "ebay.com > Account settings > Close your account."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Trains AI mainly on public data, but may use what you list, sell, view or buy, de-identified first. You can object to processing based on its legitimate interests.",
+   "quote": "in some cases we may also use certain user personal data, such as information about your use of our Services, including the items you list, sell, view, or buy, where we determine it is necessary and proportionate for a specific use (for example, to train AI models that improve product recommendations)."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "eBay privacy notice",
+    "url": "https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

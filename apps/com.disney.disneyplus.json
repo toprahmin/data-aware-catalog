@@ -1,0 +1,69 @@
+{
+ "packageName": "com.disney.disneyplus",
+ "name": "Disney+",
+ "developer": "Disney",
+ "group": "Entertainment",
+ "color": "#113CCF",
+ "domain": "disneyplus.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "The Walt Disney Company Privacy Policy",
+   "url": "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.disney.disneyplus&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate location, user IDs and device IDs for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Uses personal information for \"targeted advertising\", \"selling\" or \"sharing\" as state laws define them, so third parties may receive it. The label lists location and device IDs as shared for advertising.",
+   "quote": "We may use personal information to support “targeted advertising,” “selling,” or “sharing,” as defined by applicable privacy laws, which may result in third parties receiving your personal information.",
+   "optOut": "Disney opt-out form: usprivacy.disney.com/dnssmpi, or 'Do Not Sell or Share My Personal Information' in the app settings."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your information for targeted advertising as state laws define it, which covers activity across other companies' sites and apps.",
+   "quote": "request to opt out of targeted advertising and/or the sale or sharing of your personal information (as defined under applicable laws and regulations);",
+   "optOut": "Disney Privacy Choices: privacychoices.thewaltdisneycompany.com."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location, which the label lists as shared for advertising."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts or photos, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The policy summary doesn't say how long data is kept."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Do Not Sell or Share My Personal Information",
+    "url": "https://usprivacy.disney.com/dnssmpi"
+   },
+   {
+    "label": "Disney Privacy Choices",
+    "url": "https://privacychoices.thewaltdisneycompany.com/en-US"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

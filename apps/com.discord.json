@@ -1,0 +1,72 @@
+{
+ "packageName": "com.discord",
+ "name": "Discord",
+ "developer": "Discord Inc.",
+ "group": "Messaging",
+ "color": "#5865F2",
+ "domain": "discord.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Discord Privacy Policy (effective December 15, 2026)",
+   "url": "https://discord.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.discord&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for advertising. Collects messages, contacts, approximate location and app activity; some for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell personal information, but the data safety label lists device IDs as shared for advertising.",
+   "quote": "We don’t sell your personal information.",
+   "optOut": "discord.com > User Settings > Data & Privacy."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Funded partly by sponsored content inside Discord. The label lists app activity and contact details as used for advertising.",
+   "quote": "Our business is funded through subscriptions, paid products, and sponsored content, not based on selling your personal information to third parties.",
+   "optOut": "In Discord: User Settings > Data & Privacy > turn off personalization of sponsored content."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location only, per the label."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your messages, files and voice messages, and your contacts if you allow friend finding.",
+   "optOut": "Phone: Settings > Apps > Discord > Permissions > Contacts > Don't allow."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data beyond payment info."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data until no longer needed. Deleting your account permanently deletes identifying information and anonymizes the rest.",
+   "quote": "Deleting your account permanently deletes identifying information and anonymizes other data as described in our data retention policy.",
+   "optOut": "In Discord: User Settings > My Account > Delete Account."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses your information to develop machine learning models, and offers settings to limit this.",
+   "quote": "We offer certain settings that allow you to limit how we use your information for purposes of understanding how users interact with our services, what features or products they may want, leverage machine learning, or to otherwise help us improve Discord.",
+   "optOut": "In Discord: User Settings > Data & Privacy > turn off Use data to improve Discord."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Discord privacy policy",
+    "url": "https://discord.com/privacy"
+   }
+  ],
+  "email": [
+   "privacy@discord.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}

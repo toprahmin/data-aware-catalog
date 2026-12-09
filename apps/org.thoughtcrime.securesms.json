@@ -1,0 +1,60 @@
+{
+ "packageName": "org.thoughtcrime.securesms",
+ "name": "Signal",
+ "developer": "Signal Foundation",
+ "group": "Messaging",
+ "color": "#3A76F0",
+ "domain": "signal.org",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Signal Terms of Service & Privacy Policy",
+   "url": "https://signal.org/legal/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=org.thoughtcrime.securesms&hl=en_US"
+  }
+ ],
+ "dataSafety": "No data shared or collected, per the label.",
+ "grades": {
+  "sell": {
+   "level": 0,
+   "reason": "Signal does not sell, rent or monetize your personal data or content.",
+   "quote": "Signal does not sell, rent or monetize your personal data or content in any way – ever."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "Signal has no ads."
+  },
+  "loc": {
+   "level": 0,
+   "reason": "Doesn't collect location, per the label."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Messages and calls are end-to-end encrypted, so Signal can't read them. Contacts are checked against Signal users without being stored.",
+   "quote": "Signal messages and calls cannot be accessed by us or other third parties because they are always end-to-end encrypted, private, and secure."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Designed to never collect or store sensitive information.",
+   "quote": "Signal is designed to never collect or store any sensitive information."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "Messages live on your phone, and you can delete them or set them to disappear.",
+   "optOut": "In Signal: Settings > Privacy > Disappearing messages."
+  },
+  "ai": {
+   "level": 0,
+   "reason": "Signal can't access your messages, so they can't be used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

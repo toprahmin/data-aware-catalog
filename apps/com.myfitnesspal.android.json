@@ -1,0 +1,72 @@
+{
+ "packageName": "com.myfitnesspal.android",
+ "name": "MyFitnessPal",
+ "developer": "MyFitnessPal, Inc.",
+ "group": "Health and fitness",
+ "color": "#0072CE",
+ "domain": "myfitnesspal.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "MyFitnessPal Privacy Policy (effective March 18, 2025)",
+   "url": "https://www.myfitnesspal.com/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.myfitnesspal.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares user IDs, precise location and device IDs, some for advertising. Collects fitness info and email.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Doesn't expressly sell data, but some cookie uses may count as a \"sale\" or \"sharing\". The label lists user IDs and precise location as shared for advertising.",
+   "quote": "may constitute “sales” or “sharing” of personal information",
+   "optOut": "MyFitnessPal Privacy Request Center: preferences.myfitnesspal.com, or email privacy@myfitnesspal.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Does targeted advertising, and partners can show you ads on other websites because you visited MyFitnessPal.",
+   "quote": "We engage in targeted advertising.",
+   "optOut": "In MyFitnessPal: More > Privacy Center > personalization settings."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says it doesn't collect specific location, but the data safety label lists precise location as collected and shared for advertising. The two disagree.",
+   "quote": "MyFitnessPal does not collect specific geolocation information."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts. The label lists only optional photos."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Your food and activity diary may be sensitive health data, used with consent. Data from Health Connect isn't used for ads.",
+   "quote": "Food and Activity Diary Data may include sensitive personal information"
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as necessary for the policy's purposes.",
+   "quote": "We will retain your personal information as long as necessary to fulfill the purposes outlined in this Policy"
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Improves its services with machine learning and AI. No opt-out is described."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Privacy Request Center",
+    "url": "https://preferences.myfitnesspal.com/"
+   }
+  ],
+  "email": [
+   "privacy@myfitnesspal.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

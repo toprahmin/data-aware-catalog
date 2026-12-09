@@ -1,0 +1,71 @@
+{
+ "packageName": "us.zoom.videomeetings",
+ "name": "Zoom Workplace",
+ "developer": "Zoom Communications, Inc.",
+ "group": "Work and productivity",
+ "color": "#0B5CFF",
+ "domain": "zoom.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Zoom Privacy Statement (last updated December 7, 2026)",
+   "url": "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=us.zoom.videomeetings&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects messages, contacts, photos, audio and optional precise location for app functionality; name for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Lets advertising and analytics services collect your interactions with its website or app, which it says may count as a \"sale\" or \"sharing\" under state laws.",
+   "quote": "Zoom may permit advertising and analytics services that are intended to deliver advertising to you and/or analyze your interactions, based on your interactions with our website or app which may constitute a “sale” or “sharing” of data for targeted advertising purposes under certain state privacy laws.",
+   "optOut": "Use the 'Your Privacy Choices' link on zoom.com, or call +1-888-799-0566."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses advertising partners to target you with ads for Zoom products based on your activity. Zoom doesn't show third-party ads in meetings.",
+   "quote": "to provide advertising and marketing for Zoom products and services, including targeted advertising based on your",
+   "optOut": "zoom.com > Cookies Settings > turn off advertising cookies."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "The label lists optional precise location, used only for app functionality and security."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores meeting recordings, chats, email and calendar content you create in Zoom."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Receives information that some state laws treat as sensitive, such as financial and login details and meeting content, to provide the service.",
+   "quote": "Zoom receives information that may be considered sensitive under some state laws, such as certain Account Information (e.g., financial information, log-in information), certain Content and Context from Meetings, Webinars, Messaging, and Other Collaborative Features"
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as needed for the uses described. Some marketing data is deleted after two years without interaction.",
+   "quote": "We retain personal data for as long as required to engage in the uses described in this Privacy Statement, unless a longer retention period is required by applicable law."
+  },
+  "ai": {
+   "level": 1,
+   "reason": "Doesn't train AI on your audio, video, chat or other meeting content unless you allow it in account settings.",
+   "quote": "Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom’s or its third-party artificial intelligence models, unless authorized through your account settings."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Zoom privacy statement",
+    "url": "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+   }
+  ],
+  "email": [
+   "privacy@zoom.us"
+  ],
+  "gpc": false,
+  "phone": "+1-888-799-0566"
+ },
+ "noOptOut": []
+}

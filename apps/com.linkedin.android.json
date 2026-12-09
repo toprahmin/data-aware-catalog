@@ -1,0 +1,75 @@
+{
+ "packageName": "com.linkedin.android",
+ "name": "LinkedIn",
+ "developer": "LinkedIn Corporation",
+ "group": "Work and productivity",
+ "color": "#0A66C2",
+ "domain": "linkedin.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "LinkedIn Privacy Policy (effective November 3, 2025)",
+   "url": "https://www.linkedin.com/legal/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.linkedin.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects contacts, calendar, messages, approximate location and optional race, ethnicity and sexual orientation; many for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares hashed IDs and device identifiers with outside advertisers and ad networks, and lets paying customers export limited profile information.",
+   "quote": "We do not share your personal data with any non-Affiliated third-party advertisers or ad networks except for: (i) hashed IDs or device identifiers (to the extent they are personal data in some countries); (ii) with your separate permission (e.g., in a lead generation form) or (iii) data already visible to any users of the Services (e.g., profile).",
+   "optOut": "linkedin.com > Settings > Advertising data > turn off each option."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses cookies, pixels and ad tags to recognize you across other sites and services, plus information from advertising partners.",
+   "quote": "We use cookies and similar technologies (e.g., pixels and ad tags) to collect data (e.g., device IDs) to recognize you and your device(s) on, off and across different services and devices where you have engaged with our Services.",
+   "optOut": "linkedin.com > Settings > Advertising data."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses approximate location from your IP address and profile. The label lists approximate location only."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Can upload your address book, sync your calendar and email, and receives your contact details when others upload theirs.",
+   "quote": "If you sync your calendars with our Services, we will collect your calendar meeting information to keep growing your network by suggesting connections for you and others",
+   "optOut": "linkedin.com > Settings > Data privacy > Sync contacts > Manage or remove."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "The label lists optional race, ethnicity and sexual orientation (for demographic features) and health info. You choose whether to give them."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps your data as long as your account is open, even if you only use it every few years, and some data after closing for legal and security reasons.",
+   "quote": "We generally retain your personal data as long as you keep your account open or as needed to provide you Services.",
+   "optOut": "linkedin.com > Settings > Account preferences > Close account."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses personal data to develop and train AI models, depending on the choices in your settings.",
+   "quote": "We may use your personal data to improve, develop, and provide products and Services, develop and train artificial intelligence (AI) models, develop, provide, and personalize our Services, and gain insights with the help of AI, automated systems, and inferences, so that our Services can be more relevant and useful to you and others.",
+   "optOut": "linkedin.com > Settings > Data privacy > Data for Generative AI Improvement > Off."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Privacy settings",
+    "url": "https://www.linkedin.com/psettings/privacy"
+   },
+   {
+    "label": "Ads-related settings",
+    "url": "https://www.linkedin.com/mypreferences/d/settings/ads-related-actions"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

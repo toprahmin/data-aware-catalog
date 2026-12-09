@@ -1,0 +1,72 @@
+{
+ "packageName": "com.airbnb.android",
+ "name": "Airbnb",
+ "developer": "Airbnb",
+ "group": "Maps and travel",
+ "color": "#FF5A5F",
+ "domain": "airbnb.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Airbnb Privacy Policy (last updated February 5, 2026)",
+   "url": "https://www.airbnb.com/help/article/3175"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.airbnb.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares payment info, user IDs, address, device IDs, app activity and approximate location; several for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists device IDs, app activity, address and approximate location as shared for advertising. The policy says you can opt out of some sharing in account settings.",
+   "quote": "In some cases, you may opt-out of this sharing in your account settings.",
+   "optOut": "airbnb.com > Account > Privacy > Data sharing settings."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares app activity and identifiers with other companies for advertising, per the label.",
+   "optOut": "airbnb.com > Account > Privacy > turn off advertising sharing options."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise or approximate location depending on your device settings. The label lists only approximate location as shared.",
+   "quote": "Such as precise or approximate location determined from your IP address, mobile or other device’s GPS, or other information you disclose to us, depending on your device settings.",
+   "optOut": "Phone: Settings > Apps > Airbnb > Permissions > Location."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores photos, reviews and messages, and lets you import your address book contacts.",
+   "optOut": "Phone: Settings > Apps > Airbnb > Permissions > Contacts > Don't allow."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Can derive facial recognition data from photos and ID documents you submit for verification, with consent where required. Health info only if you choose to share it.",
+   "quote": "Such as facial recognition data derived from photos and identification documents you submit for verification, where offered and with your consent where required by applicable law."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The policy has a retention section, but this grading didn't capture its periods.",
+   "optOut": "airbnb.com > Account > Privacy > Request to delete your account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Processes personal information to develop and improve its AI. No opt-out is described.",
+   "quote": "We process personal information to: perform analytics, debug, and conduct research, develop and improve our AI, develop and improve our products and services, and provide customer service training."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Airbnb privacy policy",
+    "url": "https://www.airbnb.com/help/article/3175"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

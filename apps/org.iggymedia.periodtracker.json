@@ -1,0 +1,75 @@
+{
+ "packageName": "org.iggymedia.periodtracker",
+ "name": "Flo",
+ "developer": "Flo Health Inc.",
+ "group": "Health and fitness",
+ "color": "#FF4F7B",
+ "domain": "flo.health",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Flo Privacy Policy (effective August 31, 2026)",
+   "url": "https://flo.health/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=org.iggymedia.periodtracker&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects health and fitness info, approximate location and app activity; some for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Doesn't sell or rent data for money, but with your consent shares information with AppsFlyer and its partners for marketing. Health data isn't shared with them.",
+   "quote": "With your consent, Flo may collect and share information with AppsFlyer and its partners",
+   "optOut": "In Flo: Settings > consent settings > withdraw AppsFlyer and tracking consent."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses Firebase and Google services to create targeted ad campaigns. Health data isn't used for ads.",
+   "quote": "allows us to create targeted campaigns to show you more relevant ads",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Doesn't collect your exact location.",
+   "quote": "We do not collect your exact location."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts or photos for its features."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects health and cycle data for the app's predictions, and doesn't share it with third parties for marketing. Anonymous Mode lets you use it without your name or email.",
+   "quote": "We do not share your health data with third parties for marketing purposes.",
+   "optOut": "In Flo: Settings > Anonymous Mode."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps your data for three years after you stop using the app, then deletes it. You can delete your account in the app.",
+   "quote": "After three years of inactivity, your personal data will be deleted.",
+   "optOut": "In Flo: Settings > Delete account, or email support@flo.health."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses your data in machine learning models for cycle predictions. The only way out is withdrawing consent or deleting your account.",
+   "quote": "machine learning models for cycle predictions"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Flo privacy policy",
+    "url": "https://flo.health/privacy-policy"
+   }
+  ],
+  "email": [
+   "support@flo.health"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

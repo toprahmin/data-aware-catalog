@@ -1,0 +1,77 @@
+{
+ "packageName": "com.paypal.android.p2pmobile",
+ "name": "PayPal",
+ "developer": "PayPal, Inc.",
+ "group": "Banking and finance",
+ "color": "#003087",
+ "domain": "paypal.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "PayPal US Privacy Statement (last updated October 12, 2026)",
+   "url": "https://www.paypal.com/us/legalhub/paypal/privacy-full"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.paypal.android.p2pmobile&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares email for advertising. Collects payment info, credit score, purchases, contacts and location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell data or share it for cross-context ads, but shares information with partners and merchants for personalized shopping unless you opt out. The label lists email as shared for advertising.",
+   "optOut": "In PayPal: Settings > Data and Privacy > turn off sharing with partners and merchants. Or call 1-888-221-1161 to limit sharing."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Uses third parties to show ads tailored to your interests inside PayPal's own services.",
+   "quote": "For marketing purposes, we may use third parties to identify and display ads on our Services tailored to your interests",
+   "optOut": "Industry opt-out: optout.aboutads.info."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location while you're logged in, and uses it to customize services if you agree.",
+   "quote": "We collect precise geolocation data from Users while they are logged into their financial account.",
+   "optOut": "Phone: Settings > Apps > PayPal > Permissions > Location."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Collects contacts you provide.",
+   "quote": "By providing us with information about your contacts you certify that you have permission"
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects biometric and other sensitive data with consent where law requires, and keeps biometrics up to 3 years after you close your account.",
+   "quote": "Where required by law, we will obtain your consent before collecting and processing your Sensitive Personal Information."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps some records for the length of your relationship plus 10 years.",
+   "quote": "stored for the duration of the relationship plus a period of 10 years"
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses personal information to train the AI models that power its services. The statement describes no opt-out.",
+   "quote": "We may use Personal Information to train our artificial intelligence (AI) models that power our Services"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "PayPal privacy statement",
+    "url": "https://www.paypal.com/us/legalhub/paypal/privacy-full"
+   },
+   {
+    "label": "Industry ad opt-out",
+    "url": "https://optout.aboutads.info/"
+   }
+  ],
+  "email": [],
+  "gpc": false,
+  "phone": "1-888-221-1161"
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

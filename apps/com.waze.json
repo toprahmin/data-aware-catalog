@@ -1,0 +1,67 @@
+{
+ "packageName": "com.waze",
+ "name": "Waze",
+ "developer": "Waze (Google)",
+ "group": "Maps and travel",
+ "color": "#33CCFF",
+ "domain": "waze.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Waze Privacy Policy",
+   "url": "https://support.google.com/waze/answer/12075406"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.waze&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for analytics and advertising. Collects precise location, searches and address for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Doesn't sell, rent or lease personal information. Works with Google Ads, and the label lists device IDs as shared for advertising.",
+   "quote": "Waze does not sell, rent or lease your personal information to third parties."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Shows ads in the app and uses data about ads you see, working with Google Ads. The label lists precise location and searches as used for advertising.",
+   "quote": "We work with other Google services such as Google Ads for advertising and ad measurement purposes.",
+   "optOut": "In Waze: Settings > Privacy > Ads personalization."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location and routes to navigate. Other users see your approximate location.",
+   "optOut": "In Waze: Settings > Privacy > location and history settings."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Stores reports, chat messages and pins you choose to send. Doesn't collect contacts, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "You can delete your account in the app. Data may not be deleted immediately from backups.",
+   "quote": "If you would like us to delete your Account, please use the “Delete Account” function available under the in-app Privacy Setting and on the Waze website.",
+   "optOut": "In Waze: Settings > Privacy > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Waze privacy policy",
+    "url": "https://support.google.com/waze/answer/12075406"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

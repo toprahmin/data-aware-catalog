@@ -1,0 +1,70 @@
+{
+ "packageName": "com.venmo",
+ "name": "Venmo",
+ "developer": "PayPal, Inc.",
+ "group": "Banking and finance",
+ "color": "#008CFF",
+ "domain": "venmo.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Venmo US Privacy Policy (effective November 17, 2025)",
+   "url": "https://venmo.com/legal/us-privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.venmo&hl=en_US"
+  }
+ ],
+ "dataSafety": "No data shared, per the label. Collects contacts optionally.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Doesn't sell or share personal information, and doesn't give it to third parties for their marketing.",
+   "quote": "We do not sell or share your Personal Information, including any Sensitive Personal Information."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Uses cookies to customize content and advertising, but the label lists nothing collected for advertising."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location for fraud and risk checks. You can restrict it in phone settings.",
+   "quote": "We will collect this data for fraud and risk purposes.",
+   "optOut": "Phone: Settings > Apps > Venmo > Permissions > Location."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Can use your phone and email contacts to help you find friends.",
+   "quote": "Social and e-mail contact information helps you connect to friends and contacts",
+   "optOut": "In Venmo: Settings > Privacy > Friends list, and phone Settings > Apps > Venmo > Permissions > Contacts."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects face scans, with consent, to verify your account, and financial account numbers to run payments.",
+   "quote": "when you consent in the user experience, we collect face scans to authenticate your account and manage fraud and risk."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps some records for the length of your relationship plus 10 years.",
+   "quote": "stored for the duration of the relationship plus a period of 10 years"
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI or machine learning training."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Venmo privacy policy",
+    "url": "https://venmo.com/legal/us-privacy-policy/"
+   }
+  ],
+  "email": [
+   "privacy@venmo.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}

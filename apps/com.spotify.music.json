@@ -1,0 +1,79 @@
+{
+ "packageName": "com.spotify.music",
+ "name": "Spotify",
+ "developer": "Spotify AB",
+ "group": "Entertainment",
+ "color": "#1DB954",
+ "domain": "spotify.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Spotify Privacy Policy",
+   "url": "https://www.spotify.com/us/legal/privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.spotify.music&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for advertising. Collects email, app activity, device IDs and other info for advertising; optional precise location, contacts and photos.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares information with advertising partners for tailored ads, which some state laws count as \"sharing or selling\".",
+   "quote": "This is also known as interest based advertising, targeted advertising, or what some states may define as, ‘sharing or selling’ for purposes of cross-context behavioural advertising.",
+   "optOut": "Turn off Tailored Ads (see Targeted ads), or use the 'Your Privacy Choices' link at the bottom of spotify.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Spotify and its advertising partners use information about you to tailor ads on Spotify and elsewhere online.",
+   "quote": "So Spotify and our advertising partners can deliver more relevant advertising to you on the Spotify Service and online, and help measure the effectiveness of ads.",
+   "optOut": "spotify.com > Account > Privacy settings > turn off Tailored ads."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Uses precise location only with your permission, for features like nearby concerts. Otherwise uses non-precise location from your IP address.",
+   "quote": "Spotify will only use your precise location data with your permission.",
+   "optOut": "Phone: Settings > Apps > Spotify > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Can collect contacts, photos and voice recordings for optional features, per the data safety label.",
+   "optOut": "Phone: Settings > Apps > Spotify > Permissions > Contacts and Photos > Don't allow."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, financial account or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data only as long as necessary and sets some periods: search queries are deleted after 90 days. Some data is kept after you delete your account for legal reasons.",
+   "quote": "For example, personal data you may input as part of search queries is deleted after 90 days.",
+   "optOut": "spotify.com > Account > Close account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses your data to develop and train machine learning models, including AI features like AI DJ. The policy offers no opt-out.",
+   "quote": "This includes development and training of algorithmic and machine learning models, which help us to keep our service safe and enhance our users’ experience."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Account privacy settings",
+    "url": "https://www.spotify.com/account/privacy/"
+   },
+   {
+    "label": "Safety & Privacy Center",
+    "url": "https://www.spotify.com/us/safetyandprivacy/"
+   }
+  ],
+  "email": [
+   "privacy@spotify.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

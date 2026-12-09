@@ -1,0 +1,71 @@
+{
+ "packageName": "com.lemon.lvoverseas",
+ "name": "CapCut",
+ "developer": "Bytedance Pte. Ltd.",
+ "group": "Photo and video",
+ "color": "#000000",
+ "domain": "capcut.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "CapCut Privacy Policy (last updated April 15, 2026)",
+   "url": "https://www.capcut.com/clause/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.lemon.lvoverseas&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares installed apps for app functionality. Collects approximate location, photos and voice recordings.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Doesn't sell data for money, but \"shares\" it for advertising based on your activity across other sites, as state laws define sharing.",
+   "quote": "Although we do not sell your personal information for money, we do “share” your information",
+   "optOut": "In CapCut: Settings > Your Privacy Choices > turn off the sharing toggle. Global Privacy Control is honored on the web."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Serves ads based on your activity across other sites and services.",
+   "quote": "serving you advertisements based on your activity across other sites and services",
+   "optOut": "In CapCut: Settings > Your Privacy Choices."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location only.",
+   "quote": "We collect information about your approximate location"
+  },
+  "content": {
+   "level": 1,
+   "reason": "Edits your photos and videos, and keeps uploads only if you store them in Cloud Space. Doesn't mention your contacts."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Uses face and body information only to apply effects, then deletes it.",
+   "quote": "We do not use any face or body information to identify you in your User Content."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as necessary, with no set periods. Deletes Cloud Space uploads when you remove them.",
+   "quote": "We retain information for as long as necessary to provide the Services"
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses your information, including what you type into AI features, to train machine learning models. No opt-out is described.",
+   "quote": "train, test, and improve technology, such as machine learning models and algorithms."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "US privacy requests",
+    "url": "https://www.capcut.com/us-privacy"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "packageName": "com.microsoft.office.outlook",
+ "name": "Microsoft Outlook",
+ "developer": "Microsoft Corporation",
+ "group": "Work and productivity",
+ "color": "#0078D4",
+ "domain": "microsoft.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Microsoft Privacy Statement (last updated September 2026)",
+   "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.microsoft.office.outlook&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for advertising. Collects emails and contacts for app functionality.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Discloses personal data for digital advertising. The label lists device IDs as shared for advertising.",
+   "quote": "We also disclose personal data for digital advertising purposes.",
+   "optOut": "Microsoft third-party ad settings: go.microsoft.com/fwlink/?linkid=2214802"
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Shows personalized ads, but doesn't use what you write in email, chats or calls to target them.",
+   "quote": "Microsoft does not use what you say in email, human-to-human chat, video calls or voice mail,",
+   "optOut": "Microsoft personalized ads page: go.microsoft.com/fwlink/?LinkID=286759"
+  },
+  "loc": {
+   "level": 2,
+   "reason": "May collect precise device location from GPS, cell towers or Wi-Fi.",
+   "quote": "Data about your device's location, which may be either precise"
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your email and contacts, as an email app must.",
+   "quote": "Data about your contacts and relationships if you use a product to manage contacts,"
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Microsoft Advertising doesn't use sensitive data. Sensitive details may appear in your email.",
+   "quote": "Microsoft Advertising does not collect, process, or disclose personal data that qualifies as \"sensitive data\""
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as needed for the products you use. You can manage some data in the privacy dashboard.",
+   "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use",
+   "optOut": "account.microsoft.com/privacy"
+  },
+  "ai": {
+   "level": 3,
+   "reason": "May use your data to develop and train its AI models. The statement describes no opt-out.",
+   "quote": "we may use your data to develop and train our AI models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Microsoft privacy dashboard",
+    "url": "https://account.microsoft.com/privacy"
+   },
+   {
+    "label": "Personalized ads settings",
+    "url": "https://go.microsoft.com/fwlink/?LinkID=286759"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

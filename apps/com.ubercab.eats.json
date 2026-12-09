@@ -1,0 +1,78 @@
+{
+ "packageName": "com.ubercab.eats",
+ "name": "Uber Eats",
+ "developer": "Uber Technologies, Inc.",
+ "group": "Shopping",
+ "color": "#06C167",
+ "domain": "uber.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Uber Privacy Notice: Riders & Order Recipients (last updated December 4, 2026)",
+   "url": "https://www.uber.com/global/en/privacy-notice-riders-order-recipients/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.ubercab.eats&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, order history, searches and contact details for advertising. Collects precise location and contacts.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Sells recordings of your customer support calls to AI developers to train their models, and shares data with advertising partners.",
+   "quote": "AI model developers to whom Uber sells recordings of your calls with Uber customer support for use in training their own models.",
+   "optOut": "uber.com privacy center > opt out of the \"sale\" or \"sharing\" of your personal information."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shows personalized ads in Uber and Uber Eats using your trips, orders and searches, and works with ad vendors to reach and measure users. The label lists trip, payment and contact details as used for advertising.",
+   "quote": "You can choose whether Uber uses your Uber trip, order or search history to personalize the ads you see on Uber or Uber Eats and Postmates.",
+   "optOut": "In Uber Eats: Account > Settings > Privacy > Personalized ads > Off."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location from when you request a ride or order until it ends, if you allow it, and shares pickup and drop-off with drivers and couriers. The label lists location for advertising.",
+   "quote": "If you do, we will collect your precise location from the time you request a ride or order until the ride is finished or your order is delivered.",
+   "optOut": "Phone: Settings > Apps > Uber Eats > Permissions > Location > Allow only while using the app, or Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your messages, call recordings with support, photos and reviews. Can use your contacts for features like sharing your trip.",
+   "optOut": "Phone: Settings > Apps > Uber Eats > Permissions > Contacts > Don't allow."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Uses facial verification biometrics to confirm your identity, and orders may include prescriptions or allergies.",
+   "quote": "For example, biometric data is generated when we use facial verification technology to confirm that your account is not being used by anyone other than you, or to prevent creation of fraudulent accounts."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as necessary for its purposes. You can delete your account in the app.",
+   "quote": "Uber retains your data for as long as necessary for the purposes described above.",
+   "optOut": "In Uber Eats: Account > Settings > Privacy > Delete your account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses your data to train machine learning models, and sells support call recordings to other companies for AI training.",
+   "quote": "We use data for analysis, research and product development, including training machine learning models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Uber Privacy Center",
+    "url": "https://www.uber.com/global/en/privacy/overview/"
+   },
+   {
+    "label": "Uber privacy notice",
+    "url": "https://www.uber.com/global/en/privacy-notice-riders-order-recipients/"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

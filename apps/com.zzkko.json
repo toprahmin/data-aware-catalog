@@ -1,0 +1,72 @@
+{
+ "packageName": "com.zzkko",
+ "name": "SHEIN",
+ "developer": "Roadget Business Pte. Ltd.",
+ "group": "Shopping",
+ "color": "#000000",
+ "domain": "shein.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "SHEIN US Consumer Privacy Notice (last updated November 24, 2026)",
+   "url": "https://us.shein.com/Consumer-Privacy-Notice-s-101.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.zzkko&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, address, user IDs and app activity, some for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Lets third-party advertising networks use advertising cookies, with a 'Do Not Sell or Share' link to opt out. Says it doesn't sell or share sensitive information.",
+   "quote": "If you wish to opt-in or opt-out of third-party advertising networks and similar entities that use advertising cookies, please click the Do Not Sell or Share My Personal Information”/\"Manage Cookies\" link in our Site footer",
+   "optOut": "'Do Not Sell or Share My Personal Information' link at the bottom of shein.com, or email privacy@sheingroup.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses identifiers and commercial information for targeted advertising through third-party ad networks.",
+   "quote": "Used for Targeted Advertising: Yes"
+  },
+  "loc": {
+   "level": 0,
+   "reason": "The label lists no location collection."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses photos you add to reviews.",
+   "quote": "Photos submitted with your reviews, which we may select using automated tools (for example, to identify photos that show the item being worn) and display on the product page, including alongside the main product images."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Says it doesn't knowingly collect biometric information, and doesn't sell or share sensitive information.",
+   "quote": "We do not knowingly collect protected classifications about our users, biometric information, or education-related information."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Account data is kept for the life of the account plus a reasonable period for legal duties.",
+   "quote": "Identifiers that are associated with an account will be retained for the life of the account, plus a reasonable period thereafter to satisfy legal obligations"
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses your customer service and virtual assistant chats to train the AI models behind its assistant. No opt-out is described.",
+   "quote": "We, and service providers acting on our behalf, use communications with our customer service team and virtual assistant to train and improve the large language models that power our virtual assistant."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "SHEIN privacy notice",
+    "url": "https://us.shein.com/Consumer-Privacy-Notice-s-101.html"
+   }
+  ],
+  "email": [
+   "privacy@sheingroup.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

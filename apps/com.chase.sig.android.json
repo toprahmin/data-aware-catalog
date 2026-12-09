@@ -1,0 +1,71 @@
+{
+ "packageName": "com.chase.sig.android",
+ "name": "Chase Mobile",
+ "developer": "JPMorgan Chase",
+ "group": "Banking and finance",
+ "color": "#117ACA",
+ "domain": "chase.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Chase Online Privacy Policy (last updated September 2023)",
+   "url": "https://www.chase.com/digital/resources/privacy-security/privacy/online-privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.chase.sig.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, address, installed apps and financial info; several for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares information it collects with others where the law allows. The label lists name, email and address as shared for advertising.",
+   "quote": "where permitted by applicable law, we may share with others the information we collect from and about you",
+   "optOut": "Opt out of online behavioral ads at youradchoices.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses online behavioral advertising, which tracks your browsing across other companies' websites.",
+   "quote": "Through OBA, we hope to deliver advertisements that are most likely to be of interest to you.",
+   "optOut": "youradchoices.com, or the Advertising Options icon on Chase ads."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Asks permission before collecting precise location in Chase Mobile.",
+   "quote": "We may ask your permission before collecting certain information (such as precise geo-location information)",
+   "optOut": "Phone: Settings > Apps > Chase > Permissions > Location."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses photos only for features like check deposit, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects financial account data, as a bank must, to provide its services."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The online privacy policy doesn't say how long data is kept. Banks must keep many records for years by law."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI or machine learning training."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Chase online privacy policy",
+    "url": "https://www.chase.com/digital/resources/privacy-security/privacy/online-privacy-policy"
+   },
+   {
+    "label": "YourAdChoices opt-out",
+    "url": "https://youradchoices.com/"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

@@ -1,0 +1,71 @@
+{
+ "packageName": "me.lyft.android",
+ "name": "Lyft",
+ "developer": "Lyft, Inc.",
+ "group": "Maps and travel",
+ "color": "#FF00BF",
+ "domain": "lyft.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Lyft Privacy Policy (last updated July 1, 2026)",
+   "url": "https://www.lyft.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=me.lyft.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate and precise location, name, email, phone and device IDs; some for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Doesn't sell data for money or act as a data broker, but shares data with third parties for personalized ads on and off Lyft, which may count as a \"sale\" or \"sharing\".",
+   "quote": "Some of these disclosures may constitute \"sharing\" or the \"sale\" of personal information for \"targeted advertising\" purposes under certain local",
+   "optOut": "'Your Privacy Choices' on lyft.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares your information to show you personalized ads on and off Lyft.",
+   "quote": "However, we may need to share your personal information with third parties to deliver relevant personalized ads to you on and off the Lyft Platform.",
+   "optOut": "'Your Privacy Choices' on lyft.com."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location while you use the app, including in the background during a ride. The label lists location as shared, including approximate location for advertising.",
+   "quote": "Riders: We collect your device's precise location when you open and use the Lyft app, including while the app is running in the background from the time you request a ri",
+   "optOut": "Phone: Settings > Apps > Lyft > Permissions > Location > Allow only while using the app."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Can collect your address book contacts.",
+   "quote": "Address Book Contacts.",
+   "optOut": "Phone: Settings > Apps > Lyft > Permissions > Contacts > Don't allow."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps ride and payment records for at least seven years, and other data as long as necessary.",
+   "quote": "We retain transactional information such as rides and payments for at least seven years to ensure we can perform legitimate business functions, such as accounting for tax obligations.",
+   "optOut": "In Lyft: Menu > Settings > Privacy > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Lyft privacy policy",
+    "url": "https://www.lyft.com/privacy"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

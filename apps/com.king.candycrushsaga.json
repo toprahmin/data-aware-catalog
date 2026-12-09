@@ -1,0 +1,74 @@
+{
+ "packageName": "com.king.candycrushsaga",
+ "name": "Candy Crush Saga",
+ "developer": "King",
+ "group": "Games",
+ "color": "#E03A8C",
+ "domain": "king.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "King Privacy Policy (last updated February 26, 2026)",
+   "url": "https://king.com/privacyPolicy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.king.candycrushsaga&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares email, approximate location and device IDs for advertising. Collects installed apps, purchases and app activity for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The policy says King won't sell or share your information with advertising partners, but the data safety label lists email, approximate location and device IDs as shared for advertising.",
+   "quote": "We will not sell your information, including to our advertising partners, or share your information with them.",
+   "optOut": "Opt-out request form linked in the policy, or email privacy@support.king.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Advertising partners collect information when you use their services or other companies' websites, to target ads.",
+   "quote": "They collect this information when you use their services or the websites and services of third parties.",
+   "optOut": "In the game: Settings > Privacy and Security."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location. Says it doesn't sell or share precise location.",
+   "quote": "We do not sell or share your precise geolocation information."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Contacts you choose to give (for example to invite friends) go to its service providers.",
+   "quote": "Information of contacts that you supply to us will be shared with our service providers."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Says it doesn't sell or share sensitive data. The label lists none.",
+   "quote": "We do not sell or share protected classifications and other sensitive data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information while your account is active or as it considers necessary.",
+   "quote": "We will keep your information for as long as your account is active or we consider necessary"
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses your information to develop and train its AI. The only route is a general right to object.",
+   "quote": "Develop, train and improve our AI to enhance your experience when using our Games and other Services"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "King privacy policy",
+    "url": "https://king.com/privacyPolicy"
+   }
+  ],
+  "email": [
+   "privacy@support.king.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

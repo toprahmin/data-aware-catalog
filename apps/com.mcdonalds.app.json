@@ -1,0 +1,71 @@
+{
+ "packageName": "com.mcdonalds.app",
+ "name": "McDonald's",
+ "developer": "McDonald's USA, LLC",
+ "group": "Shopping",
+ "color": "#FFC72C",
+ "domain": "mcdonalds.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "McDonald's USA Privacy Statement (last updated July 1, 2026)",
+   "url": "https://www.mcdonalds.com/us/en-us/privacy.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.mcdonalds.app&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares payment info, app activity, searches and device IDs, some for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Doesn't sell data for money, but shares it with advertising partners in ways it says state laws may treat as a sale or sharing for targeted ads.",
+   "quote": "Under certain state laws, this may be considered as a sale of personal information for valuable consideration and/or the sharing of personal information for targeted advertising.",
+   "optOut": "McDonald's Privacy Rights Center (linked from the privacy statement), or email contact.privacy@us.mcd.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Partners with advertising partners for targeted ads, including targeting cookies. The label lists purchases, searches and app activity as used for advertising.",
+   "quote": "You continue to have a right to opt out of the sharing of personal information for targeted advertising, which you can exercise in the McDonald’s Privacy Rights Center.",
+   "optOut": "McDonald's Privacy Rights Center: opt out of sharing for targeted advertising."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects location by GPS, Wi-Fi, Bluetooth or cell towers, and treats precise location as sensitive data.",
+   "quote": "Our online services and in-restaurant technology may collect information about the location of your mobile device or computer using geolocation and technology such as GPS, Wi-Fi, Bluetooth, or cell tower proximity.",
+   "optOut": "Phone: Settings > Apps > McDonald's > Permissions > Location."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts or photos, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "The sensitive data it collects is login credentials and precise location, used only for allowed purposes.",
+   "quote": "McDonald’s does not use or disclose sensitive personal information for purposes that, under applicable law, require us to offer consumers a “Right to Limit” the use or disclosure of sensitive personal information."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information only as long as needed for its purposes, unless law sets a period.",
+   "quote": "Unless a specific retention period is mandated or permitted under applicable law, McDonald’s will only retain personal information for the duration of time necessary to fulfill the purposes described in this Statement"
+  },
+  "ai": {
+   "level": null,
+   "reason": "The privacy statement doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "McDonald's privacy statement",
+    "url": "https://www.mcdonalds.com/us/en-us/privacy.html"
+   }
+  ],
+  "email": [
+   "contact.privacy@us.mcd.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}

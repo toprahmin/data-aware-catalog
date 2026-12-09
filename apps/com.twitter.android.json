@@ -1,0 +1,77 @@
+{
+ "packageName": "com.twitter.android",
+ "name": "X",
+ "developer": "X Corp.",
+ "group": "Social media",
+ "color": "#000000",
+ "domain": "x.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "X Privacy Policy (effective January 15, 2026)",
+   "url": "https://x.com/en/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.twitter.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects location, contacts, messages, web browsing and installed apps; several are listed for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell personal information, but depending on your settings shares data with \"third-party collaborators\" who may use it for their own purposes unless you opt out.",
+   "quote": "And no, we don’t sell your personal information.",
+   "optOut": "x.com > Settings > Privacy and safety > Data sharing and personalization > Data sharing with business partners > Off."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your information to show relevant ads. The data safety label lists web browsing history and installed apps as used for advertising.",
+   "optOut": "x.com > Settings > Privacy and safety > Ads preferences > turn off Personalized ads."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location, including for ads. Precise location only if you turn it on.",
+   "quote": "When you use X, we collect some information about your approximate location to provide the service you expect, including showing you relevant ads.",
+   "optOut": "x.com > Settings > Privacy and safety > Location information > turn off Personalize based on places you've been."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your posts and messages, and uploads your address book if you choose to share it.",
+   "quote": "Your device address book, if you’ve chosen to share it with us.",
+   "optOut": "x.com > Settings > Privacy and safety > Discoverability and contacts > Remove all contacts."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "With your consent, may collect biometric information for safety, security and identification.",
+   "quote": "Based on your consent, we may collect and use your biometric information for safety, security, and identification purposes."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps profile and posts for as long as you have an account or until you remove them.",
+   "quote": "We keep your profile information, such as your display name, user name, password and email address for the duration of your account.",
+   "optOut": "x.com > Settings > Your account > Deactivate your account."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Shares data with third-party collaborators who may use it, for example, to train AI models, unless you opt out. Your posts and Grok chats are also used to train Grok unless you turn it off.",
+   "quote": "If you do not opt out, in some instances the recipients of the information may use it for their own independent purposes in addition to those stated in X’s Privacy Policy",
+   "optOut": "x.com > Settings > Privacy and safety > Grok & third-party collaborators > turn off data sharing."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Privacy and safety settings",
+    "url": "https://x.com/settings/privacy_and_safety"
+   },
+   {
+    "label": "X Privacy Center",
+    "url": "https://privacy.x.com/"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": []
+}

@@ -1,0 +1,75 @@
+{
+ "packageName": "com.pinterest",
+ "name": "Pinterest",
+ "developer": "Pinterest",
+ "group": "Social media",
+ "color": "#E60023",
+ "domain": "pinterest.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "Pinterest Privacy Policy (effective November 12, 2026)",
+   "url": "https://policy.pinterest.com/en/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.pinterest&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, purchase history, location, web browsing and app activity for advertising.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Discloses identifiers such as hashed email addresses to ad platforms like Facebook Ads and Google, which it says may count as \"selling\" under state laws.",
+   "quote": "As explained above some of our activities may constitute “targeted advertising,” “sharing,” or “selling” as those terms are defined under certain state privacy laws in the U.S.",
+   "optOut": "pinterest.com > Settings > Privacy and data > turn off the targeted advertising, sharing and sale options. Global Privacy Control is honored."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Targets ads using your activity on and off Pinterest, including partner websites.",
+   "quote": "For example, if you show an interest in camping tents on Pinterest or browse sleeping bags on one of our partner’s websites, we may show you ads for other outdoor products",
+   "optOut": "pinterest.com > Settings > Privacy and data > Ads personalization > turn off all options."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Infers approximate location from your IP address and, with your consent, uses precise location. The label lists approximate location as shared for advertising.",
+   "quote": "We use your IP address to infer your approximate location, even if you don't choose to share your precise location, and photos you share may include information about the location where they were taken.",
+   "optOut": "Phone: Settings > Apps > Pinterest > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your Pins and photos, and keeps processing synced contacts.",
+   "quote": "If you previously chose to sync your contacts with your account, we will continue to process certain information about your contacts who are Pinterest users to help you find one another on our Services."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The data safety label lists no health, financial account or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed, then removes or de-identifies it. Support messages are kept two years.",
+   "quote": "We keep your communications with us (for example, where you contact us for customer support or otherwise communicate with us) for a period of 2 years.",
+   "optOut": "pinterest.com > Settings > Account management > Delete account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses Pins, no matter when they were posted, to train its machine learning and generative AI models. The policy offers no opt-out.",
+   "quote": "For example, using information (such as Pins, regardless of when they were posted) to train, develop and improve our technology such as our machine learning models and our generative artificial intelligence models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Privacy and data settings",
+    "url": "https://www.pinterest.com/settings/privacy/"
+   }
+  ],
+  "email": [
+   "privacy-support@pinterest.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ]
+}

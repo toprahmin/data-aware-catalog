@@ -1,0 +1,73 @@
+{
+ "packageName": "com.dd.doordash",
+ "name": "DoorDash",
+ "developer": "DoorDash",
+ "group": "Shopping",
+ "color": "#FF3008",
+ "domain": "doordash.com",
+ "graded": "2026-12-09",
+ "sources": [
+  {
+   "title": "DoorDash Privacy Policy (last updated July 1, 2026)",
+   "url": "https://help.doordash.com/en-us/legal/article/cx-privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.dd.doordash&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares location, contact details, messages, payment info and order history with other companies. Collects name, email and address for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Discloses identifiers and usage data to advertising partners for ads on other platforms, which may count as a \"sale\" or \"sharing\".",
+   "quote": "to advertising partners to provide you with personalized ads on third-party platforms, which may constitute a “sale” or “sharing” of your Personal Information.",
+   "optOut": "'Do Not Sell or Share My Personal Information' link on doordash.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your information for personalized ads on third-party platforms.",
+   "quote": "You have the right to opt-out of our selling or sharing (for purposes of targeted advertising) of your Personal Information.",
+   "optOut": "'Do Not Sell or Share My Personal Information' link on doordash.com."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location if you allow it, and shares it with Dashers and merchants to deliver orders. The label lists precise location as shared.",
+   "quote": "You can turn off DoorDash’s ability to collect and use precise location at any time in your app settings.",
+   "optOut": "In DoorDash: Account > Manage Account > Location settings, or phone Settings > Apps > DoorDash > Permissions > Location."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Can upload and sync your contacts, and stores photos and reviews you post.",
+   "quote": "contacting us, uploading or syncing your contacts, or signing up for additional Services or programs"
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects sensitive information, including health-related order data in some states, only with consent where the law requires.",
+   "quote": "Where legally required, DoorDash will collect and process sensitive Personal Information only with consent."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps some information as permitted or required by law. You can request deletion.",
+   "quote": "Please note that we may retain some Personal Information to the extent permitted or required by applicable law.",
+   "optOut": "Email privacy@doordash.com, or use the privacy request form in the DoorDash Help Center."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "DoorDash privacy policy",
+    "url": "https://help.doordash.com/en-us/legal/article/cx-privacy-policy"
+   }
+  ],
+  "email": [
+   "privacy@doordash.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": []
+}
