@@ -66,6 +66,10 @@ The **Refresh breach history** GitHub Action runs this every Monday and commits 
 
 Where the policy and the Play label disagree, the reason says so; if they contradict each other, the level is `null`.
 
+## Grade requests
+
+People can ask for an app to be graded from inside Data Aware: when an app isn't in the catalog, **Request a grade** opens a new public issue here, labeled `grade-request`, that names only the app (its package name, or the name they searched for). They see it before sending, and sending it needs a GitHub account. Data Aware sends nothing on its own. Requests are picked up in the next grading batch.
+
 ## Not covered yet
 
 - Scheduled rechecks of policies for changes.
