@@ -1,0 +1,22 @@
+# Cloudflare Worker that turns anonymous grade requests from the Data Aware app into
+# GitHub issues. Runs on Cloudflare's free plan. Deployed by .github/workflows/relay.yml.
+name = "data-aware-requests"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Once a day at 06:00 UTC, file the requests collected since the last run.
+[triggers]
+crons = ["0 6 * * *"]
+
+# No logs or traces of any request are kept: Workers Logs is on by default for new Workers.
+[observability]
+enabled = false
+
+[observability.logs]
+enabled = false
+invocation_logs = false
+
+[[kv_namespaces]]
+binding = "REQUESTS"
+id = "KV_NAMESPACE_ID" # filled in by the deploy workflow

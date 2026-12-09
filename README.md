@@ -68,7 +68,17 @@ Where the policy and the Play label disagree, the reason says so; if they contra
 
 ## Grade requests
 
-People can ask for an app to be graded from inside Data Aware: when an app isn't in the catalog, **Request a grade** opens a new public issue here, labeled `grade-request`, that names only the app (its package name, or the name they searched for). They see it before sending, and sending it needs a GitHub account. Data Aware sends nothing on its own. Requests are picked up in the next grading batch.
+People can ask for an app to be graded from inside Data Aware, anonymously. When an app isn't in the catalog, **Request a grade** shows exactly what will be sent (`{"app": "<package name or app name>"}`), then sends it to a small relay in `relay/` that runs on Cloudflare Workers' free plan. No account or sign-in is needed.
+
+The relay is built so that a request can't be tied to a person:
+
+- It reads only the `app` field. It never reads the IP address, headers, cookies or user agent, and it has Cloudflare's Workers logs turned off, so nothing about a request is recorded. The app sends a generic `User-Agent` with no phone model or Android version.
+- It stores only a running count per app, with no time or origin.
+- Once a day it files the day's requests here as `grade-request` issues: a new issue for a new app, or a comment with the count on the app's existing issue. An issue's time says nothing about when anyone asked.
+
+Cloudflare, like any website host, sees the connection itself; the relay keeps none of it.
+
+`node relay/test.mjs` tests the relay. `.github/workflows/relay.yml` deploys it when `relay/` changes on `main`, once the `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and `REQUESTS_GITHUB_TOKEN` secrets are set.
 
 ## Not covered yet
 
