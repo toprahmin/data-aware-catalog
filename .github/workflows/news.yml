@@ -1,0 +1,66 @@
+name: Collect privacy news
+
+# Free: GitHub Actions minutes are free for public repositories.
+# Reads public regulator and security news feeds. Nothing about Data Aware's users.
+# Nothing reaches the app from here: candidates go to news/review.json for a person
+# to summarize and approve into news/stories.json (see README).
+on:
+  schedule:
+    - cron: "41 7 * * *"   # every day, 07:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the news feeds
+        id: collect
+        run: |
+          python3 tools/collect_news.py | tee /tmp/collect.log
+          echo "summary=$(tail -1 /tmp/collect.log)" >> "$GITHUB_OUTPUT"
+      - name: Rebuild news.json
+        run: python3 tools/build_news.py
+      - name: Commit any changes
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A news news.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          new=false
+          git diff --cached --quiet -- news/seen.json || new=true
+          git commit -m "Collect privacy news" -q
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "new=${new}" >> "$GITHUB_OUTPUT"
+      - name: Open an issue when there are new stories to review
+        if: github.ref == 'refs/heads/main' && steps.commit.outputs.new == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          list=$(python3 -c "
+          import json
+          for c in json.load(open('news/review.json'))['candidates'][:15]:
+              apps = ', '.join(c['apps']) or '-'
+              print(f\"- {c['date']} · {c['source']} · {c['kind']} · apps: {apps}\n  [{c['title']}]({c['url']})\")
+          ")
+          [ -z "$list" ] && exit 0
+          body="$(printf '%s\n\nNewest candidates in news/review.json:\n\n%s\n\nTo publish one, add it to news/stories.json with a 2 to 3 sentence summary in your own words and run python3 tools/build_news.py. Aim for a few stories a week; leave the rest, they drop off after 21 days.\n\nFeed health:\n```\n%s\n```' "${{ steps.collect.outputs.summary }}" "$list" "$(head -n -1 /tmp/collect.log)")"
+          existing=$(gh issue list --state open --label news-review --json number --jq '.[0].number' || true)
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh label create news-review --color 1D3FD1 --force >/dev/null 2>&1 || true
+            gh issue create --title "News stories to review" --label news-review --body "$body"
+          fi
