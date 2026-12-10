@@ -1,0 +1,68 @@
+{
+ "packageName": "com.usablenet.mobile.walgreen",
+ "name": "Walgreens",
+ "developer": "Walgreens Co.",
+ "group": "Shopping",
+ "color": "#E31837",
+ "domain": "walgreens.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Walgreens Online Privacy and Security Policy (last updated January 1, 2026)",
+   "url": "https://www.walgreens.com/topic/help/generalhelp/privacyandsecurity.jsp"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.usablenet.mobile.walgreen&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares address, phone, payment info, photos, location (including for advertising), searches, app activity and device IDs. Collects name, email, optional health info, purchases, location and messages.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it may sell or share information, as California law defines it, with ad networks, marketing companies, financial partners and social media companies. It says it doesn't sell pharmacy information.",
+   "optOut": "walgreens.com > Your Privacy Choices, or email privacy.office@walgreens.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses third-party advertisers for interest-based ads on its site and on other websites.",
+   "quote": "Walgreens engages third-party advertisers to provide interest-based advertising on our website, as well as other third-party websites in order to display advertising that is relevant to you.",
+   "optOut": "youradchoices.com/control; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location when you turn on location services, and the label lists it as shared for advertising.",
+   "optOut": "Phone: Settings > Apps > Walgreens > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses photos you choose to upload, such as for photo prints."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Health information is optional, per the label, and pharmacy records fall under separate health privacy rules."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information for its business purposes and legal obligations. No fixed periods stated.",
+   "quote": "We retain your information for the business and commercial purposes described in the \"How We Use Your Information\" section.",
+   "optOut": "Email privacy.office@walgreens.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy.office@walgreens.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

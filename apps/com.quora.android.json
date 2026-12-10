@@ -1,0 +1,70 @@
+{
+ "packageName": "com.quora.android",
+ "name": "Quora",
+ "developer": "Quora, Inc.",
+ "group": "Social media",
+ "color": "#B92B27",
+ "domain": "quora.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Quora Privacy Policy (effective August 25, 2023)",
+   "url": "https://www.quora.com/about/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.quora.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app activity, search history, posts, email and device IDs for advertising and analytics. Collects name, email, app activity, browsing history, approximate location and optional contacts.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell personal information, but the label lists your activity, searches, email and device IDs as shared for advertising.",
+   "quote": "We do not sell your personal information to third parties, nor do we sell personal information from users under 16 years old."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shows interest-based, retargeted and behavioral ads, and offers an opt-out from targeted advertising.",
+   "quote": "To display interest-based, retargeted, contextual, and behavioral advertising to you in the Quora Platform.",
+   "optOut": "Email privacy@quora.com to opt out of targeted advertising; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location only.",
+   "optOut": "Phone: Settings > Apps > Quora > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps the questions, answers and photos you choose to post. Contacts are optional."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps your information while you have a relationship with Quora, then for business records and legal needs.",
+   "quote": "We keep your personal information for as long as we have a relationship with you.",
+   "optOut": "Quora: Settings > Privacy > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your posts are used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@quora.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sell"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

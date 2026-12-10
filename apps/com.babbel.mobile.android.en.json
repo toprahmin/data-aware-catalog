@@ -1,0 +1,68 @@
+{
+ "packageName": "com.babbel.mobile.android.en",
+ "name": "Babbel",
+ "developer": "Babbel",
+ "group": "Other",
+ "color": "#FF7C40",
+ "domain": "babbel.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Babbel Privacy Policy (last updated December 2026)",
+   "url": "https://www.babbel.com/legal/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.babbel.mobile.android.en&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs and other info for advertising, and purchases and name for fraud prevention. Collects purchases, device IDs, approximate location, optional voice recordings and app activity, much of it for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell information for money, but uses identifiers and activity for targeted advertising, which state laws may treat as sharing.",
+   "optOut": "babbel.com > Do Not Sell or Share My Personal Information, or email privacy@babbel.com. Global Privacy Control is honored."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Processes identifiers, activity and inferences for targeted advertising, with an opt-out.",
+   "optOut": "babbel.com > Do Not Sell or Share; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects non-precise location only.",
+   "optOut": "Phone: Settings > Apps > Babbel > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses voice recordings for speech exercises and says they're deleted right after transcription."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data only as long as needed. Voice recordings are deleted immediately after transcription.",
+   "optOut": "Babbel: Profile > Settings > Delete account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses your data to train its AI, but not your voice recordings except in anonymized form. No opt-out is described."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@babbel.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

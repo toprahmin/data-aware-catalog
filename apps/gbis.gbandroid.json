@@ -1,0 +1,68 @@
+{
+ "packageName": "gbis.gbandroid",
+ "name": "GasBuddy",
+ "developer": "PDI Software (GasBuddy)",
+ "group": "Maps and travel",
+ "color": "#2E7D32",
+ "domain": "gasbuddy.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "GasBuddy Privacy Policy, USA (last updated November 25, 2024)",
+   "url": "https://www.gasbuddy.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=gbis.gbandroid&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, address, phone number, device IDs and precise location, including for advertising. Collects optional email, user IDs, device IDs and location.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it may sell your precise location in a way that identifies you, and share or sell other information with business partners.",
+   "quote": "Because we may sell your precise geolocation information in a manner that identifies you, we are required under Texas law to provide the following statement: NOTICE - We may sell your sensitive personal data.",
+   "optOut": "In GasBuddy: Privacy Rights > Location Privacy > turn off sharing; or email privacyrequest@gasbuddy.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares information for cross-context and targeted advertising, with an in-app opt-out.",
+   "optOut": "In GasBuddy: Privacy Rights settings; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location, including inside stores, if you allow it, and may sell it.",
+   "quote": "If you access the Service through a mobile device and allow for location tracking, we will automatically collect information about your precise geolocation, including your geolocation relative to and within third-party merchant locations.",
+   "optOut": "Phone: Settings > Apps > GasBuddy > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data. Card-linked offers share transaction data with payment networks."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as reasonably necessary for its services and business. No fixed periods stated.",
+   "optOut": "Email privacyrequest@gasbuddy.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacyrequest@gasbuddy.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

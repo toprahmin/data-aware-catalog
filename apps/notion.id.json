@@ -1,0 +1,68 @@
+{
+ "packageName": "notion.id",
+ "name": "Notion",
+ "developer": "Notion Labs, Inc.",
+ "group": "Work and productivity",
+ "color": "#000000",
+ "domain": "notion.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Notion Privacy Policy (effective October 1, 2026)",
+   "url": "https://www.notion.com/trust/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=notion.id&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app activity, email and device IDs for analytics and advertising. Collects name, email, your pages and files, optional photos and audio, and app activity.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Gives device and browsing information to ad partners to market Notion, which state laws may treat as selling or sharing. It honors Global Privacy Control.",
+   "quote": "However, as discussed below in the “Your Privacy Rights” section, we do honor legally-recognized browser-based mechanisms (such as the Global Privacy Control designed to signal your opt out choices under certain state laws).",
+   "optOut": "Turn on Global Privacy Control in your browser, or email privacy@makenotion.com."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Shows no ads for other companies. Uses ad partners only to market Notion itself.",
+   "quote": "Advertising Partners: We do not disclose or use your information to advertise any third party’s products or services via the Services."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says the apps may collect precise location with your consent, but the label lists no location data."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your pages, files, photos and recordings."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as you use Notion or as needed. No fixed periods stated.",
+   "optOut": "Notion: Settings > Account > Delete my account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your pages are used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@makenotion.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

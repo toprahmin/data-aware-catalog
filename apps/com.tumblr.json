@@ -1,0 +1,82 @@
+{
+ "packageName": "com.tumblr",
+ "name": "Tumblr",
+ "developer": "Tumblr, Inc. (Automattic)",
+ "group": "Social media",
+ "color": "#001935",
+ "domain": "tumblr.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Tumblr Privacy Policy",
+   "url": "https://www.tumblr.com/privacy/en"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.tumblr&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects messages, photos, videos, posts, app activity, search history, device IDs for advertising, and optionally approximate location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says some state laws may treat its data use as selling or sharing, and lets you opt out. It says it doesn't give advertisers your name or contact details.",
+   "quote": "Opt-Out: You may have the right to opt-out of having your data sold or shared (as those terms are defined in your state’s law).",
+   "optOut": "Turn on Global Privacy Control in your browser, or use the opt-out in Tumblr's privacy settings."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Runs personalized ads and uses device IDs for advertising, with a state-law opt-out from personalized ads.",
+   "quote": "Managing your choices for personalized advertising experiences: In some geographic locations, Tumblr users have the legal right to opt-out of having ads personalized to them.",
+   "optOut": "Tumblr: Account settings > Privacy > personalized advertising; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Optionally collects approximate location only.",
+   "optOut": "Phone: Settings > Apps > Tumblr > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your posts, photos, videos and messages."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information while your account is active or as long as needed, and deletes it when you close your account unless the law requires keeping it.",
+   "quote": "Tumblr will retain your information only for as long as is necessary for the purposes set out in this Privacy Policy, for as long as your Tumblr account is active or as needed to provide you with the Services.",
+   "optOut": "Tumblr: Account settings > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your posts are used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@tumblr.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "hibp:Tumblr",
+    "date": "2013-02",
+    "title": "tumblr",
+    "accounts": "65.5 million",
+    "data": "Email addresses, passwords",
+    "kind": "vendor",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Tumblr"
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

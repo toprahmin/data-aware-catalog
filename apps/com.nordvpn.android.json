@@ -1,0 +1,64 @@
+{
+ "packageName": "com.nordvpn.android",
+ "name": "NordVPN",
+ "developer": "Nord Security",
+ "group": "Utilities",
+ "color": "#4687FF",
+ "domain": "nordvpn.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Nord Security Privacy Policy (last updated August 9, 2026)",
+   "url": "https://my.nordaccount.com/legal/privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.nordvpn.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects purchases, email, and optionally app activity, installed apps, device IDs and crash logs.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Says it doesn't sell personal information as the CCPA defines it.",
+   "quote": "Nord does not sell your personal information as defined by the CCPA."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Shows no ads. Uses analytics and marketing tools to promote Nord, which you can turn off.",
+   "optOut": "NordVPN: Settings > Privacy Preferences > turn off analytics and advertising."
+  },
+  "loc": {
+   "level": 0,
+   "reason": "Says it doesn't record your internet activity or IP address while you use the VPN.",
+   "quote": "In accordance with our strict no-logs policy, we do not record our users' internet activity or their IP addresses when using our NordVPN services."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps account details while your account exists, and other data only as long as needed.",
+   "optOut": "Nord Account > Account settings > Account deletion > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

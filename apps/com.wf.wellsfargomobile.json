@@ -1,0 +1,67 @@
+{
+ "packageName": "com.wf.wellsfargomobile",
+ "name": "Wells Fargo",
+ "developer": "Wells Fargo",
+ "group": "Banking and finance",
+ "color": "#D71E28",
+ "domain": "wellsfargo.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Wells Fargo Online Privacy Notice (last updated October 27, 2026)",
+   "url": "https://www.wellsfargo.com/privacy-security/online"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.wf.wellsfargomobile&hl=en_US"
+  }
+ ],
+ "dataSafety": "The label says the app collects and shares no data.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The label says the app shares no data. The online notice offers a Do Not Sell or Share link for advertising cookies on its websites.",
+   "optOut": "wellsfargo.com > Do Not Sell or Share My Personal Information; or turn on Global Privacy Control."
+  },
+  "ads": {
+   "level": null,
+   "reason": "The online notice describes advertising cookies from partners on its websites, but the label says the app collects no data."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The online notice lists geolocation among data it may collect, but the label says the app collects none."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": null,
+   "reason": "The label says the app collects no data, though a banking app handles your financial information."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The online notice doesn't state retention periods."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The online notice doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10",
+  "ignored": [
+   {
+    "id": "ca:wells fargo bank n a on behalf of kdw automotive:04/20/2020",
+    "why": "Filed for an unrelated auto dealer"
+   }
+  ]
+ }
+}

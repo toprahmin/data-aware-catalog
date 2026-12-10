@@ -1,0 +1,74 @@
+{
+ "packageName": "com.bereal.ft",
+ "name": "BeReal",
+ "developer": "BeReal (Voodoo)",
+ "group": "Social media",
+ "color": "#000000",
+ "domain": "bereal.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "BeReal Privacy Policy (last updated December 8, 2026)",
+   "url": "https://bereal.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.bereal.ft&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares user IDs and approximate location for advertising. Collects phone number, photos and videos you post, messages, voice recordings, SMS for invites, optional approximate location, and app activity.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says some advertising may count as selling or sharing under state laws, and lists identifiers and advertising IDs it may have sold or shared.",
+   "quote": "However, under some U.S. state privacy laws, certain advertising or measurement activities may be considered a \"sale\", \"sharing\" or processing for \"targeted advertising\".",
+   "optOut": "In BeReal: Settings > Privacy > manage sharing with Ad Partners."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Targets ads using identifiers shared with ad partners, and infers things like your likely gender from your profile for targeting.",
+   "quote": "Your likely gender, inferred via AI from your username, first name and biography, used exclusively as targeting criteria.",
+   "optOut": "In BeReal: Settings > Privacy > ad and targeting choices."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects GPS location only if you choose to add it to a post.",
+   "quote": "Your GPS location: you can decide to share your GPS location when you share Content through our App.",
+   "optOut": "Phone: Settings > Apps > BeReal > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores the photos, videos and messages you post, and can read SMS for invites, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects face geometry from a selfie only if you use it to recover your account, with your consent.",
+   "quote": "Biometric information Facial geometry derived from a selfie you take when you recover your account, with your consent."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps most data only as long as needed, but keeps transaction records up to ten years.",
+   "quote": "Additionally, we are legally required to retain Transaction Data and related financial records for a longer period (up to ten years) to comply with tax, accounting, and consumer protection laws.",
+   "optOut": "In BeReal: Settings > Delete account, or email dpo@bere.al."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses machine learning on your posts and profile to target ads, with a setting to turn it off.",
+   "optOut": "In BeReal: Settings > Privacy > turn off machine learning for ad targeting."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "dpo@bere.al"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

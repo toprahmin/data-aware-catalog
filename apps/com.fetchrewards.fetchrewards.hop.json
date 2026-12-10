@@ -1,0 +1,72 @@
+{
+ "packageName": "com.fetchrewards.fetchrewards.hop",
+ "name": "Fetch",
+ "developer": "Fetch Rewards, LLC",
+ "group": "Shopping",
+ "color": "#FBA919",
+ "domain": "fetch.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Fetch Privacy Policy (effective January 22, 2026)",
+   "url": "https://fetch.com/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.fetchrewards.fetchrewards.hop&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, purchases, installed apps, location, photos, fitness info, receipts from your email, app activity and device IDs, much of it for advertising. Collects the same.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it sells or shares identifiers to advertising partners, and the label lists your name, purchases, location and receipts as shared, much of it for advertising.",
+   "quote": "We sell/share IP address, device type and characteristics, unique device identifiers to web analytics providers and advertising partners.",
+   "optOut": "Email privacy@fetch.com to opt out of sale and sharing."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares identifiers and activity with advertising partners for cross-context behavioral advertising.",
+   "optOut": "Email privacy@fetch.com; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Can disclose precise location with your consent, and the label lists it as shared for advertising.",
+   "quote": "Fetch may disclose certain sensitive personal information, such as your precise geolocation data or the contents of your electronic receipts contained in your email when you consent to such disclosure.",
+   "optOut": "Phone: Settings > Apps > Fetch > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Reads receipts from your email inbox if you connect it, and keeps receipt photos you scan."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects fitness information if you connect it, and the label lists it as shared for advertising."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Says retention depends on the purpose, with account data kept while active and then for legal needs.",
+   "quote": "The period of time for which we retain information depends on the purposes for which we collect or use that information.",
+   "optOut": "Fetch: Settings > Account > Delete account, or email privacy@fetch.com."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@fetch.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content",
+  "sens"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

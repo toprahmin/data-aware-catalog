@@ -1,0 +1,70 @@
+{
+ "packageName": "ai.perplexity.app.android",
+ "name": "Perplexity",
+ "developer": "Perplexity AI",
+ "group": "Work and productivity",
+ "color": "#20808D",
+ "domain": "perplexity.ai",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Perplexity Privacy Notice (last updated October 23, 2026)",
+   "url": "https://www.perplexity.ai/hub/legal/privacy-notice"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=ai.perplexity.app.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares installed apps, device IDs and diagnostics for app features and analytics. Collects app activity, device IDs, purchases, optional email and optional location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell data for money, but lists identifiers among the data shared for targeted advertising.",
+   "quote": "We do not “sell” your personal data for money.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID. Global Privacy Control is honored on the web."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Says that when targeted advertising happens on its services, you can opt out.",
+   "quote": "When targeted advertising occurs on our services, you have the choice to opt-out.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Optionally collects precise location, per the label.",
+   "optOut": "Phone: Settings > Apps > Perplexity > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your questions, threads and uploaded files."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Health data is collected only if you use its health features. Questions can hold sensitive details you choose to share."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data only as long as needed, unless the law requires longer. No fixed periods stated.",
+   "quote": "We keep your personal data for only as long as necessary to fulfil the purposes in this Notice unless a longer retention period is required or permitted by law."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses data to improve and create its AI models. The notice describes no opt-out.",
+   "quote": "Improve or create services and products, including our AI models."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content",
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

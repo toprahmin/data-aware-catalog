@@ -1,0 +1,80 @@
+{
+ "packageName": "com.viber.voip",
+ "name": "Viber",
+ "developer": "Viber Media (Rakuten)",
+ "group": "Messaging",
+ "color": "#7360F2",
+ "domain": "viber.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Viber Privacy Policy (last updated September 23, 2026)",
+   "url": "https://www.viber.com/en/terms/viber-privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.viber.voip&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, email and approximate location for advertising, plus payment, purchase and precise location data for fraud prevention. Collects contacts, phone number, browsing history, app activity and location, and optionally political or religious beliefs.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares device IDs, email and approximate location with other companies for advertising, per the label. The policy says it shares data with advertising partners and offers a Do Not Sell or Share link.",
+   "optOut": "viber.com > Do Not Sell or Share My Personal Information (link at the bottom of the page)."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "The label lists web browsing history, app activity and device IDs used for advertising, and device IDs shared with ad partners, so ads can follow activity outside Viber.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Uses GPS location only if you give permission. The label lists precise location as shared for fraud prevention.",
+   "optOut": "Phone: Settings > Apps > Viber > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Uploads your phone contacts to show who uses Viber, and keeps them while your account exists. Stores photos you send."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "May collect sensitive details such as sexual orientation or beliefs if you use its dating features.",
+   "quote": "Sensitive Information – as part of your registration to and usage of the dating services, we may collect and process certain types of information that could be considered sensitive and personal in nature."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps contact data while your Viber account exists, and other data as long as needed. No fixed periods stated.",
+   "optOut": "In Viber: Settings > Account > Deactivate account, or email DPO@viber.com."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy describes AI features that process your messages when you use them, but doesn't say whether your data trains AI models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Viber privacy policy",
+    "url": "https://www.viber.com/en/terms/viber-privacy-policy/"
+   }
+  ],
+  "email": [
+   "DPO@viber.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10",
+  "ignored": [
+   {
+    "id": "ca:rakuten usa inc dba rakuten americas:02/11/2021",
+    "why": "Rakuten Americas, a different Rakuten business"
+   }
+  ]
+ }
+}

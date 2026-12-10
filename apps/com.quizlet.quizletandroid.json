@@ -1,0 +1,68 @@
+{
+ "packageName": "com.quizlet.quizletandroid",
+ "name": "Quizlet",
+ "developer": "Quizlet Inc.",
+ "group": "Other",
+ "color": "#4255FF",
+ "domain": "quizlet.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Quizlet Privacy Policy (last updated May 15, 2026)",
+   "url": "https://quizlet.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.quizlet.quizletandroid&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, name, email, user IDs, searches, app activity and approximate location, many for advertising. Collects the same, plus your study sets and optional files and photos.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Builds audience segments for interest-based advertising on other platforms, and the label lists your name, email, searches and activity as shared for advertising.",
+   "optOut": "Email privacy@quizlet.com to opt out of sale; Global Privacy Control is honored."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Quizlet and its ad partners show ads using information from your devices and your visits to other websites.",
+   "quote": "Quizlet and our third-party advertising partners may serve advertisements when you use our Services.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location, which the label lists as shared for advertising.",
+   "optOut": "Phone: Settings > Apps > Quizlet > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps the study sets, files and photos you choose to add."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps your information while your account is active and for business or legal needs, and deletes your content when you delete your account.",
+   "quote": "If you delete your account, the content you have created on Quizlet will be deleted in accordance with our data retention policies.",
+   "optOut": "Quizlet: Settings > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your study content trains AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@quizlet.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

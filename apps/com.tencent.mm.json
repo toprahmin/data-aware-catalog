@@ -1,0 +1,69 @@
+{
+ "packageName": "com.tencent.mm",
+ "name": "WeChat",
+ "developer": "Tencent",
+ "group": "Messaging",
+ "color": "#07C160",
+ "domain": "wechat.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "WeChat Privacy Policy",
+   "url": "https://www.wechat.com/mobile/htdocs/en/privacy_policy.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.tencent.mm&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects phone number, messages, photos, videos, files, voice, optional contacts and payment info, and app activity and purchases used for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The label says no data is shared with other companies, and the policy doesn't describe selling data."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Uses your activity and purchases inside WeChat for advertising, per the label."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy describes collecting GPS location for some features, but the label lists no location data."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your messages, photos, videos and files, and can read your contacts if you allow it."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Optionally collects fitness data for the step-count feature."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Says how long it keeps information depends on the type, and no longer than the law allows. No fixed periods stated here.",
+   "quote": "How long we retain information for depends on the type of information."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "WeChat privacy policy",
+    "url": "https://www.wechat.com/mobile/htdocs/en/privacy_policy.html"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ads",
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

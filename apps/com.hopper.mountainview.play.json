@@ -1,0 +1,62 @@
+{
+ "packageName": "com.hopper.mountainview.play",
+ "name": "Hopper",
+ "developer": "Hopper Inc.",
+ "group": "Maps and travel",
+ "color": "#FA6866",
+ "domain": "hopper.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Hopper Privacy Notice (effective July 13, 2026)",
+   "url": "https://hopper.com/legal/privacy-notice"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.hopper.mountainview.play&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email and purchases for bookings and fraud prevention. Collects name, email, phone, payment info, searches, app activity and device IDs, some used for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Says it doesn't sell personal information. It may share your device's advertising ID for marketing measurement.",
+   "quote": "Hopper does not sell your Personal Information."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Hopper and its ad partners may use advertising cookies and your advertising ID to show you ads.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses your phone's location only to fill in search fields and says it doesn't keep it. The label lists no location data."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data. Payment info is used for bookings."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as the law allows, and anonymized data longer. No fixed periods stated."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

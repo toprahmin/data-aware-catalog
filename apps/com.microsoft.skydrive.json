@@ -1,0 +1,74 @@
+{
+ "packageName": "com.microsoft.skydrive",
+ "name": "Microsoft OneDrive",
+ "developer": "Microsoft Corporation",
+ "group": "Work and productivity",
+ "color": "#0078D4",
+ "domain": "microsoft.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Microsoft Privacy Statement (last updated November 2026)",
+   "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.microsoft.skydrive&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects your files, photos, videos and audio, name, email, approximate location, purchases and diagnostics.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The label says no data is shared with other companies."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "OneDrive shows no ads, and the label lists no advertising use."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location only.",
+   "optOut": "Phone: Settings > Apps > OneDrive > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Uploads and stores your files, photos and videos."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Microsoft keeps personal data as long as needed to provide its products and for other business and legal purposes, with no fixed periods stated.",
+   "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request.",
+   "optOut": "account.microsoft.com/privacy > clear activity data, or close your Microsoft account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Microsoft says it may use data to train its AI models, but doesn't say whether that covers files you store in OneDrive."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Microsoft privacy dashboard",
+    "url": "https://account.microsoft.com/privacy"
+   },
+   {
+    "label": "Microsoft ad settings",
+    "url": "https://account.microsoft.com/privacy/ad-settings"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

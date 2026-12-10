@@ -1,0 +1,68 @@
+{
+ "packageName": "com.enflick.android.TextNow",
+ "name": "TextNow",
+ "developer": "TextNow, Inc.",
+ "group": "Messaging",
+ "color": "#7F39FB",
+ "domain": "textnow.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "TextNow Privacy Policy (last updated December 30, 2025)",
+   "url": "https://www.textnow.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.enflick.android.TextNow&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, email, phone number, location, app activity and installed apps, much of it for advertising. Collects texts, calls, voice recordings, optional contacts and photos, and location.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it may sell or share your information, including sensitive information, for targeted advertising.",
+   "quote": "NOTICE: We may sell your Sensitive Personal Information unless otherwise prohibited by applicable State Privacy Laws.",
+   "optOut": "textnow.com > Your Privacy Choices; or turn on Global Privacy Control."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your information for targeted advertising, and the label lists texts and messages as collected for advertising.",
+   "optOut": "textnow.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "The label lists precise location as shared for advertising and analytics.",
+   "optOut": "Phone: Settings > Apps > TextNow > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Handles your texts, calls and voicemail, and can read contacts and photos if you allow it."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Says it may sell sensitive personal information as state laws define it."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "May keep your information after you close your account. No fixed periods stated.",
+   "optOut": "textnow.com > Your Privacy Choices > request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content",
+  "sens"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

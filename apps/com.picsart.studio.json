@@ -1,0 +1,65 @@
+{
+ "packageName": "com.picsart.studio",
+ "name": "Picsart",
+ "developer": "PicsArt, Inc.",
+ "group": "Photo and video",
+ "color": "#C209C1",
+ "domain": "picsart.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Picsart Privacy Policy (last updated November 16, 2023)",
+   "url": "https://picsart.com/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.picsart.studio&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, user IDs and device IDs, including for advertising, and your photos, videos and files for app features. Collects the same, plus purchases and app activity.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't give others your data for their own use, but the label lists your name, email and IDs as shared for advertising."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Delivers targeted advertising unless you opt out in settings.",
+   "optOut": "Picsart: Settings > Privacy > ads; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Approximates your location from your IP address or device settings."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Uploads and stores your photos, videos and files, and can read contacts if you allow it."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Scans face geometry in images you upload to apply effects."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps your information until you delete your account, with some exceptions.",
+   "optOut": "Picsart: Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your photos train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sell",
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "packageName": "jp.naver.line.android",
+ "name": "LINE",
+ "developer": "LY Corporation",
+ "group": "Messaging",
+ "color": "#06C755",
+ "domain": "line.me",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "LY Corporation Privacy Policy",
+   "url": "https://www.lycorp.co.jp/en/company/privacypolicy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=jp.naver.line.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for advertising. Collects phone number, optional contacts, photos, messages, location, voice and payment info, and app activity, with phone number and address used for ads.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Gives advertisers identifiers it says aren't tied to your name, and the label lists device IDs as shared for advertising."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses advertising IDs (Google's AAID) and identifiers from partners to target and measure ads.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location when you use location features or share your location. Optional, per the label.",
+   "optOut": "Phone: Settings > Apps > LINE > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your messages, photos, videos and files on its servers, and can read your contacts if you allow it."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or other sensitive data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps most of your information until you delete your account, then deletes it after a holding period.",
+   "quote": "Unless you request the deletion of your account, in principle, we will retain most of your information.",
+   "optOut": "In LINE: Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy mentions building statistics and models from service use but doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "LY Corporation privacy policy",
+    "url": "https://www.lycorp.co.jp/en/company/privacypolicy/"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sell",
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

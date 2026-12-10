@@ -1,0 +1,83 @@
+{
+ "packageName": "com.kroger.mobile",
+ "name": "Kroger",
+ "developer": "The Kroger Co.",
+ "group": "Shopping",
+ "color": "#0F4C9C",
+ "domain": "kroger.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Kroger Privacy Policy (last updated September 9, 2026)",
+   "url": "https://www.kroger.com/i/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.kroger.mobile&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, user IDs, address and phone number for advertising, location for app features, and payment info. Collects purchases, searches, device IDs and optional health info, much of it used for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it may sell or share information for cross-context behavioral advertising, and honors Global Privacy Control. The label lists your name, contact details and IDs as shared for advertising.",
+   "optOut": "Turn on Global Privacy Control, or use Your Privacy Choices on kroger.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses interest-based advertising, which tracks your activity across websites over time.",
+   "optOut": "kroger.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location, which the label lists as shared only for app features.",
+   "optOut": "Phone: Settings > Apps > Kroger > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects health information only for programs you choose, such as pharmacy or research studies.",
+   "quote": "To provide requested services to you or with your prior consent, we may collect health-related information in connection with certain consumer programs and consumer research studies."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The policy doesn't state how long information is kept."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Keeps what you share with its AI chatbots to personalize and improve services, but doesn't say whether it trains AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "KrogerPrivacyOffice@Kroger.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [
+   {
+    "id": "ca:kroger co and its affiliated companies kroger:02/19/2021",
+    "date": "2020-12",
+    "title": "Kroger (Accellion file transfer vendor)",
+    "accounts": "Not stated",
+    "data": "Names, contact details, some prescription information, some Social Security numbers",
+    "kind": "vendor",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=The%20Kroger%20Co.%20and%20its%20affiliated%20companies%20%28%E2%80%9CKroger%E2%80%9D%29"
+   }
+  ],
+  "checked": "2026-12-10",
+  "ignored": [
+   {
+    "id": "wa:10405",
+    "why": "Same incident as the California filing"
+   }
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "packageName": "com.onedebit.chime",
+ "name": "Chime",
+ "developer": "Chime Financial",
+ "group": "Banking and finance",
+ "color": "#1EC677",
+ "domain": "chime.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Chime Privacy Notice (last updated November 9, 2026)",
+   "url": "https://www.chime.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.onedebit.chime&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, financial info, name and app activity for advertising. Collects payment info, purchases, optional credit score, name, email, address, phone, installed apps and optional location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists your name, device IDs, app activity and financial information as shared for advertising. Chime offers an in-app opt-out of sale and sharing.",
+   "optOut": "In Chime: Settings > turn on Do not sell or share my personal information. Global Privacy Control is honored."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses information about your online activities to show you advertising, with an opt-out from interest-based ads.",
+   "optOut": "chime.com/privacy > Your Choices; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location from your device if you allow it, and general location from your IP address.",
+   "optOut": "Phone: Settings > Apps > Chime > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses photos and files only if you add them, such as for check deposits."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Handles your bank and payment information, and the label lists financial information as shared for advertising. Keeps biometric data no more than 3 years after you close your account."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed to provide services. Biometric data is deleted within 3 years after the account closes.",
+   "optOut": "Contact Chime support to close your account and request deletion."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses machine learning and AI to develop and improve its services. No opt-out is described."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "sens",
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

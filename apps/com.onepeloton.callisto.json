@@ -1,0 +1,64 @@
+{
+ "packageName": "com.onepeloton.callisto",
+ "name": "Peloton",
+ "developer": "Peloton Interactive, Inc.",
+ "group": "Health and fitness",
+ "color": "#181A1D",
+ "domain": "onepeloton.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Peloton Privacy Policy (last updated October 1, 2025)",
+   "url": "https://www.onepeloton.com/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.onepeloton.callisto&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app activity, approximate location and device IDs for analytics and advertising. Collects app activity, optional contacts, location, photos, fitness info and contact details.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists app activity, approximate location and device IDs as shared for advertising, and Peloton offers a Do Not Sell/Share link.",
+   "optOut": "onepeloton.com > Do Not Sell/Share My Personal Information; Global Privacy Control is honored."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses targeted advertising when your settings allow, and lets you opt out at any time.",
+   "optOut": "onepeloton.com > Do Not Sell/Share My Personal Information; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location only if you allow it.",
+   "optOut": "Phone: Settings > Apps > Peloton > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses contacts and photos only if you choose to add them."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Fitness data is optional, per the label. Peloton says it doesn't use it to identify you."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as you use its services. No fixed periods stated.",
+   "optOut": "Peloton: Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Says its AI providers don't train their general models on your data, but doesn't say whether Peloton itself does."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "packageName": "com.canva.editor",
+ "name": "Canva",
+ "developer": "Canva",
+ "group": "Photo and video",
+ "color": "#00C4CC",
+ "domain": "canva.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Canva Privacy Policy",
+   "url": "https://www.canva.com/policies/privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.canva.editor&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects app activity, searches, messages, purchases, device IDs, your designs, files and media, and optionally name and email used for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Works with ad networks and social platforms like Facebook and Google to show personalized ads on Canva and other sites. The label says nothing is shared."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Delivers personalized ads using ad partners, on Canva and on other sites.",
+   "quote": "They also allow us to measure traffic and usage trends for the Service, deliver personalized advertisements that may be of interest to you and measure their effectiveness, and find potential new users of the Service.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 0,
+   "reason": "The label lists no location data."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your designs and everything you upload."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps your profile and designs for a commercially reasonable time after you close your account, plus backups and archives.",
+   "quote": "In particular, Canva will retain your information for the purpose of complying with its legal and audit obligations, and for backup and archival purposes.",
+   "optOut": "Canva: Settings > Your account > Delete account."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses your activity, designs and uploads to train its AI, with a setting to turn it off.",
+   "quote": "You can manage the use of your data for training AI to improve our Service in the privacy controls page under your privacy settings",
+   "optOut": "Canva: Settings > Privacy > turn off AI training use."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sell",
+  "content"
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "hibp:Canva",
+    "date": "2019-05",
+    "title": "Canva",
+    "accounts": "137.3 million",
+    "data": "Email addresses, geographic locations, names, passwords, usernames",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Canva"
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

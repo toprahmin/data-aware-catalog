@@ -1,0 +1,66 @@
+{
+ "packageName": "com.opera.browser",
+ "name": "Opera",
+ "developer": "Opera",
+ "group": "Utilities",
+ "color": "#FF1B2D",
+ "domain": "opera.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Opera Privacy Statement (last updated November 16, 2026)",
+   "url": "https://www.opera.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.opera.browser&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for advertising and fraud prevention. Collects device IDs, installed apps, browsing history, optional app activity and approximate location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell personal data, but the label lists device IDs as shared for advertising.",
+   "quote": "We do not sell users’ personal data to anyone, either to monetize or to provide advertising."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Shows personalized ads only with your consent, using approximate location and not your browsing history.",
+   "optOut": "Opera: Settings > Privacy > personalized ads > Off."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses approximate location (country or city) for ads, if you allow it.",
+   "optOut": "Phone: Settings > Apps > Opera > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps browsing data only if you turn on sync. Opera says it doesn't share your browsing history."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "Ad personalization data is deleted automatically after a year, and usage domain data within seven days.",
+   "quote": "We retain this data for up to one year, after which it is deleted automatically."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The statement covers its AI chat but doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sell"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

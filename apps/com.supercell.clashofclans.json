@@ -1,0 +1,64 @@
+{
+ "packageName": "com.supercell.clashofclans",
+ "name": "Clash of Clans",
+ "developer": "Supercell",
+ "group": "Games",
+ "color": "#F7C632",
+ "domain": "supercell.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Supercell Privacy Policy (effective March 11, 2026)",
+   "url": "https://supercell.com/en/privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.supercell.clashofclans&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs and app activity for analytics and advertising. Collects user IDs, purchases, app activity, approximate location, optional chat and email, much of it for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it may combine and share data about you with third-party advertising partners. The label lists device IDs and activity as shared for advertising.",
+   "optOut": "supercell.com/en/partner-opt-out"
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses data with advertising partners for personalized ads and offers, with opt-outs in game settings and on Android.",
+   "optOut": "Clash of Clans: Settings > Privacy > personalized offers; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location from your IP address.",
+   "optOut": "Phone: Settings > Apps > Clash of Clans > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Stores clan chat messages you send, which may be moderated."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data while your account is active or as needed, and may de-identify unused accounts.",
+   "optOut": "Clash of Clans: Settings > Help and Support > Privacy > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

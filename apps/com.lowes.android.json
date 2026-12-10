@@ -1,0 +1,69 @@
+{
+ "packageName": "com.lowes.android",
+ "name": "Lowe's",
+ "developer": "Lowe's Companies, Inc.",
+ "group": "Shopping",
+ "color": "#004990",
+ "domain": "lowes.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Lowe's Home Improvement U.S. Privacy Statement",
+   "url": "https://www.lowes.com/l/about/privacy-and-security-statement"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.lowes.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, address, phone number, purchases, searches, app activity and device IDs for advertising and other purposes. Collects the same, plus browsing history and optional location and photos.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares information for targeted advertising, which state laws may count as sharing. The label lists your name, contact details and purchases as shared for advertising.",
+   "optOut": "lowes.com > Opting Out of Targeted Advertising, Sales, and Sharing; or turn on Global Privacy Control."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares information to show you targeted, cross-context ads.",
+   "quote": "We also share information to show you tailored ads — what lawyers call “targeted” or “cross-context behavioral” advertising.",
+   "optOut": "lowes.com > Opting Out of Targeted Advertising, Sales, and Sharing of Personal Information."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Uses precise location only if you turn on location, to prepare pickup orders.",
+   "quote": "If you turn on location services, we’ll use your precise location to get your order ready and find you when you arrive.",
+   "optOut": "Phone: Settings > Apps > Lowe's > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses photos only if you choose to use room design features."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Deletes or de-identifies information once it's no longer needed, under its retention policies. No fixed periods stated.",
+   "quote": "Once it’s no longer needed, we delete it or remove identifying details following our data retention policies.",
+   "optOut": "Email privacy@lowes.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy describes AI features like its Mylow assistant but doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@lowes.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

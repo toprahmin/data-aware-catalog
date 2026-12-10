@@ -1,0 +1,74 @@
+{
+ "packageName": "com.dunkinbrands.otgo",
+ "name": "Dunkin'",
+ "developer": "Dunkin' Brands (Inspire Brands)",
+ "group": "Shopping",
+ "color": "#FF671F",
+ "domain": "dunkindonuts.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Dunkin' Privacy Policy (last updated December 23, 2022)",
+   "url": "https://privacypolicy.dunkindonuts.com/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.dunkinbrands.otgo&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app activity, purchases, contact details and IDs for analytics and personalization, and approximate location for advertising. Collects the same, with name and email used for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says some advertising practices may count as sales or sharing under California law. The label lists approximate location as shared for advertising.",
+   "optOut": "dunkindonuts.com > Do Not Sell or Share; Global Privacy Control is honored for cookie-based sales."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Processes personal information for targeted advertising as state laws define it.",
+   "optOut": "dunkindonuts.com privacy choices; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Optionally collects precise location, which the label lists as shared only for app features.",
+   "optOut": "Phone: Settings > Apps > Dunkin' > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data. Payment info is used for orders."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed for its stated purposes. No fixed periods stated."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [
+   {
+    "id": "ca:dunkin brands:11/28/2018",
+    "date": "2018-11",
+    "title": "Dunkin' (DD Perks account takeover)",
+    "accounts": "Not stated",
+    "data": "Names, email addresses, DD Perks account numbers",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Dunkin%27%20Brands%20Inc."
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

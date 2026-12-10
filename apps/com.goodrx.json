@@ -1,0 +1,65 @@
+{
+ "packageName": "com.goodrx",
+ "name": "GoodRx",
+ "developer": "GoodRx",
+ "group": "Health and fitness",
+ "color": "#FDDB00",
+ "domain": "goodrx.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "GoodRx Privacy Policy (last updated October 16, 2025)",
+   "url": "https://www.goodrx.com/about/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.goodrx&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares searches, purchases, name, email, address, phone, location, app activity and device IDs, many for advertising. Collects the same, plus optional health info and photos.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says disclosures for targeted advertising may count as a sale under state laws, with an opt-out. The label lists your searches and purchases as shared for advertising.",
+   "optOut": "goodrx.com > Your Privacy Choices; Cookie Preferences."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses targeted and cross-context behavioral advertising, with an opt-out.",
+   "optOut": "goodrx.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "The label lists precise location as shared with other companies for analytics and personalization.",
+   "optOut": "Phone: Settings > Apps > GoodRx > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses photos only if you add them."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Your prescription searches and purchases reveal health information, and the label lists them as shared for advertising. A separate consumer health data notice applies."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The policy doesn't state how long information is kept."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "sens"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

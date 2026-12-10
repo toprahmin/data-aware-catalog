@@ -1,0 +1,72 @@
+{
+ "packageName": "com.ibotta.android",
+ "name": "Ibotta",
+ "developer": "Ibotta, Inc.",
+ "group": "Shopping",
+ "color": "#E8175D",
+ "domain": "ibotta.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Ibotta Privacy Policy (effective September 9, 2026)",
+   "url": "https://legal.ibotta.com/policies?name=ibotta-privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.ibotta.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares purchases, approximate location, email, user IDs and device IDs for advertising, and precise location for fraud prevention. Collects receipt photos, purchases, location and app activity.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Lists data it may \"sell\" or use for targeted advertising under state laws, and the label lists purchases, location and email as shared for advertising. It honors Global Privacy Control.",
+   "optOut": "legal.ibotta.com > Your Privacy Rights; or turn on Global Privacy Control."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Gives information to advertising partners to deliver ads tailored to your interests, in the app and elsewhere.",
+   "quote": "We may disclose information to third-party advertising partners to measure and deliver ads, including ads tailored to your interests on and off the Services.",
+   "optOut": "transparentadvertising.com (UID2 opt-out); Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location with your permission, including in the background. The label lists it as shared for fraud prevention.",
+   "quote": "If you grant the permission through your device settings, we may also collect precise geolocation when the app is open or running in the background.",
+   "optOut": "Phone: Settings > Apps > Ibotta > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps receipt photos you choose to upload."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed for its services, fraud prevention and the law.",
+   "quote": "We intend to retain personal information for as long as necessary to provide the Services, secure them, prevent fraud and abuse, comply with our legal obligations, and resolve disputes.",
+   "optOut": "Email privacy@ibotta.com to request deletion."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses information to train and improve AI and machine-learning models. No opt-out is described.",
+   "quote": "Train and improve AI and machine-learning models."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@ibotta.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

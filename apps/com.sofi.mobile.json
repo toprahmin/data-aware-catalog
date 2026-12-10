@@ -1,0 +1,65 @@
+{
+ "packageName": "com.sofi.mobile",
+ "name": "SoFi",
+ "developer": "Social Finance, LLC",
+ "group": "Banking and finance",
+ "color": "#00A2C7",
+ "domain": "sofi.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "SoFi Online Privacy Policy (last updated June 5, 2026)",
+   "url": "https://www.sofi.com/online-privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.sofi.mobile&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, phone, IDs, payment info, purchases, credit score and app activity, much of it for advertising. Collects the same, plus files and optional contacts.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares personal information with other companies for interest-based advertising. The label lists payment info, purchases and credit score among data shared for advertising.",
+   "optOut": "SoFi: account settings > privacy > opt out of sharing; or turn on Global Privacy Control."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Lets third-party advertisers track you with cookies and pixels and shares information directly with them for interest-based ads.",
+   "optOut": "SoFi account settings; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location with your consent, such as to find ATMs, and general location from your IP address.",
+   "optOut": "Phone: Settings > Apps > SoFi > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses files and contacts only if you add them."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects your financial details and credit score, and the label lists them as shared, including for advertising."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information based on factors like your relationship with SoFi and legal needs. No fixed periods stated."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Uses AI for chat support and targeted offers, but doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "sens"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}
