@@ -105,10 +105,11 @@ Where the policy and the Play label disagree, the reason says so; if they contra
 | `regions` | Where a law or action applies: `EU` (EU and EEA), `GLOBAL`, a two-letter country code (`GB`, `IT`, `CA`), or a US state as `US-XX` (`US-CA`). Required for law and enforcement stories |
 | `apps` | Package names of graded apps the story is about. Required for breach and security stories. An enforcement story with apps also shows on those apps' pages in Data Aware |
 | `fine`, `effective` | Optional: the amount of a fine as written by the regulator, and the date a law takes effect |
+| `image` | Optional: `{"file": "name.webp", "credit": "European Commission", "license": "CC BY 4.0", "source": "https://..."}`. Only for photos anyone may reuse (public domain, CC0, CC BY, CC BY-SA, or the UK Open Government Licence). Put the file in `news/images/` as WebP under 60 KB (about 640 × 360 at quality 70). It's embedded in `news.json`, so the app never fetches it, and the credit is shown under it |
 
 The feed covers the last 90 days (counted from the newest story). Enforcement stories tied to an app stay three years, because they're part of that app's record.
 
-Data Aware shows the summary, date and source inside the app. Opening the full story leaves the app, so it first warns that news sites have their own ads and trackers, then opens the link in the phone's browser.
+Data Aware shows the summary, date and source inside the app, with a picture: the story's own photo if it has one, otherwise one of four drawings built into the app (breach, new law or change, law taking effect, fine). Never a news site's photo: those are copyrighted, and fetching them would tell the site who's reading. Opening the full story leaves the app, so it first warns that news sites have their own ads and trackers, then opens the link in the phone's browser.
 
 ## Grade requests
 

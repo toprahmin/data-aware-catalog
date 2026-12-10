@@ -15,6 +15,7 @@ app's page, next to its breach history.
 
 No dependencies beyond Python 3.
 """
+import base64
 import datetime
 import json
 import os
@@ -37,6 +38,10 @@ KINDS = {
 # "EU" covers the EU and EEA (GDPR), "GLOBAL" every region, two letters a country (ISO 3166),
 # and "US-XX" a US state by its postal code.
 REGION = re.compile(r"^(EU|GLOBAL|[A-Z]{2}|US-[A-Z]{2})$")
+IMAGES = os.path.join(ROOT, "news", "images")
+# Only photos anyone may reuse. The credit is shown under the photo in the app.
+LICENSES = {"Public domain", "CC0", "CC BY 4.0", "CC BY 2.0", "CC BY-SA 4.0", "Open Government Licence v3.0"}
+MAX_IMAGE_BYTES = 60_000
 FEED_DAYS = 90
 APP_PAGE_DAYS = 3 * 365
 SUMMARY = (80, 600)
@@ -73,12 +78,35 @@ def check(s, apps):
     if s.get("effective"):
         datetime.date.fromisoformat(s["effective"])
     out = {k: s[k].strip() for k in ("id", "date", "kind", "title", "summary", "source", "url")}
+    if s.get("image"):
+        out["image"] = image(s, s["image"])
     out["regions"] = sorted(set(s.get("regions", [])))
     out["apps"] = sorted(set(s.get("apps", [])))
     for k in ("fine", "effective"):
         if s.get(k):
             out[k] = s[k].strip()
     return out
+
+
+def image(s, img):
+    """An optional openly licensed photo, embedded so the app never fetches it from anywhere."""
+    for k in ("file", "credit", "license", "source"):
+        if not isinstance(img.get(k), str) or not img[k].strip():
+            fail(s, f"image needs '{k}'")
+    if img["license"] not in LICENSES:
+        fail(s, f"image license must be one of {sorted(LICENSES)}")
+    if not img["source"].startswith("https://"):
+        fail(s, "image source must be an https page showing the photo and its license")
+    path = os.path.join(IMAGES, os.path.basename(img["file"]))
+    if not os.path.exists(path):
+        fail(s, f"no image at news/images/{os.path.basename(img['file'])}")
+    data = open(path, "rb").read()
+    if not (data[:4] == b"RIFF" and data[8:12] == b"WEBP"):
+        fail(s, "image must be a WebP file")
+    if len(data) > MAX_IMAGE_BYTES:
+        fail(s, f"image is {len(data)} bytes; keep it under {MAX_IMAGE_BYTES} (about 640 x 360 at quality 70)")
+    return {"data": base64.b64encode(data).decode("ascii"), "credit": img["credit"].strip(),
+            "license": img["license"], "source": img["source"].strip()}
 
 
 def build():
