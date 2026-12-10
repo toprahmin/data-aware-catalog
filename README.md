@@ -2,7 +2,7 @@
 
 Public privacy grades for Android apps, used by the Data Aware app. One file per app in `apps/`, named by its Android package name. Each record is a grading of that app's **own privacy policy** and its **Google Play data safety label**, read by hand (by Claude, in the Data Aware project) on the date in `graded`. No paid service or AI API is involved.
 
-`python3 tools/build_catalog.py` checks every record and combines them into `catalog.json` at the top of this repository. The app downloads it from `https://raw.githubusercontent.com/toprahmin/data-aware-catalog/main/catalog.json` about once a day. A GitHub Action checks on every push that `catalog.json` matches the records.
+`python3 tools/build_catalog.py` checks every record and combines them into `catalog.json` at the top of this repository. The app downloads it from `https://raw.githubusercontent.com/toprahmin/data-aware-catalog/main/catalog.json` about once a day. A GitHub Action checks on every push that `catalog.json` matches the records and that every app has an icon.
 
 This repository holds only public information about apps: grades, reasons, quotes from public privacy policies, and links. It holds nothing about Data Aware's users.
 
@@ -13,6 +13,7 @@ This repository holds only public information about apps: grades, reasons, quote
  "packageName": "com.example.app",
  "name": "Example", "developer": "Example Inc.", "group": "Shopping",
  "color": "#123456", "domain": "example.com",
+ "iconUrl": "https://play-lh.googleusercontent.com/...",
  "graded": "2026-12-09",
  "sources": [{"title": "Example Privacy Policy (last updated ...)", "url": "https://..."},
              {"title": "Google Play data safety label", "url": "https://play.google.com/store/apps/datasafety?id=..."}],
@@ -34,7 +35,15 @@ This repository holds only public information about apps: grades, reasons, quote
 }
 ```
 
+`iconUrl` is the address of the app's icon on its Google Play listing (the listing's `og:image`, without the `=s...` size part). Copy it when grading the app; if it's left out, the icon is looked up from the listing.
+
 `level` is `null` when the policy doesn't say, and the reason explains what's missing. `quote` is only set when it's the policy's exact words.
+
+## App icons
+
+Every graded app has its Google Play icon in `icons/<package name>.webp` (128 × 128 WebP at quality 80, about 1 to 5 KB). `python3 tools/build_catalog.py` puts each icon into `catalog.json` as base64 in the app's `icon` field, so the Data Aware app gets all icons in the same download as the grades. It never asks Google or anyone else for an icon, so looking at an app doesn't reveal which app you looked at. For apps installed on the phone, Data Aware shows the phone's own copy of the icon instead.
+
+`python3 tools/fetch_icons.py` (needs `pip install pillow`) saves the icon of any app that doesn't have one yet. You don't need to run it yourself: the **Check catalog** GitHub Action runs it on every push, commits new icons with the rebuilt `catalog.json`, and then fails if any graded app still has no icon. So a new grading batch only needs `iconUrl` in each record (or nothing, if the Play listing can be read).
 
 ## Breach history
 
