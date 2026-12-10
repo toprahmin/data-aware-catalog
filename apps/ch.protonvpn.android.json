@@ -1,0 +1,61 @@
+{
+ "packageName": "ch.protonvpn.android",
+ "name": "Proton VPN",
+ "developer": "Proton AG",
+ "group": "Utilities",
+ "color": "#6D4AFF",
+ "domain": "proton.me",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Proton Privacy Policy (last updated May 12, 2026)",
+   "url": "https://proton.me/legal/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=ch.protonvpn.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects email, user IDs, purchases, and optionally phone number and crash logs.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The label says nothing is shared, and Proton says it discloses the little data it has only when legally required."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "Shows no ads, and the label lists no advertising use."
+  },
+  "loc": {
+   "level": 0,
+   "reason": "Says its apps don't access or track your location, and it keeps no permanent IP logs."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Keeps only your name and the last 4 digits of your card for payments."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps no permanent IP logs; may keep them briefly to fight abuse. Account data is kept while you have an account.",
+   "optOut": "account.proton.me > Settings > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say how VPN data relates to AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

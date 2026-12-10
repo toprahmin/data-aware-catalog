@@ -1,0 +1,79 @@
+{
+ "packageName": "com.mojang.minecraftpe",
+ "name": "Minecraft",
+ "developer": "Mojang (Microsoft)",
+ "group": "Games",
+ "color": "#62B47A",
+ "domain": "minecraft.net",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Microsoft Privacy Statement (last updated November 2026)",
+   "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.mojang.minecraftpe&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares user IDs, app activity and approximate location, including for advertising. Collects in-game chat, purchases, content you make, user IDs and diagnostics.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists your user ID, activity and approximate location as shared, including for advertising."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "The label lists your user ID and activity as used for advertising, and Microsoft shows personalized ads you can turn off.",
+   "quote": "To opt out of receiving personalized advertising from Microsoft (including Xandr) visit our Personalized ads and offers page.",
+   "optOut": "account.microsoft.com/privacy/ad-settings > turn off Personalized ads."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location, which the label lists as shared.",
+   "optOut": "Phone: Settings > Apps > Minecraft > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores in-game chat messages and the worlds and content you create."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Microsoft keeps personal data as long as needed to provide its products and for other business and legal purposes, with no fixed periods stated.",
+   "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request.",
+   "optOut": "account.microsoft.com/privacy > clear activity data, or close your Microsoft account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Microsoft says it may use your data to develop and train its AI models, and describes no opt-out for Minecraft.",
+   "quote": "As part of our efforts to improve and develop our products, we may use your data to develop and train our AI models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Microsoft privacy dashboard",
+    "url": "https://account.microsoft.com/privacy"
+   },
+   {
+    "label": "Microsoft ad settings",
+    "url": "https://account.microsoft.com/privacy/ad-settings"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "sell",
+  "content",
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

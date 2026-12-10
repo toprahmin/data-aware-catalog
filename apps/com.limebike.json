@@ -1,0 +1,67 @@
+{
+ "packageName": "com.limebike",
+ "name": "Lime",
+ "developer": "Neutron Holdings (Lime)",
+ "group": "Maps and travel",
+ "color": "#00DD00",
+ "domain": "li.me",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Lime Privacy Notice (effective June 30, 2025)",
+   "url": "https://www.li.me/legal/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.limebike&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects precise location, trips, payment info, purchases, optional photos, name, email and phone number.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Says it doesn't sell your information to others for their direct marketing, apart from what its California notice describes. The label says nothing is shared."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Shows no ads. Works with marketing partners and social networks to market Lime.",
+   "optOut": "Use the unsubscribe link in Lime marketing emails."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects your precise location and trip routes, including from the scooter or bike while you ride.",
+   "quote": "Lime also collects location data directly from Lime vehicles including when a Lime user is riding (such as start and end times and associated locations).",
+   "optOut": "Phone: Settings > Apps > Lime > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses photos only when you take them, such as to show where you parked."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "May keep a copy of your ID if you provide one for verification. Payment info is used for rides."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps account details like your email, birth date and ID copy for the life of your account.",
+   "quote": "For example: We retain account information, such as your email address and your date of birth, or a copy of your ID, for the lifetime of the account.",
+   "optOut": "In Lime: Account > Settings > Delete account, or email privacy@li.me."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@li.me"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

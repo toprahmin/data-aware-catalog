@@ -1,0 +1,81 @@
+{
+ "packageName": "com.poshmark.app",
+ "name": "Poshmark",
+ "developer": "Poshmark, Inc. (Naver)",
+ "group": "Shopping",
+ "color": "#7F0353",
+ "domain": "poshmark.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Poshmark Privacy Policy (last updated March 24, 2026)",
+   "url": "https://poshmark.com/privacy?poshmark=privacy#privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.poshmark.app&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, user IDs, purchases, photos, approximate location, installed apps, app activity and device IDs, much of it for advertising. Collects the same, plus address, phone and payment info.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it may sell data like email addresses, device and ad IDs and online activity to advertising services and marketing partners.",
+   "quote": "If you are accessing this Privacy Policy using the Poshmark App, you may request to opt out here: Do Not Sell or Share My Personal Information.",
+   "optOut": "In Poshmark: open the Privacy Policy > Do Not Sell or Share My Personal Information. Global Privacy Control is honored where required."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses interest-based advertising based on your activity across websites over time.",
+   "quote": "Interest-based advertising enables us to provide you with more relevant advertising about products and services based on the information we and other parties may collect about your online activities over time and across different websites.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location, which the label lists as shared for advertising.",
+   "optOut": "Phone: Settings > Apps > Poshmark > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Keeps your listing photos, videos and comments, and the label lists photos as shared for advertising."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "May collect face geometry for photo identity verification."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information to provide services, for business purposes and as the law requires. No fixed periods stated.",
+   "optOut": "Email privacy@poshmark.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@poshmark.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "hibp:Poshmark",
+    "date": "2018-05",
+    "title": "Poshmark",
+    "accounts": "36.4 million",
+    "data": "Email addresses, genders, geographic locations, names, passwords, usernames",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Poshmark"
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

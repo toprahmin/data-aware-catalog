@@ -1,0 +1,64 @@
+{
+ "packageName": "jp.gocro.smartnews.android",
+ "name": "SmartNews",
+ "developer": "SmartNews, Inc.",
+ "group": "News",
+ "color": "#1E3A5F",
+ "domain": "smartnews.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "SmartNews Privacy Policy (last updated October 31, 2026)",
+   "url": "https://www.smartnews.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=jp.gocro.smartnews.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate and precise location, user IDs, app activity and device IDs, much of it for advertising. Collects the same, plus optional name, email and photos.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Lists categories of personal information sold or shared, including with advertising partners. The label lists location and IDs as shared for advertising.",
+   "optOut": "smartnews.com/privacy > Your Privacy Choices."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your information to tailor personalized ads, and shares it with advertising partners.",
+   "optOut": "SmartNews: Settings > Privacy; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location if you turn it on, and the label lists it as shared for advertising.",
+   "quote": "We may also collect precise location information if you enable such collection via our App.",
+   "optOut": "Phone: Settings > Apps > SmartNews > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses photos only if you choose to add them."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as you use its services or as needed. No fixed periods stated."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "packageName": "com.evernote",
+ "name": "Evernote",
+ "developer": "Evernote (Bending Spoons)",
+ "group": "Work and productivity",
+ "color": "#00A82D",
+ "domain": "evernote.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Evernote Privacy Policy (last updated October 1, 2026)",
+   "url": "https://evernote.com/privacy/policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.evernote&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares crash logs, diagnostics and device IDs for analytics. Collects your notes, files, optional photos, audio, contacts, calendar and precise location, plus email and device IDs used for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell or rent your data, but discloses some data to third parties for its own personalized advertising.",
+   "quote": "We may disclose personal data about you to third parties in connection with our own personalized advertising, in accordance with applicable law and your privacy choices.",
+   "optOut": "Turn on Global Privacy Control, or use the cookie choices in Evernote's privacy settings."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Shows ads in the free version. Personalized ads depend on your choices; otherwise ads use only country and language.",
+   "quote": "In case of non-personalized ads, we use very limited information to serve you the ads, such as your approximate location (typically country) and your browser language."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Optionally collects precise location, per the label.",
+   "optOut": "Phone: Settings > Apps > Evernote > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your notes and attachments, and can read contacts and calendar if you allow it."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "You can delete notes yourself, and backup copies are gone within 60 days.",
+   "quote": "The Evernote Service’s back-up systems may retain residual copies of your deleted Content and attachments for up to 60 days, due to the nature of those systems’ operations."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy explains what its AI features process but doesn't say whether your notes train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ads",
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

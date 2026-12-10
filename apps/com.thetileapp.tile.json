@@ -1,0 +1,64 @@
+{
+ "packageName": "com.thetileapp.tile",
+ "name": "Tile",
+ "developer": "Tile Inc. (Life360)",
+ "group": "Utilities",
+ "color": "#000000",
+ "domain": "thetileapp.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Life360 Privacy Policy, which covers Tile",
+   "url": "https://legal.corp.life360.com/hc/en-us/articles/16038777217175-Life360-Privacy-Policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.thetileapp.tile&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects optional location, photos, messages, name, email, user IDs, device IDs and app activity.",
+ "grades": {
+  "sell": {
+   "level": null,
+   "reason": "Life360's policy, which covers Tile, says it gives precise location and other data to business partners for their own use, but Tile's label says nothing is shared."
+  },
+  "ads": {
+   "level": null,
+   "reason": "Life360's policy describes sharing device IDs and activity with ad partners, but Tile's label lists no advertising use."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Optionally collects precise location to find your items.",
+   "optOut": "Phone: Settings > Apps > Tile > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps photos and notes you choose to add about your items."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as reasonably necessary, with periods depending on purpose.",
+   "optOut": "Email privacy@life360.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@life360.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

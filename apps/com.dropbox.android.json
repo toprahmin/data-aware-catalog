@@ -1,0 +1,80 @@
+{
+ "packageName": "com.dropbox.android",
+ "name": "Dropbox",
+ "developer": "Dropbox, Inc.",
+ "group": "Work and productivity",
+ "color": "#0061FF",
+ "domain": "dropbox.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Dropbox Privacy Policy (effective January 1, 2027)",
+   "url": "https://www.dropbox.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.dropbox.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares your email for advertising. Collects your files, photos, videos and audio, optional contacts, name, email, purchases and app activity.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it won't sell your information, but the label lists your email as shared for advertising.",
+   "quote": "We may share information as discussed below, but we won’t sell it to advertisers or other third parties."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Shows no ads in the app. Uses your email and activity to market Dropbox itself.",
+   "optOut": "Use the unsubscribe link in Dropbox marketing emails."
+  },
+  "loc": {
+   "level": 0,
+   "reason": "The label lists no location data."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores the files, photos and videos you upload, and can read your contacts if you allow it."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps your files while your account exists, and deletes them after you delete them, with some delay in backups.",
+   "quote": "When you sign up for an account with us, we’ll retain information you store on our Services for as long as your account exists or as long as we need it to provide you the Services.",
+   "optOut": "Dropbox: Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy points to a separate FAQ for how it uses AI and doesn't say here whether your files train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@dropbox.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sell",
+  "content"
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "hibp:Dropbox",
+    "date": "2012-07",
+    "title": "Dropbox",
+    "accounts": "68.6 million",
+    "data": "Email addresses, passwords",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Dropbox"
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

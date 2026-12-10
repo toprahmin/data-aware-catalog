@@ -1,0 +1,68 @@
+{
+ "packageName": "com.wsl.noom",
+ "name": "Noom",
+ "developer": "Noom, Inc.",
+ "group": "Health and fitness",
+ "color": "#FF5C4D",
+ "domain": "noom.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Noom Privacy Policy (last updated October 21, 2026)",
+   "url": "https://www.noom.com/terms-and-conditions-of-use/noom-privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.wsl.noom&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares health and fitness info, race and ethnicity, photos, approximate location, name, email, searches, messages and browsing history, many for advertising. Collects the same.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it may sell your sensitive personal data, and the label lists health info, fitness info, and race and ethnicity as shared for advertising.",
+   "quote": "NOTICE: This website may sell your sensitive personal data.",
+   "optOut": "noom.com > Your Privacy Choices; Global Privacy Control is honored per its Cookie Policy."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Third parties combine your data across sites for targeted advertising, and the label lists browsing history as shared for advertising.",
+   "optOut": "noom.com Cookie Policy > targeted advertising preferences; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location, which the label lists as shared for advertising.",
+   "optOut": "Phone: Settings > Apps > Noom > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your messages with coaches, photos and videos you add."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects health and fitness info and race and ethnicity, and the label lists them as shared, including for advertising."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information only as long as needed to provide its services. No fixed periods stated.",
+   "optOut": "Noom: Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Uses AI for customer support and product development, but doesn't say whether your data trains AI models."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content",
+  "sens"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

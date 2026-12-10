@@ -1,0 +1,76 @@
+{
+ "packageName": "com.delta.mobile.android",
+ "name": "Fly Delta",
+ "developer": "Delta Air Lines, Inc.",
+ "group": "Maps and travel",
+ "color": "#003366",
+ "domain": "delta.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Delta Privacy Policy",
+   "url": "https://www.delta.com/us/en/legal/privacy-and-security"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.delta.mobile.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares email, user IDs and address for advertising, and payment info for app features and fraud prevention. Collects device IDs, app activity, optional contact details, payment and health info.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists your email, user IDs and address as shared for advertising, and Delta shares advertising events with partners."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses tracking technologies, with third parties, to follow your activity and interests for personalized ads.",
+   "optOut": "delta.com > cookie settings > turn off Advertising; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 0,
+   "reason": "The label lists no location data."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects passport and travel document details for international flights, and optional health info for assistance requests."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as needed and under its record retention policies; specific periods are available on request.",
+   "quote": "We store your information as necessary for the processing activities described in this notice and to comply with Delta’s record retention policies and legal and regulatory requirements.",
+   "optOut": "delta.com > Privacy Request Form."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Says it may use machine learning and AI tools in processing, but doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sell"
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "ca:delta air lines:04/13/2018",
+    "date": "2017-09",
+    "title": "Delta (chat support vendor [24]7.ai)",
+    "accounts": "Not stated",
+    "data": "Names, addresses, payment card details",
+    "kind": "vendor",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Delta%20Air%20Lines%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

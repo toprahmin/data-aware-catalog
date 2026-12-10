@@ -1,0 +1,69 @@
+{
+ "packageName": "com.anthropic.claude",
+ "name": "Claude",
+ "developer": "Anthropic PBC",
+ "group": "Work and productivity",
+ "color": "#D97757",
+ "domain": "anthropic.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Anthropic Privacy Policy (effective September 10, 2026)",
+   "url": "https://www.anthropic.com/legal/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.anthropic.claude&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate location, email, user IDs and phone number for app features, analytics and Anthropic's own marketing. Collects your chats and files, name, email, phone number, approximate location and optional precise location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell personal data, but shares some data for targeted advertising of its own products, with an opt-out. Global Privacy Control is honored.",
+   "quote": "You can opt-out of sharing your personal data for targeted advertising to promote our products and services, and we will honor global privacy controls.",
+   "optOut": "Turn on Global Privacy Control in your browser, or use the opt-out in Anthropic's privacy center."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Claude shows no ads. Anthropic uses some data to market its own products."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects approximate location, and precise location if you allow it, per the label.",
+   "optOut": "Phone: Settings > Apps > Claude > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your conversations and the files you upload."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Doesn't ask for sensitive data, though chats can hold sensitive details you choose to share."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "You can delete conversations yourself; they're removed from history immediately and from Anthropic's systems within 30 days.",
+   "quote": "You also are able to delete individual conversations, which will be removed immediately from your conversation history and automatically deleted from our back-end within 30 days.",
+   "optOut": "In Claude: open a chat > Delete, or Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses your chats to train its models unless you turn it off. Chats flagged for safety review or that you report may still be used.",
+   "quote": "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings.",
+   "optOut": "In Claude: Settings > Privacy > turn off Help improve Claude."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

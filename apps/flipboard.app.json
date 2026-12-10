@@ -1,0 +1,67 @@
+{
+ "packageName": "flipboard.app",
+ "name": "Flipboard",
+ "developer": "Flipboard",
+ "group": "News",
+ "color": "#E12828",
+ "domain": "flipboard.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Flipboard Privacy Policy (effective December 4, 2026)",
+   "url": "https://about.flipboard.com/privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=flipboard.app&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs and approximate location for advertising, and app activity for analytics. Collects browsing history, device IDs, app activity, searches, and optional contacts and photos.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell your contact information, but gives data to advertising partners, which counts as a sale under broad state-law definitions.",
+   "quote": "Note: We do not sell your contact information to anyone.",
+   "optOut": "Flipboard > Do Not Sell or Share My Personal Information; Global Privacy Control is honored."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your information for targeted advertising with its ad partners, and the label lists web browsing history as used for advertising.",
+   "optOut": "Do Not Sell or Share My Personal Information; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "May collect precise GPS location, and uses general location from your ZIP code or IP address.",
+   "quote": "We also collect information about your general location, using your zip code or postcode and IP address.",
+   "optOut": "Phone: Settings > Apps > Flipboard > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps the magazines, comments and photos you choose to add. Contacts are optional."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information while your account is active and for a time after, for legal needs.",
+   "quote": "We retain your information while you maintain an active account with us and for a period of time thereafter to allow us to comply with our legal obligations.",
+   "optOut": "Flipboard: Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

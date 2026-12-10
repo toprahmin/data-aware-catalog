@@ -1,0 +1,64 @@
+{
+ "packageName": "com.naver.linewebtoon",
+ "name": "WEBTOON",
+ "developer": "NAVER WEBTOON",
+ "group": "Entertainment",
+ "color": "#00D564",
+ "domain": "webtoons.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "WEBTOON Privacy Policy (last updated October 12, 2026)",
+   "url": "https://www.webtoons.com/en/terms/privacyPolicy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.naver.linewebtoon&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app activity, installed apps, other info and device IDs for advertising. Collects app activity, purchases, name, user IDs, approximate location, installed apps and device IDs.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it has sold categories of personal information to third parties, and offers a Do Not Sell or Share link.",
+   "optOut": "webtoons.com > Do Not Sell or Share My Personal Information."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shows personalized, targeted ads based on your account and inferences, with a setting to turn them off.",
+   "optOut": "WEBTOON: Settings > Ads Settings > turn off personalized ads; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects country from your IP address and approximate location, per the label.",
+   "optOut": "Phone: Settings > Apps > WEBTOON > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps comments and photos only if you choose to add them."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps personal data only as long as needed, then deletes it. No fixed periods stated.",
+   "optOut": "WEBTOON: Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI, apart from saying its toon filter images aren't used for training."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

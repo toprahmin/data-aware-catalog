@@ -1,0 +1,64 @@
+{
+ "packageName": "com.dreamgames.royalmatch",
+ "name": "Royal Match",
+ "developer": "Dream Games",
+ "group": "Games",
+ "color": "#2D6CDF",
+ "domain": "dreamgames.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Dream Games Privacy Policy (effective March 4, 2026)",
+   "url": "https://dreamgames.com/en/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.dreamgames.royalmatch&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate location and device IDs for advertising. Collects app activity, purchases, approximate location, user IDs and device IDs, much of it for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares personal data with ad-tech providers for targeted advertising, and lets you opt out of sale.",
+   "optOut": "Royal Match: Settings > Terms & Privacy > opt out."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shows personalized third-party ads, which you can turn off in game settings.",
+   "optOut": "Royal Match: Settings > Terms & Privacy; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location from your IP address, which the label lists as shared for advertising.",
+   "optOut": "Phone: Settings > Apps > Royal Match > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Deletes data once it's no longer needed, and keeps only de-identified analytics after you delete your account.",
+   "optOut": "Royal Match: Settings > Terms & Privacy > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

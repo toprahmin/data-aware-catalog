@@ -1,0 +1,61 @@
+{
+ "packageName": "com.innersloth.spacemafia",
+ "name": "Among Us",
+ "developer": "Innersloth LLC",
+ "group": "Games",
+ "color": "#C51111",
+ "domain": "innersloth.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Innersloth Privacy Policy",
+   "url": "https://www.innersloth.com/privacy.php"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.innersloth.spacemafia&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects device IDs, purchases, crash logs, user IDs, game actions, optional chat content and email.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Says it doesn't sell, rent or share personal information for targeted advertising.",
+   "quote": "We do not sell, rent, or share your Personal Information for cross contextual behavioral or targeted advertising"
+  },
+  "ads": {
+   "level": 1,
+   "reason": "The label lists no advertising use of your data, and the policy says it doesn't share it for targeted ads."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Says it doesn't collect precise location; its payment partner may pass along general location for purchases."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Collects chat logs if another player reports you."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Says it doesn't collect sensitive information."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information only as long as needed, and deletes it if the game shuts down."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

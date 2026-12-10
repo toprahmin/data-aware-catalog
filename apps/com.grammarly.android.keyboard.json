@@ -1,0 +1,62 @@
+{
+ "packageName": "com.grammarly.android.keyboard",
+ "name": "Grammarly",
+ "developer": "Superhuman Platform (Grammarly)",
+ "group": "Work and productivity",
+ "color": "#15C39A",
+ "domain": "grammarly.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Superhuman Privacy Policy, which covers Grammarly (effective November 16, 2026)",
+   "url": "https://superhuman.com/legal/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.grammarly.android.keyboard&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares diagnostics for analytics. Collects device IDs, crash logs, diagnostics, and optionally email and user IDs.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says some of its practices may count as targeted advertising, sharing or sales under state privacy laws.",
+   "optOut": "Turn on Global Privacy Control, or use the privacy request options in the policy."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Shows no ads, and says it doesn't use what you write for marketing or advertising."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Infers approximate location from your IP address."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Processes the text you write to give suggestions. No fixed retention period is stated for your writing."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data, though a keyboard sees what you type."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data for different periods depending on what it is, as long as needed. No fixed periods stated."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Lets you choose whether your writing is used to train its AI models.",
+   "optOut": "Grammarly account settings > turn off the training control."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

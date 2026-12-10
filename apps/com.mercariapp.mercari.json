@@ -1,0 +1,69 @@
+{
+ "packageName": "com.mercariapp.mercari",
+ "name": "Mercari",
+ "developer": "Mercari, Inc.",
+ "group": "Shopping",
+ "color": "#5356EE",
+ "domain": "mercari.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Mercari Privacy Policy (last updated August 18, 2025)",
+   "url": "https://www.mercari.com/us/help_center/topics/account/policies/mercari-privacy-policy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.mercariapp.mercari&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app activity, purchases, approximate location, device IDs and user IDs, including for advertising. Collects the same, plus optional photos, address and payment info.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Lists categories of data sold or shared, and offers an opt-out of targeted advertising and sales. The label lists activity, purchases and location as shared for advertising.",
+   "optOut": "Email us-datarequest@mercari.com to opt out of sale and targeted advertising."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Shows no ads for other companies. Uses your activity for ads about Mercari and its listings on other sites.",
+   "quote": "Information collected via these methods may be used for purposes of targeted advertising including to serve interest-based advertising about Mercari’s service and any products featured on Mercari.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location, which the label lists as shared for advertising.",
+   "quote": "You may opt out of geo-location information collection by editing the setting at your device level.",
+   "optOut": "Phone: Settings > Apps > Mercari > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps the listing photos you choose to post."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data. Payment and bank details are used for sales."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps account and usage data as long as the law requires or allows.",
+   "quote": "We retain account and usage data as long as required or permitted by applicable law.",
+   "optOut": "Mercari: Settings > Account > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "us-datarequest@mercari.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

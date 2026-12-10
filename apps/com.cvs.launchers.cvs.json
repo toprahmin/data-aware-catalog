@@ -1,0 +1,73 @@
+{
+ "packageName": "com.cvs.launchers.cvs",
+ "name": "CVS Health",
+ "developer": "CVS Pharmacy",
+ "group": "Shopping",
+ "color": "#CC0000",
+ "domain": "cvs.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "CVS Health Privacy Policy (last updated July 1, 2026)",
+   "url": "https://www.cvs.com/retail/help/privacy_policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.cvs.launchers.cvs&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, address, health and fitness info, precise location, photos, app activity and device IDs, with app activity and device IDs used for advertising. Collects health info, app activity and device IDs.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says some state laws may treat its data use as a sale, sharing or targeted advertising, and lets you opt out. The label lists device IDs and app activity as shared for advertising.",
+   "quote": "Accordingly, you may have the right to opt out of the “sale” or \"sharing” of your Personal Information, or the use and disclosure of your Personal Information for “targeted advertising” (as these terms are defined under applicable law).",
+   "optOut": "Turn on Global Privacy Control, use Your Privacy Choices on cvs.com, or email ConsumerPrivacy@CVSHealth.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses tracking technologies that deliver personalized ads to you across the internet.",
+   "quote": "They can also enable the delivery of relevant and personalized advertisements to you across the internet.",
+   "optOut": "cvs.com > Your Privacy Choices > opt out of targeted advertising."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "The label lists precise location as shared with other companies for analytics and personalization.",
+   "optOut": "Phone: Settings > Apps > CVS > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses photos you choose to add, such as insurance cards, per the label."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects health and fitness information, which the label lists as shared for app features and personalization. Pharmacy records are covered by separate health privacy rules."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as reasonably needed for services, marketing and legal obligations. No fixed periods stated.",
+   "quote": "We will retain and use your Personal Information as necessary to comply with our legal obligations, resolve disputes, and enforce our agreements.",
+   "optOut": "Email ConsumerPrivacy@CVSHealth.com to request deletion."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Says its customer-service bots may be trained on what you type to them. No opt-out is described.",
+   "quote": "such as through bots (which may be powered by third party vendors and be trained on your inputs through AI-based technology)"
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "ConsumerPrivacy@CVSHealth.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "sens",
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

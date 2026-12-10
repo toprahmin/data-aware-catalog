@@ -1,0 +1,78 @@
+{
+ "packageName": "com.Slack",
+ "name": "Slack",
+ "developer": "Slack Technologies (Salesforce)",
+ "group": "Messaging",
+ "color": "#4A154B",
+ "domain": "slack.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Slack Privacy Policy (effective July 5, 2023)",
+   "url": "https://slack.com/trust/privacy/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.Slack&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares only crash logs and diagnostics for analytics. Collects name, email, messages, files, photos and app activity, with name and email used for Slack's own marketing.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Says it doesn't sell personal information. The label lists only crash logs and diagnostics as shared.",
+   "quote": "Slack does not sell (as such term is defined in the CCPA or otherwise) the personal information we collect (and will not sell it without providing a right to opt out)."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "Slack shows no ads in the app. The label lists name and email as used for Slack's own marketing."
+  },
+  "loc": {
+   "level": 0,
+   "reason": "The label lists no location data."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your messages, files, photos and recordings, which your workspace controls."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Your workspace owner sets how long messages and files are kept. Slack keeps other information as long as needed.",
+   "quote": "Customer may customize its retention settings and, depending on the Services plan, apply those customized settings at the Workspace level, channel level or other level.",
+   "optOut": "Ask your workspace owner, or email privacy@slack.com."
+  },
+  "ai": {
+   "level": null,
+   "reason": "This policy doesn't say whether your messages are used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@slack.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "ca:slack technologies:07/17/2019",
+    "date": "2015-03",
+    "title": "Slack (2015 user database breach)",
+    "accounts": "Not stated",
+    "data": "Usernames, email addresses, hashed passwords",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Slack%20Technologies%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

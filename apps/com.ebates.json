@@ -1,0 +1,73 @@
+{
+ "packageName": "com.ebates",
+ "name": "Rakuten",
+ "developer": "Rakuten Rewards",
+ "group": "Shopping",
+ "color": "#BF0000",
+ "domain": "rakuten.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Rakuten Privacy Policy",
+   "url": "https://www.rakuten.com/help/article/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.ebates&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, purchases, email, user IDs and app activity for advertising. Collects browsing history, installed apps, purchases, location and app activity, much of it for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says sharing your shopping behavior with merchants may count as selling, sharing or targeted advertising under state laws, and offers an opt-out.",
+   "quote": "This information disclosure about your behavior in our Services may be considered “selling”, “sharing”, or processing for “targeted advertising” under applicable U.S. state privacy laws, so we provide an opt-out opportunity in Section 5, below.",
+   "optOut": "rakuten.com > Do Not Sell or Share My Personal Information. Global Privacy Control is honored."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your personal information for targeted online advertising, and the label lists browsing history and installed apps as used for advertising.",
+   "quote": "You can opt-out of use of your personal information for targeted online advertising as provided in Section 4 (Your Choices) and Section 5 (Your Rights).",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects approximate location, and precise location if you allow it.",
+   "optOut": "Phone: Settings > Apps > Rakuten > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Says it collects sensitive information only to provide its services and doesn't sell or share it.",
+   "quote": "We do not “sell” or “share” sensitive personal information or use sensitive data for “targeted advertising” as those terms are defined in U.S. state privacy laws."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed for its stated purposes. No fixed periods stated.",
+   "quote": "We may retain information about you for as long as it is necessary to fulfill the purposes described in Section 2.",
+   "optOut": "Rakuten: Account > Settings > Close account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Rakuten privacy policy",
+    "url": "https://www.rakuten.com/help/article/privacy-policy"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

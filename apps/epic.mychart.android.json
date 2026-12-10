@@ -1,0 +1,62 @@
+{
+ "packageName": "epic.mychart.android",
+ "name": "MyChart",
+ "developer": "Epic Systems Corporation",
+ "group": "Health and fitness",
+ "color": "#C8102E",
+ "domain": "epic.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Epic Mobile Apps Privacy Policy for patients (updated August 12, 2025)",
+   "url": "https://www.epic.com/about/privacypolicies#mobile-policy-patient"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=epic.mychart.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects health info, name, email, user IDs, and optionally photos, files, messages, financial info and demographic details.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Epic says it doesn't sell or license your information.",
+   "quote": "We do not sell or license your information."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "Shows no ads, and the label lists no advertising use."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses your location only temporarily if you allow it, for check-in or finding nearby providers."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses photos, files and messages only when you send them to your healthcare organization."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Handles your health records for your healthcare organization. Epic says it doesn't keep copies of health or fitness data you send.",
+   "quote": "We do not receive or store copies of any health or fitness data that you transmit to your healthcare organizations using our mobile apps."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Your healthcare organization decides how long your health information is kept. Epic keeps app usage data under its own retention policies."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "packageName": "com.marriott.mrt",
+ "name": "Marriott Bonvoy",
+ "developer": "Marriott International",
+ "group": "Maps and travel",
+ "color": "#B84C16",
+ "domain": "marriott.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Marriott Group Global Privacy Statement (last updated August 5, 2026)",
+   "url": "https://www.marriott.com/about/privacy.mi"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.marriott.mrt&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares precise location for analytics. Collects name, email, address, phone, payment info, purchases, searches and app activity.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Sells and shares data for cross-context behavioral advertising for residents of some states, with an opt-out.",
+   "optOut": "marriott.com > Your Privacy Choices; Global Privacy Control is honored."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses advertising cookies to pick ads for you, with opt-outs through its tracking preferences and Your Privacy Choices pages.",
+   "optOut": "marriott.com > Tracking Preferences > turn off Advertising Cookies."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location with your consent, and the label lists it as shared for analytics.",
+   "optOut": "Phone: Settings > Apps > Marriott Bonvoy > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data. Payment info is used for bookings."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as needed for its stated purposes, or longer if the law requires.",
+   "optOut": "marriott.com > Your Privacy Choices > request deletion."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses chat conversations for quality and training purposes with its service providers, and its AI search can use your Bonvoy profile. No opt-out is described."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "ca:marriott international:11/30/2018",
+    "date": "2018-09",
+    "title": "Marriott (Starwood guest reservation database)",
+    "accounts": "Up to 383 million guest records",
+    "data": "Names, addresses, phone numbers, email addresses, passport numbers, dates of birth, payment card details",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Marriott%20International%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-10"
+ }
+}

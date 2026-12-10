@@ -1,0 +1,77 @@
+{
+ "packageName": "com.touchtype.swiftkey",
+ "name": "Microsoft SwiftKey",
+ "developer": "Microsoft Corporation",
+ "group": "Work and productivity",
+ "color": "#0078D4",
+ "domain": "microsoft.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Microsoft Privacy Statement (last updated November 2026)",
+   "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.touchtype.swiftkey&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects app activity, installed apps, device IDs, and optionally email, search history, typed text, photos and location, some of it used for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The label says no data is shared with other companies."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "The label lists search history, device IDs and location as used for advertising, and Microsoft shows personalized ads you can turn off.",
+   "quote": "To opt out of receiving personalized advertising from Microsoft (including Xandr) visit our Personalized ads and offers page.",
+   "optOut": "account.microsoft.com/privacy/ad-settings > turn off Personalized ads."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Optionally collects precise location, per the label.",
+   "optOut": "Phone: Settings > Apps > SwiftKey > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Typing data and text leave the phone only if you turn on backup and sync or similar features."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data, though a keyboard sees what you type."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Microsoft keeps personal data as long as needed to provide its products and for other business and legal purposes, with no fixed periods stated.",
+   "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request.",
+   "optOut": "account.microsoft.com/privacy > clear activity data, or close your Microsoft account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Microsoft says it may use your data to develop and train its AI models, and describes no opt-out for SwiftKey.",
+   "quote": "As part of our efforts to improve and develop our products, we may use your data to develop and train our AI models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Microsoft privacy dashboard",
+    "url": "https://account.microsoft.com/privacy"
+   },
+   {
+    "label": "Microsoft ad settings",
+    "url": "https://account.microsoft.com/privacy/ad-settings"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

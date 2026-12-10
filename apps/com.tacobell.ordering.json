@@ -1,0 +1,79 @@
+{
+ "packageName": "com.tacobell.ordering",
+ "name": "Taco Bell",
+ "developer": "Taco Bell (Yum! Brands)",
+ "group": "Shopping",
+ "color": "#702082",
+ "domain": "tacobell.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Taco Bell US Privacy Policy (last modified September 1, 2026)",
+   "url": "https://privacy.tacobell.com/policies"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.tacobell.ordering&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects purchases, email and phone (used for advertising), name, payment info and app activity.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it may sell or share information with other Yum! brands and with promotional partners. The label says nothing is shared.",
+   "quote": "We may share, sell or disclose your information in the instances described below.",
+   "optOut": "privacy.tacobell.com > Privacy Requests; Global Privacy Control is honored where required."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Turns your email and phone number into advertising identifiers through ad-tech firms like The Trade Desk, and tracks you for targeted ads.",
+   "quote": "We also use service providers such as The Trade Desk, that specialize in marketing technologies designed to create targeted advertising, by converting email address/phone numbers into identifiers used for advertising purposes.",
+   "optOut": "privacy.tacobell.com > Your Ad Choices."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says the app may collect precise GPS location, but the label lists no location data."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data. Payment info is used for orders."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The policy refers to a retention policy but doesn't state periods."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Records drive-thru and customer service conversations and uses them for AI training. No opt-out is described.",
+   "quote": "For example, we may record or otherwise capture your interactions with our drive thru service or customer service lines in order to take and transcribe your verbal orders and for quality assurance and service improvement purposes, including AI training."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "globalprivacy@yum.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10",
+  "ignored": [
+   {
+    "id": "ca:yum brands:04/13/2023",
+    "why": "Ransomware attack on Yum! Brands that exposed employee data, not app users"
+   },
+   {
+    "id": "wa:14951",
+    "why": "Same incident as the California filing"
+   }
+  ]
+ }
+}

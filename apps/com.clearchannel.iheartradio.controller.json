@@ -1,0 +1,63 @@
+{
+ "packageName": "com.clearchannel.iheartradio.controller",
+ "name": "iHeart",
+ "developer": "iHeartMedia, Inc.",
+ "group": "Entertainment",
+ "color": "#C6002B",
+ "domain": "iheart.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "iHeart Privacy Policy (effective November 18, 2026)",
+   "url": "https://www.iheart.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.clearchannel.iheartradio.controller&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for analytics and advertising. Collects device IDs, name, email, phone, optional voice recordings and approximate location, and app activity, much of it for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it may use or disclose personal information in ways California law treats as a sale or sharing, with an opt-out.",
+   "optOut": "iheart.com > Your Privacy Choices; Global Privacy Control is honored for cookie-based sales."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Lets advertising partners use your information to show you personalized ads.",
+   "optOut": "iheart.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Optionally collects approximate location, per the label.",
+   "optOut": "Phone: Settings > Apps > iHeart > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses voice recordings only if you turn on voice controls."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed to provide its services. No fixed periods stated."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Says it and its partners may use AI to process data, but doesn't say whether your data trains AI models."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

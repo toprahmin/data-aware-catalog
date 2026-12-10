@@ -1,0 +1,65 @@
+{
+ "packageName": "com.intsig.camscanner",
+ "name": "CamScanner",
+ "developer": "INTSIG",
+ "group": "Photo and video",
+ "color": "#19BCAA",
+ "domain": "camscanner.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "CamScanner Privacy Policy (last updated December 3, 2026)",
+   "url": "https://open.camscanner.com/cs/android/privacy?language=en-us"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.intsig.camscanner&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for advertising. Collects your scanned files and photos (optional), purchases, device IDs, and optionally email and phone number.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Gives advertising providers your advertising ID, though it says it doesn't share your name or other directly identifying data.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shows ads using your device's advertising ID, and lets US users opt out of personalized ads.",
+   "optOut": "Phone: Settings > Google > Ads > Opt out of Ads Personalization, or Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Infers general location from your network, and collects device location only with permission. The label lists no location data.",
+   "optOut": "Phone: Settings > Apps > CamScanner > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Uploads and stores your scanned documents and images if you use cloud sync."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data, though scanned documents can contain anything."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "Keeps scanned files until you delete them or your account, whichever comes first."
+  },
+  "ai": {
+   "level": 0,
+   "reason": "Says it doesn't use what you give its AI tools to train AI models, and requires its AI providers not to either."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

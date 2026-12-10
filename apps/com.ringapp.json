@@ -1,0 +1,66 @@
+{
+ "packageName": "com.ringapp",
+ "name": "Ring",
+ "developer": "Ring LLC (Amazon)",
+ "group": "Utilities",
+ "color": "#1C9AD6",
+ "domain": "ring.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Ring Privacy Notice (last updated June 5, 2026)",
+   "url": "https://ring.com/privacy-notice"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.ringapp&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate and precise location, videos, email and phone number for app features, analytics and fraud prevention. Collects videos, photos, location, address and app activity.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Says it doesn't sell or share personal information beyond what the notice describes, such as with affiliates and service providers.",
+   "quote": "We do not sell or otherwise share personal information about you except as described in this Privacy Notice."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Shows no ads in the app. Ring advertises its own products on other sites through ad networks.",
+   "optOut": "Ring Control Center > privacy settings; aboutads.info."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects your phone's location with consent, including in the background for Geofence, and the label lists precise location as shared for analytics.",
+   "optOut": "Phone: Settings > Apps > Ring > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores video and audio recordings from your cameras and doorbells."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "Keeps recordings for your subscription's storage period, and you can delete them yourself at any time. Posts shared to Neighbors are kept separately.",
+   "optOut": "Ring app > Control Center > Video Management > delete recordings."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The notice points to a separate generative AI disclosure and doesn't say here whether your videos train AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

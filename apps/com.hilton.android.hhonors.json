@@ -1,0 +1,80 @@
+{
+ "packageName": "com.hilton.android.hhonors",
+ "name": "Hilton Honors",
+ "developer": "Hilton",
+ "group": "Maps and travel",
+ "color": "#104C97",
+ "domain": "hilton.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Hilton Global Privacy Statement (last updated August 31, 2026)",
+   "url": "https://www.hilton.com/en/p/global-privacy-statement/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.hilton.android.hhonors&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, user IDs and address for advertising and account management. Collects payment info, purchases, searches, app activity, contact details and optional approximate location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists your name, email and address as shared for advertising, and Hilton lets you opt out of sale or sharing.",
+   "optOut": "hilton.com > Personal Data Requests > opt out; Global Privacy Control is honored."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses targeted, cross-context behavioral advertising on its services and other sites, with an opt-out.",
+   "optOut": "hilton.com opt-out portal; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location for Digital Key, and location on Hilton properties.",
+   "optOut": "Phone: Settings > Apps > Hilton Honors > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data. Payment info is used for bookings."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information for the time needed, usually the length of your relationship with Hilton."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Offers a generative AI assistant on its website but doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [
+   {
+    "id": "ca:hilton worldwide:11/24/2015",
+    "date": "2014-11",
+    "title": "Hilton (hotel payment systems)",
+    "accounts": "Not stated",
+    "data": "Payment card details",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Hilton%20Worldwide%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-10",
+  "ignored": [
+   {
+    "id": "wa:9598",
+    "why": "Same incident as the California filing"
+   }
+  ]
+ }
+}

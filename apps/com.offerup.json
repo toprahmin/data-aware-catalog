@@ -1,0 +1,75 @@
+{
+ "packageName": "com.offerup",
+ "name": "OfferUp",
+ "developer": "OfferUp Inc.",
+ "group": "Shopping",
+ "color": "#00A87E",
+ "domain": "offerup.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "OfferUp Privacy Policy (last updated April 26, 2026)",
+   "url": "https://offerup.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.offerup&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, installed apps and approximate location for advertising. Collects messages, photos, name, email, searches, installed apps, and approximate or optional precise location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Gives ad partners limited data, including a hashed version of your email, to show you ads. Has a Do Not Sell or Share link.",
+   "quote": "We may also disclose to certain advertising partners a translated version of your email address (called hashed values) that can be used to show relevant ads to you.",
+   "optOut": "offerup.com > Do Not Sell or Share My Personal Information."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Targets ads in OfferUp using information from ad partners, and targets you with ads on other platforms and websites.",
+   "quote": "Target advertisements to you on third-party platforms and websites (for more information and to opt out, see the Disclosures for Advertising and Analytics Services section below);",
+   "optOut": "offerup.com/privacy > Disclosures for Advertising and Analytics Services; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location if you allow it, and otherwise estimates it from your IP address.",
+   "quote": "Even if you do not consent to collect the precise location from your mobile device, we may use your IP address to infer an approximation of your location when using certain features of the OfferUp Services, such as the OfferUp payments solution.",
+   "optOut": "Phone: Settings > Apps > OfferUp > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your messages with buyers and sellers and your listing photos."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps some information as the law requires or for business purposes; reviews may stay public after you close your account.",
+   "quote": "Please note that we may retain certain information as required by law or for legitimate business purposes.",
+   "optOut": "OfferUp: Account > Account settings > Delete account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data is used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Do Not Sell or Share My Personal Information",
+    "url": "https://offerup.com/privacy"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

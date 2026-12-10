@@ -1,0 +1,91 @@
+{
+ "packageName": "com.adobe.reader",
+ "name": "Adobe Acrobat Reader",
+ "developer": "Adobe",
+ "group": "Work and productivity",
+ "color": "#EC1C24",
+ "domain": "adobe.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Adobe Privacy Policy (last updated October 24, 2025)",
+   "url": "https://www.adobe.com/privacy/policy.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.adobe.reader&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app activity and device IDs for analytics, advertising and fraud prevention. Collects app activity, installed apps and device IDs for advertising, and optionally your files, photos, contacts, name and email.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Discloses your activity to advertising partners, and the label lists app activity and device IDs as shared for advertising.",
+   "optOut": "adobe.com/privacy > Your Privacy Choices. Global Privacy Control is honored."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares what you do in Adobe apps with social media platforms and ad partners to show you more relevant ads.",
+   "quote": "In some cases, in order to show you more relevant ads, we disclose with social media platforms and other advertising partners, information about actions you take on our websites and apps, such as which pages you visit and which ads you saw.",
+   "optOut": "adobe.com/privacy > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 0,
+   "reason": "The label lists no location data for Acrobat."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores documents you upload to Adobe cloud storage, and can read contacts if you allow it."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The policy doesn't state retention periods in a way that could be confirmed."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Analyzes your content with machine learning to improve its products, and lets you opt out.",
+   "quote": "Analysis of your content subject to your opt-out and consent rights.",
+   "optOut": "account.adobe.com > Account and security > Privacy and personal data > turn off Content analysis."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Adobe Your Privacy Choices",
+    "url": "https://www.adobe.com/privacy/us-rights.html"
+   }
+  ],
+  "email": [
+   "DPO@Adobe.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "hibp:Adobe",
+    "date": "2013-10",
+    "title": "Adobe",
+    "accounts": "152.4 million",
+    "data": "Email addresses, password hints, passwords, usernames",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/Adobe"
+   }
+  ],
+  "checked": "2026-12-10",
+  "ignored": [
+   {
+    "id": "ca:adobe systems:10/03/2013",
+    "why": "Same incident as the Have I Been Pwned entry"
+   }
+  ]
+ }
+}

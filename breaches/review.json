@@ -8,6 +8,40 @@
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
   }
  ],
+ "com.clearchannel.iheartradio.controller": [
+  {
+   "id": "ca:iheartmedia entertainment:04/30/2025",
+   "date": "2024-12",
+   "title": "iHeartMedia + Entertainment, Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=iHeartMedia%20%2B%20Entertainment%2C%20Inc."
+  }
+ ],
+ "com.cvs.launchers.cvs": [
+  {
+   "id": "ca:cvs pharmacy:02/11/2022",
+   "date": "2022-01",
+   "title": "CVS Pharmacy",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=CVS%20Pharmacy"
+  },
+  {
+   "id": "ca:cvs pharmacy:09/11/2015",
+   "date": "2014-06",
+   "title": "CVS Pharmacy, Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=CVS%20Pharmacy%2C%20Inc."
+  }
+ ],
+ "com.fetchrewards.fetchrewards.hop": [
+  {
+   "id": "wa:10569",
+   "date": "2020-06",
+   "title": "Fetch Rewards, Inc.",
+   "source": "Washington Attorney General",
+   "url": "https://www.atg.wa.gov/data-breach-notifications"
+  }
+ ],
  "com.fitbit.FitbitMobile": [
   {
    "id": "ca:google:06/29/2017",
@@ -21,6 +55,22 @@
   {
    "id": "ca:google:06/29/2017",
    "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.apps.chromecast.app": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  },
+  {
+   "id": "ca:google:05/06/2016",
+   "date": "2016-03",
    "title": "Google Inc.",
    "source": "California Attorney General",
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
@@ -44,10 +94,42 @@
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
   }
  ],
+ "com.google.android.apps.messaging": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  },
+  {
+   "id": "ca:google:05/06/2016",
+   "date": "2016-03",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
  "com.google.android.apps.photos": [
   {
    "id": "ca:google:06/29/2017",
    "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.apps.tachyon": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  },
+  {
+   "id": "ca:google:05/06/2016",
+   "date": "2016-03",
    "title": "Google Inc.",
    "source": "California Attorney General",
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
@@ -71,10 +153,58 @@
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
   }
  ],
+ "com.google.android.apps.youtube.music": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  },
+  {
+   "id": "ca:google:05/06/2016",
+   "date": "2016-03",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.calendar": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  },
+  {
+   "id": "ca:google:05/06/2016",
+   "date": "2016-03",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
  "com.google.android.gm": [
   {
    "id": "ca:google:06/29/2017",
    "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.inputmethod.latin": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  },
+  {
+   "id": "ca:google:05/06/2016",
+   "date": "2016-03",
    "title": "Google Inc.",
    "source": "California Attorney General",
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
@@ -98,6 +228,49 @@
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Capital%20One"
   }
  ],
+ "com.lowes.android": [
+  {
+   "id": "ca:lowe s companies:05/19/2014",
+   "date": "2013-07",
+   "title": "Lowe's Companies, Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Lowe%27s%20Companies%2C%20Inc."
+  }
+ ],
+ "com.marriott.mrt": [
+  {
+   "id": "ca:marriott international:10/30/2019",
+   "date": "2019-10",
+   "title": "Marriott International",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Marriott%20International"
+  }
+ ],
+ "com.microblink.photomath": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  },
+  {
+   "id": "ca:google:05/06/2016",
+   "date": "2016-03",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.tripadvisor.tripadvisor": [
+  {
+   "id": "ca:tripadvisor:05/15/2017",
+   "date": "2017-05",
+   "title": "TripAdvisor LLC",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=TripAdvisor%20LLC"
+  }
+ ],
  "com.wbd.stream": [
   {
    "id": "ca:home box office:10/30/2017",
@@ -105,6 +278,36 @@
    "title": "Home Box Office, Inc.",
    "source": "California Attorney General",
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Home%20Box%20Office%2C%20Inc."
+  }
+ ],
+ "com.wf.wellsfargomobile": [
+  {
+   "id": "ca:wells fargo bank:05/05/2022",
+   "date": "2021-12",
+   "title": "Wells Fargo Bank, N.A.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Wells%20Fargo%20Bank%2C%20N.A."
+  },
+  {
+   "id": "ca:wells fargo advisors:09/26/2017",
+   "date": "2017-07",
+   "title": "Wells Fargo Advisors",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Wells%20Fargo%20Advisors"
+  },
+  {
+   "id": "ca:wells fargo advisors:08/29/2017",
+   "date": "2017-07",
+   "title": "Wells Fargo Advisors",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Wells%20Fargo%20Advisors"
+  },
+  {
+   "id": "wa:13377",
+   "date": "2021-12",
+   "title": "Wells Fargo Bank, N.A.",
+   "source": "Washington Attorney General",
+   "url": "https://www.atg.wa.gov/data-breach-notifications"
   }
  ]
 }

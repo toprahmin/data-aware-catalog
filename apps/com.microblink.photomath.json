@@ -1,0 +1,64 @@
+{
+ "packageName": "com.microblink.photomath",
+ "name": "Photomath",
+ "developer": "Google LLC (Photomath)",
+ "group": "Other",
+ "color": "#E91E63",
+ "domain": "photomath.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Photomath Privacy Policy (effective October 31, 2023)",
+   "url": "https://photomath.com/privacypolicy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.microblink.photomath&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app activity, device IDs and user IDs for analytics and advertising, and photos for app features. Collects photos of problems, app activity, purchases and device IDs.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell personal information, but discloses data to advertising partners, and the label lists device and user IDs as shared for advertising."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Lets advertisers and ad networks show you personalized ads, with an opt-out.",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says it may collect and share your device's real-time location, but the label lists no location data."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses the photos of math problems you take."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The policy doesn't say how long photos are kept."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses the pictures you take to improve its AI. No opt-out is described."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sell",
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

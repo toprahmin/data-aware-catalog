@@ -1,0 +1,61 @@
+{
+ "packageName": "com.overdrive.mobile.android.libby",
+ "name": "Libby",
+ "developer": "OverDrive, Inc.",
+ "group": "Entertainment",
+ "color": "#A61E51",
+ "domain": "overdrive.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "OverDrive Privacy Policy (last updated November 2025)",
+   "url": "https://www.overdrive.com/policies/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.overdrive.mobile.android.libby&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects app activity, user IDs, crash logs, and optionally name, email, phone and installed apps.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Says it never sells your information and doesn't share it for money.",
+   "quote": "OverDrive never sells your PII or non-PII."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Libby shows no ads. OverDrive may use outside services to market its own services."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says Libby can use GPS to find nearby libraries if you allow it, but the label lists no location data."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps your loans and notes; it says your lending history is kept confidential."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed to provide its services. No fixed periods stated."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}

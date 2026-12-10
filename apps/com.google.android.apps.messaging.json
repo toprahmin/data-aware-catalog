@@ -1,0 +1,79 @@
+{
+ "packageName": "com.google.android.apps.messaging",
+ "name": "Google Messages",
+ "developer": "Google LLC",
+ "group": "Messaging",
+ "color": "#1A73E8",
+ "domain": "google.com",
+ "graded": "2026-12-10",
+ "sources": [
+  {
+   "title": "Google Privacy Policy (effective November 30, 2026)",
+   "url": "https://policies.google.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.messaging&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, phone number, IDs and optional precise location for app features. Collects your texts, optional contacts, photos, audio and files, installed apps and app activity.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Google says it does not sell your personal information and does not \"share\" it as California law defines it. The label lists your name, number, IDs and location as shared only to make features work.",
+   "quote": "Google does not sell your personal information."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "Messages shows no ads, and the label lists no advertising use."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location only if you send your location in a chat.",
+   "optOut": "Phone: Settings > Apps > Messages > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Handles your texts, contacts, photos and files, and can back up your messages to your Google account."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "You can delete activity yourself at any time, set it to auto-delete, or delete your whole account.",
+   "quote": "Across many of our services, you can adjust history and personalization controls to make choices about whether we save some types of data in your Google Account and how we use it to personalize your experience.",
+   "optOut": "myactivity.google.com > Web & App Activity / YouTube History / Timeline > Auto-delete, or Delete activity."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your messages are used to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "My Ad Center",
+    "url": "https://myadcenter.google.com/"
+   },
+   {
+    "label": "Activity controls",
+    "url": "https://myactivity.google.com/activitycontrols"
+   },
+   {
+    "label": "Delete your Google data",
+    "url": "https://myaccount.google.com/delete-services-or-account"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-10"
+ }
+}
