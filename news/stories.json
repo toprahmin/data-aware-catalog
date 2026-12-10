@@ -2,6 +2,208 @@
  "note": "Reviewed stories for the Data Aware news feed. Each summary is written in our own words (2 to 3 sentences); never paste article text. Run python3 tools/build_news.py after editing. See the README for the fields.",
  "stories": [
   {
+   "id": "2026-12-nemesiis",
+   "date": "2026-12-10",
+   "kind": "security",
+   "title": "Attackers are already exploiting NemesIIS, a critical Microsoft web server flaw",
+   "summary": "A critical flaw in Microsoft's ASP.NET Framework and IIS web server, nicknamed NemesIIS, came under widespread attack within hours of Microsoft's patch on Tuesday. It affects websites and services that run on those servers rather than phones, so the risk to you is any account data those sites hold. Site operators need to install the update.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "regions": [
+    "GLOBAL"
+   ]
+  },
+  {
+   "id": "2026-12-bay-alarm",
+   "date": "2026-12-09",
+   "kind": "enforcement",
+   "title": "Bay Alarm pays $1.7 million after customer records were found in the trash",
+   "summary": "California's attorney general and two county district attorneys settled with alarm company Bay Alarm after inspectors found confidential customer records thrown into ordinary dumpsters, along with batteries and electronic waste. The company pays $1.7 million and must bring in an outside auditor and train staff. The case used California's Customer Records Act, which requires records to be destroyed safely.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-17-million-settlement-bay-alarm-illegal",
+   "regions": [
+    "US-CA"
+   ],
+   "fine": "$1.7 million"
+  },
+  {
+   "id": "2026-12-iis2bleed",
+   "date": "2026-12-09",
+   "kind": "security",
+   "title": "IIS2Bleed flaw lets attackers read Windows web server memory",
+   "summary": "Researchers disclosed IIS2Bleed, a flaw in Microsoft Windows that lets attackers with no login read a web server's memory and steal sensitive data, including the keys ASP.NET sites use. On some IIS setups that can lead to taking over the server. Like NemesIIS, it affects the servers behind websites, not your phone.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "regions": [
+    "GLOBAL"
+   ]
+  },
+  {
+   "id": "2026-12-emperador",
+   "date": "2026-12-09",
+   "kind": "security",
+   "title": "Emperador ransomware gang switches off security software before attacking",
+   "summary": "A newer ransomware group called Emperador uses a custom tool that abuses a legitimate Microsoft-signed driver to shut down security products from at least 30 vendors before encrypting files. It has listed 63 victims on its leak site. It targets companies, so the risk to you is personal data those companies hold.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "regions": [
+    "GLOBAL"
+   ]
+  },
+  {
+   "id": "2026-12-ccpa-2027-amounts",
+   "date": "2026-12-08",
+   "kind": "law-effective",
+   "title": "California's privacy fines rise about 7% on January 1",
+   "summary": "California's privacy regulator adjusts its penalties for inflation every two years. From January 1, a violation of the CCPA can cost a company $2,849, or $8,547 if it was intentional or involved someone under 16. Damages you can claim after a data breach rise to $114 to $855 per incident.",
+   "source": "California Privacy Protection Agency",
+   "url": "https://privacy.ca.gov/2026/12/california-privacy-protection-agency-announces-2027-increases-for-ccpa-fines-and-penalties/",
+   "regions": [
+    "US-CA"
+   ],
+   "effective": "2027-01-01"
+  },
+  {
+   "id": "2026-12-ca-ai-bills",
+   "date": "2026-12-07",
+   "kind": "new-law",
+   "title": "California's attorney general backs a bill to stop the sale of sensitive data",
+   "summary": "Attorney General Bonta is sponsoring four AI bills. The privacy one, AB 11, would change the CCPA so companies can no longer sell or share sensitive data such as precise location, health, biometric, financial or immigration information, including to train AI. The bills still have to pass the legislature.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
+   "regions": [
+    "US-CA"
+   ]
+  },
+  {
+   "id": "2026-12-ai-crypto-flaws",
+   "date": "2026-12-05",
+   "kind": "security",
+   "title": "OpenAI and Anthropic find weaknesses in some internet encryption",
+   "summary": "Researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects internet traffic. The companies say it isn't an immediate threat, are keeping the details private, and want a faster move to newer post-quantum encryption. No user data is reported to be affected.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "regions": [
+    "GLOBAL"
+   ]
+  },
+  {
+   "id": "2026-12-ca-oops-rules",
+   "date": "2026-12-04",
+   "kind": "new-law",
+   "title": "California proposes rules to make browser opt-out signals work better",
+   "summary": "California's privacy regulator proposed rules that name Global Privacy Control as a valid opt-out signal and bar browser features from overriding your choice. They also explain how sites must handle ad cookies and cross-device tracking once they receive the signal. Public comments are open until January 20, 2027.",
+   "source": "California Privacy Protection Agency",
+   "url": "https://privacy.ca.gov/2026/12/calprivacy-releases-notice-of-proposed-regulatory-action-for-opt-out-preference-signals-oops/",
+   "regions": [
+    "US-CA"
+   ]
+  },
+  {
+   "id": "2026-12-south-dakota-amicus",
+   "date": "2026-12-04",
+   "kind": "update",
+   "title": "19 states back a health group against South Dakota's ban on abortion pill ads",
+   "summary": "California and New York led 19 states in a court brief supporting Mayday Health, which shares information about medication abortion. South Dakota passed a law in March 2026 banning such ads, and a court has blocked it against Mayday while South Dakota appeals. The states argue people have a right to accurate health information.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-south-dakotas-attempts-censor-accurate",
+   "regions": [
+    "US-SD",
+    "US-CA"
+   ]
+  },
+  {
+   "id": "2026-12-noyb-academy",
+   "date": "2026-12-01",
+   "kind": "update",
+   "title": "noyb launches a course on the GDPR",
+   "summary": "The privacy group noyb, which files many of the complaints behind Europe's big privacy fines, opened GDPRhub Academy. It's a learning platform with over six hours of video lessons on European data protection law, built on its free database of GDPR decisions. It's aimed at privacy professionals.",
+   "source": "noyb",
+   "url": "https://noyb.eu/en/gdprhub-academy-noyb-launches-gdpr-learning-platform",
+   "regions": [
+    "EU"
+   ]
+  },
+  {
+   "id": "2026-11-greece-teleperformance",
+   "date": "2026-11-25",
+   "kind": "enforcement",
+   "title": "Greece fines Teleperformance €100,000 for erasing a worker's data",
+   "summary": "Greece's data protection authority fined Teleperformance Greece €100,000 after a former employee asked for a copy of his data. The company didn't provide a full copy, deleted his data while legal claims were still open, and didn't say how long it kept data. The authority also found it had no proper process for handling such requests.",
+   "source": "European Data Protection Board",
+   "url": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en",
+   "regions": [
+    "GR"
+   ],
+   "fine": "€100,000"
+  },
+  {
+   "id": "2026-11-calprivacy-director",
+   "date": "2026-11-24",
+   "kind": "update",
+   "title": "California's privacy agency head Tom Kemp is leaving",
+   "summary": "Tom Kemp, executive director of the California Privacy Protection Agency, will leave for a new position outside the agency in January 2027. The agency writes California's privacy rules and enforces the CCPA, including the recent fine against Polaris.",
+   "source": "California Privacy Protection Agency",
+   "url": "https://privacy.ca.gov/2026/11/calprivacy-executive-director-to-depart-in-december-2026/",
+   "regions": [
+    "US-CA"
+   ]
+  },
+  {
+   "id": "2026-11-edpb-adequacy-2027",
+   "date": "2026-11-19",
+   "kind": "update",
+   "title": "European regulators will look at smart glasses and age checks in 2027",
+   "summary": "The European Data Protection Board met regulators from countries whose privacy laws the EU recognizes as equivalent. They picked two topics to work on together in 2027: wearable devices, especially smart glasses, and age checks that protect privacy. They also agreed to keep working on joint enforcement.",
+   "source": "European Data Protection Board",
+   "url": "https://www.edpb.europa.eu/news/edpb-and-dpas-from-countries-and-organisation-with-eu-adequacy-decision-take-stock-of-progress_en",
+   "regions": [
+    "EU"
+   ]
+  },
+  {
+   "id": "2026-11-norway-credit-check",
+   "date": "2026-11-19",
+   "kind": "enforcement",
+   "title": "Norway fines a person for running a credit check on someone and posting it on Facebook",
+   "summary": "Norway's data protection authority fined a person who used work access to a credit service to look up someone for personal reasons, then posted the results in Facebook groups. Neither the lookup nor the posting had a legal basis under the GDPR. The fine was €940.",
+   "source": "European Data Protection Board",
+   "url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-private-individual-for-credit-check-and-publication-of-personal-data_en",
+   "regions": [
+    "NO"
+   ],
+   "fine": "€940"
+  },
+  {
+   "id": "2026-11-norway-social-garden",
+   "date": "2026-11-19",
+   "kind": "enforcement",
+   "title": "Norway fines a dating site company for showing members' profiles to anyone",
+   "summary": "Social Garden, which runs dating sites for queer and Christian communities in Norway, Sweden and Denmark, showed members' photos, names, ages and home towns on its public homepages for years. About 17,000 members were affected. Regulators said even being on these sites is sensitive data needing proper consent, and fined the company €13,000.",
+   "source": "European Data Protection Board",
+   "url": "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
+   "regions": [
+    "NO",
+    "SE",
+    "DK"
+   ],
+   "fine": "€13,000"
+  },
+  {
+   "id": "2026-11-polaris",
+   "date": "2026-11-19",
+   "kind": "enforcement",
+   "title": "Polaris fined in California and Minnesota for ignoring opt-outs",
+   "summary": "Powersports maker Polaris made people confirm opt-outs by email, didn't honor browser opt-out signals, and kept sharing data with ad companies, including through Meta's pixel even after you clicked Decline All. California fined it $910,986 and Minnesota settled for $150,000 in its first case under its new privacy law. Polaris must audit its trackers for three years.",
+   "source": "California Privacy Protection Agency",
+   "url": "https://privacy.ca.gov/2026/11/calprivacy-and-minnesota-attorney-general-collaborate-on-privacy-enforcement-against-powersports-leader-polaris/",
+   "regions": [
+    "US-CA",
+    "US-MN"
+   ],
+   "fine": "$910,986 in California, $150,000 in Minnesota"
+  },
+  {
    "id": "2026-12-doordash-breach",
    "date": "2026-12-07",
    "kind": "breach",
@@ -9,7 +211,9 @@
    "summary": "Have I Been Pwned says data stolen from DoorDash in November covers more than 273 million customers: names, email addresses, phone numbers and delivery addresses. DoorDash says attackers used AI tools to exploit a flaw it hasn't described, and that it has closed the access and notified affected users. It is DoorDash's second known breach, after one in 2019.",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-   "apps": ["com.dd.doordash"]
+   "apps": [
+    "com.dd.doordash"
+   ]
   },
   {
    "id": "2026-11-garante-meta-gallery",
@@ -19,8 +223,12 @@
    "summary": "Italy's privacy regulator, the Garante, fined Meta €805 million because the Facebook app for Android read photos, videos and their metadata from users' phones for a gallery suggestions feature without specific, informed consent. The feature was on by default. The regulator cited poor cooperation and an earlier 2019 fine; Meta can appeal.",
    "source": "Al Jazeera",
    "url": "https://aljazeera.com/news/2026/11/14/italy-fines-meta-880m-over-photo-privacy",
-   "regions": ["IT"],
-   "apps": ["com.facebook.katana"],
+   "regions": [
+    "IT"
+   ],
+   "apps": [
+    "com.facebook.katana"
+   ],
    "fine": "€805 million"
   },
   {
@@ -31,8 +239,12 @@
    "summary": "Ireland's Data Protection Commission, which oversees Tinder across the EU, fined its operator €11 million and issued a reprimand. Tinder's Download My Data tool left out some personal data or only summarized it, which breaks the GDPR right to a full copy of your data. Tinder has three months to fix it.",
    "source": "Pearl Cohen",
    "url": "https://www.pearlcohen.com/meta-fined-e805-million-for-gdpr-violations-tinder-fined-e11-million/",
-   "regions": ["EU"],
-   "apps": ["com.tinder"],
+   "regions": [
+    "EU"
+   ],
+   "apps": [
+    "com.tinder"
+   ],
    "fine": "€11 million"
   },
   {
@@ -43,7 +255,9 @@
    "summary": "From January 1, Louisiana residents can see, correct and delete the data companies hold about them, and opt out of sales and targeted ads. Companies must get consent before using sensitive data and must honor browser opt-out signals like Global Privacy Control. Only the attorney general can enforce it.",
    "source": "Mirick O'Connell",
    "url": "https://www.miricklaw.com/ringing-in-2027-louisiana-and-oklahoma-privacy-laws-take-effect-january-1/",
-   "regions": ["US-LA"],
+   "regions": [
+    "US-LA"
+   ],
    "effective": "2027-01-01"
   },
   {
@@ -54,7 +268,9 @@
    "summary": "Oklahoma's Consumer Data Privacy Act starts January 1. It lets residents find out whether a company processes their data and get access to it, and companies need consent before using sensitive data. The attorney general enforces it, with fines up to $7,500 per violation after a 30-day chance to fix problems.",
    "source": "Mirick O'Connell",
    "url": "https://www.miricklaw.com/ringing-in-2027-louisiana-and-oklahoma-privacy-laws-take-effect-january-1/",
-   "regions": ["US-OK"],
+   "regions": [
+    "US-OK"
+   ],
    "effective": "2027-01-01"
   },
   {
@@ -65,8 +281,12 @@
    "summary": "TikTok withdrew its appeal against the £12.7 million fine the UK Information Commissioner's Office set in 2023 for letting up to 1.75 million children under 13 use the app and using their data without proper consent. It also dropped a challenge that had held up the regulator's look at how TikTok's recommendations use 13 to 17 year olds' data.",
    "source": "Irish News (PA)",
    "url": "https://www.irishnews.com/news/uk/tiktok-to-pay-127m-fine-over-child-data-concerns-after-dropping-appeal-245KNOL6UNMTLJT6JTRBKI4TGI/",
-   "regions": ["GB"],
-   "apps": ["com.zhiliaoapp.musically"],
+   "regions": [
+    "GB"
+   ],
+   "apps": [
+    "com.zhiliaoapp.musically"
+   ],
    "fine": "£12.7 million"
   }
  ]

@@ -101,9 +101,9 @@ Where the policy and the Play label disagree, the reason says so; if they contra
 
 | Field | Meaning |
 | --- | --- |
-| `kind` | `breach`, `security`, `enforcement`, `new-law`, `law-effective` or `amendment` |
+| `kind` | `breach`, `security`, `enforcement`, `new-law`, `law-effective`, `amendment`, or `update` for other regulator or privacy-law news |
 | `regions` | Where a law or action applies: `EU` (EU and EEA), `GLOBAL`, a two-letter country code (`GB`, `IT`, `CA`), or a US state as `US-XX` (`US-CA`). Required for law and enforcement stories |
-| `apps` | Package names of graded apps the story is about. Required for breach and security stories. An enforcement story with apps also shows on those apps' pages in Data Aware |
+| `apps` | Package names of graded apps the story is about. Breach and security stories need either apps or `regions` (use `GLOBAL` for a flaw that affects no graded app). An enforcement story with apps also shows on those apps' pages in Data Aware |
 | `fine`, `effective` | Optional: the amount of a fine as written by the regulator, and the date a law takes effect |
 | `image` | Optional: `{"file": "name.webp", "credit": "European Commission", "license": "CC BY 4.0", "source": "https://..."}`. Only for photos anyone may reuse (public domain, CC0, CC BY, CC BY-SA, or the UK Open Government Licence). Put the file in `news/images/` as WebP under 60 KB (about 640 × 360 at quality 70). It's embedded in `news.json`, so the app never fetches it, and the credit is shown under it |
 

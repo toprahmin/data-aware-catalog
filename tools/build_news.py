@@ -34,6 +34,7 @@ KINDS = {
     "new-law": "A privacy law or rule introduced or passed",
     "law-effective": "A privacy law or rule taking effect",
     "amendment": "A change to an existing privacy law or rule",
+    "update": "Other news from a privacy regulator or about privacy law",
 }
 # "EU" covers the EU and EEA (GDPR), "GLOBAL" every region, two letters a country (ISO 3166),
 # and "US-XX" a US state by its postal code.
@@ -71,8 +72,8 @@ def check(s, apps):
     for p in s.get("apps", []):
         if p not in apps:
             fail(s, f"'{p}' is not a graded app")
-    if s["kind"] in ("breach", "security") and not s.get("apps"):
-        fail(s, "breach and security stories must name the graded apps they affect")
+    if s["kind"] in ("breach", "security") and not s.get("apps") and not s.get("regions"):
+        fail(s, "breach and security stories need the graded apps they affect, or regions (GLOBAL) when no app is affected")
     if s["kind"] not in ("breach", "security") and not s.get("regions"):
         fail(s, "law and enforcement stories need regions")
     if s.get("effective"):
