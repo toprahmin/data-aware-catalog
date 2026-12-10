@@ -8,9 +8,11 @@ the combined catalog.json that the Data Aware app downloads.
 
     python3 tools/build_catalog.py           # write the catalog
     python3 tools/build_catalog.py --check   # fail if the committed catalog is out of date
+                                             # or a graded app has no icon in icons/
 
 No dependencies beyond Python 3.
 """
+import base64
 import datetime
 import glob
 import json
@@ -21,6 +23,8 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORDS = os.path.join(ROOT, "apps")
 OUT = os.path.join(ROOT, "catalog.json")
+ICONS = os.path.join(ROOT, "icons")
+ICON_HOST = "https://play-lh.googleusercontent.com/"
 
 # Highest level per category key. Must match Category in core/.../Model.kt.
 LEVELS = {"sell": 3, "ads": 3, "loc": 3, "content": 2, "sens": 2, "ret": 3, "ai": 3}
@@ -98,6 +102,16 @@ def profile(path):
         if key not in LEVELS:
             fail(path, f"noOptOut has unknown key '{key}'")
     breaches, checked = check_breaches(path, r.get("breaches") or {})
+    if r.get("iconUrl") and not r["iconUrl"].startswith(ICON_HOST):
+        fail(path, f"iconUrl must start with {ICON_HOST}")
+    icon = None
+    icon_path = os.path.join(ICONS, r["packageName"] + ".webp")
+    if os.path.exists(icon_path):
+        with open(icon_path, "rb") as f:
+            data = f.read()
+        if not (data[:4] == b"RIFF" and data[8:12] == b"WEBP"):
+            fail(icon_path, "not a WebP image")
+        icon = base64.b64encode(data).decode("ascii")
     o = r["optOut"]
     return {
         "packageName": r["packageName"],
@@ -106,6 +120,7 @@ def profile(path):
         "group": r["group"],
         "color": r["color"],
         "domain": r["domain"],
+        "icon": icon,
         "checked": pretty_date(r["graded"]),
         "grades": grades,
         "noOptOut": r.get("noOptOut", []),
@@ -141,9 +156,21 @@ def build():
     return json.dumps(catalog, indent=1, ensure_ascii=False) + "\n"
 
 
+def missing_icons():
+    paths = sorted(glob.glob(os.path.join(RECORDS, "*.json")))
+    names = [os.path.basename(p)[: -len(".json")] for p in paths]
+    return [n for n in names if not os.path.exists(os.path.join(ICONS, n + ".webp"))]
+
+
 def main():
     text = build()
+    missing = missing_icons()
+    if missing:
+        print(f"{len(missing)} apps have no icon: {', '.join(missing)}")
+        print("Run python3 tools/fetch_icons.py, or push and let the Check catalog action fetch them.")
     if "--check" in sys.argv:
+        if missing:
+            raise SystemExit("every graded app needs an icon in icons/")
         current = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
         if current != text:
             raise SystemExit("catalog.json is out of date: run python3 tools/build_catalog.py and commit the result")

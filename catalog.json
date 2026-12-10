@@ -11,6 +11,7 @@
    "group": "Maps and travel",
    "color": "#FF5A5F",
    "domain": "airbnb.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -78,6 +79,7 @@
    "group": "Shopping",
    "color": "#E62E04",
    "domain": "aliexpress.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -142,6 +144,7 @@
    "group": "Banking and finance",
    "color": "#E31837",
    "domain": "bankofamerica.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -226,6 +229,7 @@
    "group": "Shopping",
    "color": "#0046BE",
    "domain": "bestbuy.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -306,6 +310,7 @@
    "group": "Maps and travel",
    "color": "#003580",
    "domain": "booking.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -375,6 +380,7 @@
    "group": "Social media",
    "color": "#FFC629",
    "domain": "bumble.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -443,6 +449,7 @@
    "group": "Health and fitness",
    "color": "#2D7FC1",
    "domain": "calm.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -506,6 +513,7 @@
    "group": "Games",
    "color": "#E03A8C",
    "domain": "king.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -575,6 +583,7 @@
    "group": "Photo and video",
    "color": "#000000",
    "domain": "capcut.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -641,6 +650,7 @@
    "group": "Banking and finance",
    "color": "#004977",
    "domain": "capitalone.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -739,6 +749,7 @@
    "group": "Banking and finance",
    "color": "#00D632",
    "domain": "cash.app",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -808,6 +819,7 @@
    "group": "Other",
    "color": "#1D1D1F",
    "domain": "character.ai",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": null,
@@ -877,6 +889,7 @@
    "group": "Banking and finance",
    "color": "#117ACA",
    "domain": "chase.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -994,6 +1007,7 @@
    "group": "Work and productivity",
    "color": "#10A37F",
    "domain": "openai.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -1065,6 +1079,7 @@
    "group": "Shopping",
    "color": "#E51636",
    "domain": "chick-fil-a.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": null,
@@ -1142,6 +1157,7 @@
    "group": "Health and fitness",
    "color": "#FF5A5F",
    "domain": "helloclue.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -1212,6 +1228,7 @@
    "group": "Banking and finance",
    "color": "#0052FF",
    "domain": "coinbase.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -1299,6 +1316,7 @@
    "group": "Shopping",
    "color": "#E31837",
    "domain": "costco.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -1378,6 +1396,7 @@
    "group": "Banking and finance",
    "color": "#00A6A0",
    "domain": "creditkarma.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -1449,6 +1468,7 @@
    "group": "Messaging",
    "color": "#5865F2",
    "domain": "discord.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -1527,6 +1547,7 @@
    "group": "Entertainment",
    "color": "#113CCF",
    "domain": "disneyplus.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -1591,6 +1612,7 @@
    "group": "Shopping",
    "color": "#006491",
    "domain": "dominos.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -1659,6 +1681,7 @@
    "group": "Shopping",
    "color": "#FF3008",
    "domain": "doordash.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -1758,6 +1781,7 @@
    "group": "Utilities",
    "color": "#DE5833",
    "domain": "duckduckgo.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 0,
@@ -1818,6 +1842,7 @@
    "group": "Other",
    "color": "#58CC02",
    "domain": "duolingo.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -1899,6 +1924,7 @@
    "group": "Shopping",
    "color": "#E53238",
    "domain": "ebay.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -1964,6 +1990,7 @@
    "group": "Shopping",
    "color": "#F1641E",
    "domain": "etsy.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -2032,6 +2059,7 @@
    "group": "Maps and travel",
    "color": "#191E3B",
    "domain": "expedia.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -2103,6 +2131,7 @@
    "group": "Social media",
    "color": "#1877F2",
    "domain": "facebook.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -2201,6 +2230,7 @@
    "group": "Utilities",
    "color": "#FF7139",
    "domain": "mozilla.org",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -2265,6 +2295,7 @@
    "group": "Health and fitness",
    "color": "#00B0B9",
    "domain": "google.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -2331,6 +2362,7 @@
    "group": "Health and fitness",
    "color": "#FF4F7B",
    "domain": "flo.health",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -2401,6 +2433,7 @@
    "group": "Work and productivity",
    "color": "#EA4335",
    "domain": "google.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -2471,6 +2504,7 @@
    "group": "Utilities",
    "color": "#4285F4",
    "domain": "google.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -2542,6 +2576,7 @@
    "group": "Work and productivity",
    "color": "#1FA463",
    "domain": "google.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -2608,6 +2643,7 @@
    "group": "Work and productivity",
    "color": "#8E75B2",
    "domain": "google.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -2683,6 +2719,7 @@
    "group": "Maps and travel",
    "color": "#34A853",
    "domain": "google.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -2756,6 +2793,7 @@
    "group": "Photo and video",
    "color": "#FBBC04",
    "domain": "google.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -2828,6 +2866,7 @@
    "group": "Utilities",
    "color": "#4285F4",
    "domain": "google.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -2888,6 +2927,7 @@
    "group": "Banking and finance",
    "color": "#4285F4",
    "domain": "google.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -2956,6 +2996,7 @@
    "group": "Social media",
    "color": "#FFCC00",
    "domain": "grindr.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": null,
@@ -3027,6 +3068,7 @@
    "group": "Shopping",
    "color": "#F63440",
    "domain": "grubhub.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -3092,6 +3134,7 @@
    "group": "Entertainment",
    "color": "#002BE7",
    "domain": "hbomax.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -3162,6 +3205,7 @@
    "group": "Health and fitness",
    "color": "#F47D31",
    "domain": "headspace.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -3228,6 +3272,7 @@
    "group": "Social media",
    "color": "#1A1A1A",
    "domain": "hinge.co",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -3297,6 +3342,7 @@
    "group": "Entertainment",
    "color": "#1CE783",
    "domain": "hulu.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": null,
@@ -3366,6 +3412,7 @@
    "group": "Work and productivity",
    "color": "#2164F3",
    "domain": "indeed.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -3436,6 +3483,7 @@
    "group": "Shopping",
    "color": "#43B02A",
    "domain": "instacart.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -3502,6 +3550,7 @@
    "group": "Social media",
    "color": "#E1306C",
    "domain": "instagram.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -3600,6 +3649,7 @@
    "group": "Maps and travel",
    "color": "#7A4DFF",
    "domain": "life360.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 3,
@@ -3676,6 +3726,7 @@
    "group": "Work and productivity",
    "color": "#0A66C2",
    "domain": "linkedin.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -3767,6 +3818,7 @@
    "group": "Maps and travel",
    "color": "#FF00BF",
    "domain": "lyft.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -3833,6 +3885,7 @@
    "group": "Shopping",
    "color": "#FFC72C",
    "domain": "mcdonalds.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -3899,6 +3952,7 @@
    "group": "Messaging",
    "color": "#0084FF",
    "domain": "messenger.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -3997,6 +4051,7 @@
    "group": "Work and productivity",
    "color": "#D83B01",
    "domain": "microsoft.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -4068,6 +4123,7 @@
    "group": "Utilities",
    "color": "#0C59A4",
    "domain": "microsoft.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -4137,6 +4193,7 @@
    "group": "Work and productivity",
    "color": "#0078D4",
    "domain": "microsoft.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -4209,6 +4266,7 @@
    "group": "Work and productivity",
    "color": "#5059C9",
    "domain": "microsoft.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -4270,6 +4328,7 @@
    "group": "Health and fitness",
    "color": "#0072CE",
    "domain": "myfitnesspal.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -4348,6 +4407,7 @@
    "group": "Entertainment",
    "color": "#E50914",
    "domain": "netflix.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -4412,6 +4472,7 @@
    "group": "Social media",
    "color": "#8ED500",
    "domain": "nextdoor.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -4480,6 +4541,7 @@
    "group": "Entertainment",
    "color": "#3668FF",
    "domain": "pandora.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -4549,6 +4611,7 @@
    "group": "Entertainment",
    "color": "#0064FF",
    "domain": "paramountplus.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -4623,6 +4686,7 @@
    "group": "Banking and finance",
    "color": "#003087",
    "domain": "paypal.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -4705,6 +4769,7 @@
    "group": "Entertainment",
    "color": "#000000",
    "domain": "peacocktv.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -4769,6 +4834,7 @@
    "group": "Social media",
    "color": "#E60023",
    "domain": "pinterest.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 3,
@@ -4850,6 +4916,7 @@
    "group": "Entertainment",
    "color": "#FFF200",
    "domain": "pluto.tv",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -4924,6 +4991,7 @@
    "group": "Games",
    "color": "#FFCB05",
    "domain": "scopely.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -4988,6 +5056,7 @@
    "group": "Banking and finance",
    "color": "#00C805",
    "domain": "robinhood.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -5069,6 +5138,7 @@
    "group": "Games",
    "color": "#E2231A",
    "domain": "roblox.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -5144,6 +5214,7 @@
    "group": "Entertainment",
    "color": "#0088FF",
    "domain": "shazam.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -5209,6 +5280,7 @@
    "group": "Shopping",
    "color": "#000000",
    "domain": "shein.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -5287,6 +5359,7 @@
    "group": "Messaging",
    "color": "#3A76F0",
    "domain": "signal.org",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 0,
@@ -5342,6 +5415,7 @@
    "group": "Social media",
    "color": "#FFFC00",
    "domain": "snapchat.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -5422,6 +5496,7 @@
    "group": "Entertainment",
    "color": "#FF5500",
    "domain": "soundcloud.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -5497,6 +5572,7 @@
    "group": "Entertainment",
    "color": "#1DB954",
    "domain": "spotify.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -5582,6 +5658,7 @@
    "group": "Shopping",
    "color": "#00704A",
    "domain": "starbucks.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -5648,6 +5725,7 @@
    "group": "Health and fitness",
    "color": "#FC4C02",
    "domain": "strava.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -5716,6 +5794,7 @@
    "group": "Games",
    "color": "#F2B705",
    "domain": "sybogames.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -5781,6 +5860,7 @@
    "group": "Messaging",
    "color": "#26A5E4",
    "domain": "telegram.org",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -5843,6 +5923,7 @@
    "group": "Shopping",
    "color": "#FB7701",
    "domain": "temu.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -5906,6 +5987,7 @@
    "group": "Shopping",
    "color": "#F96302",
    "domain": "homedepot.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 3,
@@ -5991,6 +6073,7 @@
    "group": "Utilities",
    "color": "#1F4A9A",
    "domain": "weather.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -6058,6 +6141,7 @@
    "group": "Social media",
    "color": "#000000",
    "domain": "threads.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -6156,6 +6240,7 @@
    "group": "Social media",
    "color": "#010101",
    "domain": "tiktok.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -6225,6 +6310,7 @@
    "group": "Social media",
    "color": "#FE3C72",
    "domain": "tinder.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -6293,6 +6379,7 @@
    "group": "Entertainment",
    "color": "#7408FF",
    "domain": "tubitv.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -6360,6 +6447,7 @@
    "group": "Entertainment",
    "color": "#9146FF",
    "domain": "twitch.tv",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -6429,6 +6517,7 @@
    "group": "Maps and travel",
    "color": "#000000",
    "domain": "uber.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 3,
@@ -6533,6 +6622,7 @@
    "group": "Shopping",
    "color": "#06C167",
    "domain": "uber.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 3,
@@ -6637,6 +6727,7 @@
    "group": "Banking and finance",
    "color": "#008CFF",
    "domain": "venmo.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -6702,6 +6793,7 @@
    "group": "Shopping",
    "color": "#0071DC",
    "domain": "walmart.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -6773,6 +6865,7 @@
    "group": "Maps and travel",
    "color": "#33CCFF",
    "domain": "waze.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -6835,6 +6928,7 @@
    "group": "Messaging",
    "color": "#25D366",
    "domain": "whatsapp.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -6898,6 +6992,7 @@
    "group": "Shopping",
    "color": "#2FB7EC",
    "domain": "wish.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -6964,6 +7059,7 @@
    "group": "Social media",
    "color": "#000000",
    "domain": "x.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -7057,6 +7153,7 @@
    "group": "Maps and travel",
    "color": "#D32323",
    "domain": "yelp.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -7125,6 +7222,7 @@
    "group": "Entertainment",
    "color": "#FF0000",
    "domain": "youtube.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 1,
@@ -7200,6 +7298,7 @@
    "group": "Other",
    "color": "#006AFF",
    "domain": "zillow.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,
@@ -7270,6 +7369,7 @@
    "group": "Work and productivity",
    "color": "#0B5CFF",
    "domain": "zoom.com",
+   "icon": null,
    "checked": "Dec 9, 2026",
    "grades": {
     "sell": 2,

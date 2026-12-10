@@ -1,19 +1,40 @@
 name: Check catalog
 
+# Runs on every push. Fetches the Play Store icon of any graded app that
+# doesn't have one yet, commits it with the rebuilt catalog.json, then checks
+# every record. Fails when an app still has no icon or the catalog is out of date.
 on:
-  pull_request:
   push:
-    branches: [main]
+  workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check every record and that catalog.json is up to date
+      - name: Fetch missing app icons
+        run: python3 tools/fetch_icons.py
+      - name: Commit new icons with the rebuilt catalog
+        run: |
+          git add icons
+          if git diff --cached --quiet; then
+            echo "No new icons."
+            exit 0
+          fi
+          python3 tools/build_catalog.py
+          git add catalog.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add app icons from Google Play" -q
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Check every record, that every app has an icon, and that catalog.json is up to date
         run: python3 tools/build_catalog.py --check
       - uses: actions/setup-node@v4
         with:
