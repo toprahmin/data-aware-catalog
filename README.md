@@ -75,6 +75,41 @@ The **Refresh breach history** GitHub Action runs this every Monday and commits 
 
 Where the policy and the Play label disagree, the reason says so; if they contradict each other, the level is `null`.
 
+## Privacy and security news
+
+`news.json` at the top of this repository is the news feed inside Data Aware: a few stories a week about breaches at the companies behind graded apps, and about privacy laws worldwide (new laws, laws taking effect, amendments, and fines and other enforcement). The app downloads it from `https://raw.githubusercontent.com/toprahmin/data-aware-catalog/main/news.json` with the catalog. Every phone gets the same file and picks what to show on the phone itself: stories about its own apps first, then laws for the region chosen in Settings. Nobody, including Data Aware, can tell who read what or where anyone lives.
+
+**Collecting.** The **Collect privacy news** GitHub Action runs `python3 tools/collect_news.py` every day. It reads the free public feeds in `news/sources.json`: official regulators (the European Data Protection Board, the UK ICO, the US FTC, the California Attorney General and California Privacy Protection Agency, plus noyb) and security news sites (The Record, BleepingComputer, DataBreaches.net, TechCrunch). It keeps security stories only when they name the company behind a graded app, and regulator stories only when they're about privacy. Each one is tagged with a suggested kind, region and related apps and added to `news/review.json`, and the Action opens (or comments on) a **News stories to review** issue with the list and which feeds could be read. Candidates drop off after 21 days. `news/seen.json` remembers what was offered so nothing comes back twice.
+
+**Publishing.** Nothing reaches the app until a person approves it. To publish a candidate, add it to `news/stories.json` with a 2 to 3 sentence summary **in your own words** (never paste article text), then run `python3 tools/build_news.py` and commit. The **Check catalog** Action fails if `news.json` is out of date or a story is malformed.
+
+```json
+{
+ "id": "2026-11-dpc-tinder-access",
+ "date": "2026-11-13",
+ "kind": "enforcement",
+ "title": "Ireland fines Tinder €11 million over incomplete data downloads",
+ "summary": "Two or three sentences in our own words.",
+ "source": "Pearl Cohen",
+ "url": "https://...",
+ "regions": ["EU"],
+ "apps": ["com.tinder"],
+ "fine": "€11 million",
+ "effective": "2027-01-01"
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `kind` | `breach`, `security`, `enforcement`, `new-law`, `law-effective` or `amendment` |
+| `regions` | Where a law or action applies: `EU` (EU and EEA), `GLOBAL`, a two-letter country code (`GB`, `IT`, `CA`), or a US state as `US-XX` (`US-CA`). Required for law and enforcement stories |
+| `apps` | Package names of graded apps the story is about. Required for breach and security stories. An enforcement story with apps also shows on those apps' pages in Data Aware |
+| `fine`, `effective` | Optional: the amount of a fine as written by the regulator, and the date a law takes effect |
+
+The feed covers the last 90 days (counted from the newest story). Enforcement stories tied to an app stay three years, because they're part of that app's record.
+
+Data Aware shows the summary, date and source inside the app. Opening the full story leaves the app, so it first warns that news sites have their own ads and trackers, then opens the link in the phone's browser.
+
 ## Grade requests
 
 People can ask for an app to be graded from inside Data Aware, anonymously. When an app isn't in the catalog, **Request a grade** shows exactly what will be sent (`{"app": "<package name or app name>"}`), then sends it to a small relay in `relay/` that runs on Cloudflare Workers' free plan. No account or sign-in is needed.

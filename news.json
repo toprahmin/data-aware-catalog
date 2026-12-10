@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "updated": "2026-12-07",
+ "note": "Privacy and security news for Data Aware. Every phone downloads this same file and chooses what to show on the phone. Summaries are Data Aware's own; follow each url for the full story.",
+ "stories": [
+  {
+   "id": "2026-12-doordash-breach",
+   "date": "2026-12-07",
+   "kind": "breach",
+   "title": "DoorDash breach exposes over 273 million customers' addresses",
+   "summary": "Have I Been Pwned says data stolen from DoorDash in November covers more than 273 million customers: names, email addresses, phone numbers and delivery addresses. DoorDash says attackers used AI tools to exploit a flaw it hasn't described, and that it has closed the access and notified affected users. It is DoorDash's second known breach, after one in 2019.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+   "regions": [],
+   "apps": [
+    "com.dd.doordash"
+   ]
+  },
+  {
+   "id": "2026-11-garante-meta-gallery",
+   "date": "2026-11-14",
+   "kind": "enforcement",
+   "title": "Italy fines Meta €805 million over Facebook reading phone galleries",
+   "summary": "Italy's privacy regulator, the Garante, fined Meta €805 million because the Facebook app for Android read photos, videos and their metadata from users' phones for a gallery suggestions feature without specific, informed consent. The feature was on by default. The regulator cited poor cooperation and an earlier 2019 fine; Meta can appeal.",
+   "source": "Al Jazeera",
+   "url": "https://aljazeera.com/news/2026/11/14/italy-fines-meta-880m-over-photo-privacy",
+   "regions": [
+    "IT"
+   ],
+   "apps": [
+    "com.facebook.katana"
+   ],
+   "fine": "€805 million"
+  },
+  {
+   "id": "2026-11-dpc-tinder-access",
+   "date": "2026-11-13",
+   "kind": "enforcement",
+   "title": "Ireland fines Tinder €11 million over incomplete data downloads",
+   "summary": "Ireland's Data Protection Commission, which oversees Tinder across the EU, fined its operator €11 million and issued a reprimand. Tinder's Download My Data tool left out some personal data or only summarized it, which breaks the GDPR right to a full copy of your data. Tinder has three months to fix it.",
+   "source": "Pearl Cohen",
+   "url": "https://www.pearlcohen.com/meta-fined-e805-million-for-gdpr-violations-tinder-fined-e11-million/",
+   "regions": [
+    "EU"
+   ],
+   "apps": [
+    "com.tinder"
+   ],
+   "fine": "€11 million"
+  },
+  {
+   "id": "2026-11-oklahoma-law",
+   "date": "2026-11-09",
+   "kind": "law-effective",
+   "title": "Oklahoma's privacy law takes effect January 1, 2027",
+   "summary": "Oklahoma's Consumer Data Privacy Act starts January 1. It lets residents find out whether a company processes their data and get access to it, and companies need consent before using sensitive data. The attorney general enforces it, with fines up to $7,500 per violation after a 30-day chance to fix problems.",
+   "source": "Mirick O'Connell",
+   "url": "https://www.miricklaw.com/ringing-in-2027-louisiana-and-oklahoma-privacy-laws-take-effect-january-1/",
+   "regions": [
+    "US-OK"
+   ],
+   "apps": [],
+   "effective": "2027-01-01"
+  },
+  {
+   "id": "2026-11-louisiana-law",
+   "date": "2026-11-09",
+   "kind": "law-effective",
+   "title": "Louisiana's privacy law takes effect January 1, 2027",
+   "summary": "From January 1, Louisiana residents can see, correct and delete the data companies hold about them, and opt out of sales and targeted ads. Companies must get consent before using sensitive data and must honor browser opt-out signals like Global Privacy Control. Only the attorney general can enforce it.",
+   "source": "Mirick O'Connell",
+   "url": "https://www.miricklaw.com/ringing-in-2027-louisiana-and-oklahoma-privacy-laws-take-effect-january-1/",
+   "regions": [
+    "US-LA"
+   ],
+   "apps": [],
+   "effective": "2027-01-01"
+  },
+  {
+   "id": "2026-09-ico-tiktok-appeal",
+   "date": "2026-09-24",
+   "kind": "enforcement",
+   "title": "TikTok drops appeal and will pay the UK's £12.7 million children's data fine",
+   "summary": "TikTok withdrew its appeal against the £12.7 million fine the UK Information Commissioner's Office set in 2023 for letting up to 1.75 million children under 13 use the app and using their data without proper consent. It also dropped a challenge that had held up the regulator's look at how TikTok's recommendations use 13 to 17 year olds' data.",
+   "source": "Irish News (PA)",
+   "url": "https://www.irishnews.com/news/uk/tiktok-to-pay-127m-fine-over-child-data-concerns-after-dropping-appeal-245KNOL6UNMTLJT6JTRBKI4TGI/",
+   "regions": [
+    "GB"
+   ],
+   "apps": [
+    "com.zhiliaoapp.musically"
+   ],
+   "fine": "£12.7 million"
+  }
+ ]
+}

@@ -38,6 +38,8 @@ jobs:
           git push origin "HEAD:${GITHUB_REF_NAME}"
       - name: Check every record, that every app has an icon, and that catalog.json is up to date
         run: python3 tools/build_catalog.py --check
+      - name: Check every news story and that news.json is up to date
+        run: python3 tools/build_news.py --check
       - uses: actions/setup-node@v4
         with:
           node-version: 22
