@@ -41,9 +41,9 @@ This repository holds only public information about apps: grades, reasons, quote
 
 ## App icons
 
-Every graded app has its Google Play icon in `icons/<package name>.webp` (128 × 128 WebP, about 2 to 6 KB). `python3 tools/build_catalog.py` puts each icon into `catalog.json` as base64 in the app's `icon` field, so the Data Aware app gets all icons in the same download as the grades. It never asks Google or anyone else for an icon, so looking at an app doesn't reveal which app you looked at. For apps installed on the phone, Data Aware shows the phone's own copy of the icon instead.
+Every graded app has its Google Play icon in `icons/<package name>.webp` (128 × 128 WebP at quality 80, about 1 to 5 KB). `python3 tools/build_catalog.py` puts each icon into `catalog.json` as base64 in the app's `icon` field, so the Data Aware app gets all icons in the same download as the grades. It never asks Google or anyone else for an icon, so looking at an app doesn't reveal which app you looked at. For apps installed on the phone, Data Aware shows the phone's own copy of the icon instead.
 
-`python3 tools/fetch_icons.py` saves the icon of any app that doesn't have one yet. You don't need to run it yourself: the **Check catalog** GitHub Action runs it on every push, commits new icons with the rebuilt `catalog.json`, and then fails if any graded app still has no icon. So a new grading batch only needs `iconUrl` in each record (or nothing, if the Play listing can be read).
+`python3 tools/fetch_icons.py` (needs `pip install pillow`) saves the icon of any app that doesn't have one yet. You don't need to run it yourself: the **Check catalog** GitHub Action runs it on every push, commits new icons with the rebuilt `catalog.json`, and then fails if any graded app still has no icon. So a new grading batch only needs `iconUrl` in each record (or nothing, if the Play listing can be read).
 
 ## Breach history
 

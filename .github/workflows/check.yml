@@ -20,7 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Fetch missing app icons
-        run: python3 tools/fetch_icons.py
+        run: |
+          pip install --quiet pillow
+          python3 tools/fetch_icons.py
       - name: Commit new icons with the rebuilt catalog
         run: |
           git add icons

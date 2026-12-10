@@ -13,21 +13,27 @@ every icon together with the catalog and never asks anyone for one.
 When a record has no `iconUrl`, the script reads the address from the app's
 Play listing. The "Check catalog" GitHub Action runs this on every push, so a
 new batch of graded apps gets its icons even when the grading machine can't
-reach Google Play's image server. No dependencies beyond Python 3.
+reach Google Play's image server. Needs Pillow (pip install pillow) to shrink
+the images; every icon is re-encoded at quality 80, which keeps them at a few KB.
 """
 import glob
+import io
 import json
 import os
 import re
 import sys
 import urllib.request
 
+from PIL import Image
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORDS = os.path.join(ROOT, "apps")
 ICONS = os.path.join(ROOT, "icons")
 IMAGE_HOST = "https://play-lh.googleusercontent.com/"
 SIZE = "=s128-rw"  # 128 px square, WebP
-MAX_BYTES = 64 * 1024
+PIXELS = 128
+QUALITY = 80
+MAX_BYTES = 24 * 1024
 UA = {"User-Agent": "Mozilla/5.0 (compatible; data-aware-catalog)"}
 
 
@@ -49,8 +55,19 @@ def base_url(url):
     return re.sub(r"=[^=/]*$", "", url)
 
 
-def is_webp(data):
-    return len(data) > 12 and data[:4] == b"RIFF" and data[8:12] == b"WEBP"
+def shrink(data):
+    """
+    Returns a still 128 x 128 WebP: Play's own file when it already is one and is smaller,
+    otherwise a copy re-encoded at quality 80 (animated icons keep their first frame).
+    """
+    im = Image.open(io.BytesIO(data))
+    still = im.format == "WEBP" and not getattr(im, "is_animated", False) and im.size == (PIXELS, PIXELS)
+    im.seek(0)
+    im = im.convert("RGBA").resize((PIXELS, PIXELS), Image.LANCZOS)
+    out = io.BytesIO()
+    im.save(out, "WEBP", quality=QUALITY, method=6)
+    smaller = out.getvalue()
+    return data if still and len(data) <= len(smaller) else smaller
 
 
 def main():
@@ -69,9 +86,7 @@ def main():
             url = base_url(r.get("iconUrl") or icon_url_from_listing(package))
             if not url.startswith(IMAGE_HOST):
                 raise ValueError(f"iconUrl must start with {IMAGE_HOST}")
-            data = get(url + SIZE)
-            if not is_webp(data):
-                raise ValueError("not a WebP image")
+            data = shrink(get(url + SIZE))
             if len(data) > MAX_BYTES:
                 raise ValueError(f"{len(data)} bytes is too big")
         except Exception as e:  # keep going; the catalog check reports what's still missing
