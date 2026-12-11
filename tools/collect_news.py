@@ -64,7 +64,7 @@ GENERIC_NAMES = {
     "venmo pay", "weather", "news", "gmail", "phone", "contacts", "camera", "clock", "calendar",
     "wallet", "keep", "home", "life", "duo", "meet", "chrome", "edge", "outlook", "threads", "x",
     "wish", "hinge", "weather", "among", "block", "chick", "fetch", "king", "line", "match", "ring",
-    "shop", "tile", "lime", "opera", "clue", "flo", "pluto", "libby", "zoom", "discord", "telegram", "temu", "shein", "uber", "lyft",
+    "shop", "snap", "tile", "lime", "opera", "clue", "flo", "pluto", "libby", "zoom", "discord", "telegram", "temu", "shein", "uber", "lyft",
 }
 # Generic names above that are still distinctive enough in a security headline.
 DISTINCT_ANYWAY = {"discord", "telegram", "temu", "shein", "uber", "lyft", "zoom", "hinge", "gmail", "outlook", "chrome", "venmo"}
@@ -263,6 +263,9 @@ def main():
     health = []
     new = 0
     for feed in feeds:
+        if feed.get("paused"):
+            health.append(f"{feed['id']}: paused ({feed['paused']})")
+            continue
         text = load(feed, offline)
         if text is None or isinstance(text, Exception):
             health.append(f"{feed['id']}: not reachable ({text or 'no saved copy'})")

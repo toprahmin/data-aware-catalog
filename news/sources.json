@@ -1,16 +1,83 @@
 {
- "note": "Free public feeds the news collector reads. kind 'law' feeds are official regulators (and noyb, which files the complaints regulators act on); 'security' feeds are security news sites. 'filter' feeds cover more than privacy, so only items with privacy words are kept. Nothing is sent to these sites except a plain download with a generic user agent.",
+ "note": "Free public feeds the news collector reads. kind 'law' feeds are official regulators (and noyb, which files the complaints regulators act on); 'security' feeds are security news sites. 'filter' feeds cover more than privacy, so only items with privacy words are kept. Nothing is sent to these sites except a plain download with a generic user agent. A feed with 'paused' is skipped; remove the field to try it again.",
  "feeds": [
-  {"id": "edpb", "name": "European Data Protection Board", "url": "https://www.edpb.europa.eu/feed/news_en", "kind": "law", "region": "EU"},
-  {"id": "ico-news", "name": "UK Information Commissioner's Office", "url": "https://ico.org.uk/global/rss-feeds/news-and-blogs/", "kind": "law", "region": "GB"},
-  {"id": "ico-enforcement", "name": "UK Information Commissioner's Office", "url": "https://ico.org.uk/global/rss-feeds/enforcement/", "kind": "law", "region": "GB"},
-  {"id": "noyb", "name": "noyb", "url": "https://noyb.eu/en/rss", "kind": "law", "region": "EU"},
-  {"id": "ftc", "name": "US Federal Trade Commission", "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml", "kind": "law", "region": "US", "filter": true},
-  {"id": "ca-ag", "name": "California Attorney General", "url": "https://oag.ca.gov/news/feed", "kind": "law", "region": "US-CA", "filter": true},
-  {"id": "calprivacy", "name": "California Privacy Protection Agency", "url": "https://privacy.ca.gov/feed/", "kind": "law", "region": "US-CA"},
-  {"id": "the-record", "name": "The Record", "url": "https://therecord.media/feed", "kind": "security"},
-  {"id": "bleeping", "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/", "kind": "security"},
-  {"id": "databreaches", "name": "DataBreaches.net", "url": "https://databreaches.net/feed/", "kind": "security"},
-  {"id": "techcrunch-security", "name": "TechCrunch", "url": "https://techcrunch.com/category/security/feed/", "kind": "security"}
+  {
+   "id": "edpb",
+   "name": "European Data Protection Board",
+   "url": "https://www.edpb.europa.eu/feed/news_en",
+   "kind": "law",
+   "region": "EU"
+  },
+  {
+   "id": "ico-news",
+   "name": "UK Information Commissioner's Office",
+   "url": "https://ico.org.uk/global/rss-feeds/news-and-blogs/",
+   "kind": "law",
+   "region": "GB",
+   "paused": "The ICO's RSS feeds are switched off on its site (December 2026: \"currently unavailable\")."
+  },
+  {
+   "id": "ico-enforcement",
+   "name": "UK Information Commissioner's Office",
+   "url": "https://ico.org.uk/global/rss-feeds/enforcement/",
+   "kind": "law",
+   "region": "GB",
+   "paused": "The ICO's RSS feeds are switched off on its site (December 2026: \"currently unavailable\")."
+  },
+  {
+   "id": "noyb",
+   "name": "noyb",
+   "url": "https://noyb.eu/en/rss",
+   "kind": "law",
+   "region": "EU"
+  },
+  {
+   "id": "ftc",
+   "name": "US Federal Trade Commission",
+   "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+   "kind": "law",
+   "region": "US",
+   "filter": true,
+   "paused": "ftc.gov answers GitHub's servers with HTTP 403."
+  },
+  {
+   "id": "ca-ag",
+   "name": "California Attorney General",
+   "url": "https://oag.ca.gov/news/feed",
+   "kind": "law",
+   "region": "US-CA",
+   "filter": true
+  },
+  {
+   "id": "calprivacy",
+   "name": "California Privacy Protection Agency",
+   "url": "https://privacy.ca.gov/feed/",
+   "kind": "law",
+   "region": "US-CA"
+  },
+  {
+   "id": "the-record",
+   "name": "The Record",
+   "url": "https://therecord.media/feed",
+   "kind": "security"
+  },
+  {
+   "id": "bleeping",
+   "name": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/feed/",
+   "kind": "security"
+  },
+  {
+   "id": "databreaches",
+   "name": "DataBreaches.net",
+   "url": "https://databreaches.net/feed/",
+   "kind": "security"
+  },
+  {
+   "id": "techcrunch-security",
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/category/security/feed/",
+   "kind": "security"
+  }
  ]
 }
