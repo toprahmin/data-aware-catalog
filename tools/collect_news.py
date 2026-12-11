@@ -24,6 +24,7 @@ No dependencies beyond Python 3.
 import datetime
 import email.utils
 import glob
+import gzip
 import hashlib
 import html
 import json
@@ -67,6 +68,14 @@ GENERIC_NAMES = {
 }
 # Generic names above that are still distinctive enough in a security headline.
 DISTINCT_ANYWAY = {"discord", "telegram", "temu", "shein", "uber", "lyft", "zoom", "hinge", "gmail", "outlook", "chrome", "venmo"}
+# Apps whose names are ordinary words get two-word names a headline would use instead.
+EXTRA_ALIASES = {
+    "com.instagram.barcelona": ["threads app", "meta threads", "instagram threads"],
+    "com.opera.browser": ["opera browser", "opera gx", "opera software"],
+    "com.ringapp": ["ring doorbell", "ring doorbells", "ring camera", "ring cameras", "amazon ring", "ring app"],
+    "com.thetileapp.tile": ["tile tracker", "tile trackers", "tile bluetooth", "life360 tile"],
+    "jp.naver.line.android": ["line messenger", "line app", "line yahoo", "ly corporation", "naver line"],
+}
 SUFFIXES = {
     "inc", "incorporated", "llc", "ltd", "limited", "corp", "corporation", "co", "company",
     "pte", "plc", "gmbh", "ab", "sa", "the", "group", "holdings", "usa", "us", "technologies", "technology",
@@ -74,9 +83,14 @@ SUFFIXES = {
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"})
+    req = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8"})
     with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read(5_000_000).decode("utf-8", errors="replace")
+        data = r.read(5_000_000)
+    if data[:2] == b"\x1f\x8b":
+        data = gzip.decompress(data)
+    # "utf-8-sig" drops a byte-order mark: some sites (the UK ICO's among them) start their feeds with one,
+    # and the XML parser rejects it as "syntax error: line 1, column 0".
+    return data.decode("utf-8-sig", errors="replace").lstrip()
 
 
 def load(feed, offline):
@@ -87,7 +101,7 @@ def load(feed, offline):
         text = fetch(feed["url"])
     except Exception as e:  # one feed failing must not stop the others
         print(f"{feed['id']}: could not download {feed['url']}: {e}", file=sys.stderr)
-        return None
+        return e
     os.makedirs(CACHE, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
@@ -157,8 +171,14 @@ def norm(name):
 
 
 def app_aliases():
-    """Maps each graded app to the names a story might call it or its company by."""
+    """Maps each graded app to the names a story might call it or its company by.
+
+    A company name shared by several apps (Microsoft, Amazon, Meta) only tags the app named
+    after it, so a story about a Windows server flaw or an Amazon warehouse doesn't land on
+    every Microsoft or Amazon app. Stories naming the app itself still match.
+    """
     out = {}
+    own = {}
     for path in sorted(glob.glob(os.path.join(RECORDS, "*.json"))):
         with open(path, encoding="utf-8") as f:
             r = json.load(f)
@@ -166,6 +186,7 @@ def app_aliases():
         app = norm(r["name"].split(":")[0].split("-")[0])
         if app and (app not in GENERIC_NAMES or app in DISTINCT_ANYWAY) and len(app) >= 3:
             names.add(app)
+            own[r["packageName"]] = app
         for part in re.split(r"[()]", r["developer"]):
             n = norm(part)
             if len(n) >= 4 and (n not in GENERIC_NAMES or n in DISTINCT_ANYWAY):
@@ -174,8 +195,13 @@ def app_aliases():
             n = norm(n)
             if len(n) >= 3 and (n not in GENERIC_NAMES or n in DISTINCT_ANYWAY):
                 names.add(n)
-        out[r["packageName"]] = sorted(names)
-    return out
+        names.update(norm(n) for n in EXTRA_ALIASES.get(r["packageName"], []))
+        out[r["packageName"]] = names
+    owners = {}
+    for pkg, names in out.items():
+        for n in names:
+            owners.setdefault(n, set()).add(pkg)
+    return {pkg: sorted(n for n in names if len(owners[n]) == 1 or own.get(pkg) == n) for pkg, names in out.items()}
 
 
 def related_apps(text, aliases):
@@ -195,7 +221,7 @@ def guess_kind(feed, text):
         return "amendment"
     if re.search(r"\b(bill|act|law|regulation|rules?)\b", t):
         return "new-law"
-    return "guidance"
+    return "update"
 
 
 def dump(path, obj):
@@ -214,6 +240,15 @@ def story_id(feed, url):
     return feed["id"] + ":" + hashlib.sha1(url.encode()).hexdigest()[:12]
 
 
+def draft_summary(feed, title, kind):
+    """A starting summary built from the headline, never from article text. Replace it with /summary in the review issue."""
+    title = title.rstrip(" .")
+    if kind in ("breach", "security"):
+        return (f"{feed['name']} reports: {title}. Data Aware hasn't confirmed which accounts are affected, "
+                "so open the full story for the details and what to do.")
+    return f"{feed['name']} announced: {title}. Open the full story for the details and who it applies to."
+
+
 def main():
     offline = "--offline" in sys.argv
     today = datetime.date.today()
@@ -229,13 +264,14 @@ def main():
     new = 0
     for feed in feeds:
         text = load(feed, offline)
-        if text is None:
-            health.append(f"{feed['id']}: not reachable")
+        if text is None or isinstance(text, Exception):
+            health.append(f"{feed['id']}: not reachable ({text or 'no saved copy'})")
             continue
         try:
             entries = list(items(text))
         except ET.ParseError as e:
-            health.append(f"{feed['id']}: not a readable feed ({e})")
+            start = re.sub(r"\s+", " ", text[:60]) or "an empty page"
+            health.append(f"{feed['id']}: not a readable feed ({e}); it starts with: {start!r}")
             continue
         kept = 0
         for title, url, date, desc in entries:
@@ -245,7 +281,9 @@ def main():
             if date is None or (today - date).days > MAX_AGE_DAYS or date > today + datetime.timedelta(days=1):
                 continue
             body = f"{title}. {desc}"
-            apps = related_apps(body, aliases)
+            # Apps are matched on the headline and the opening only (what a reviewer sees), so a
+            # company named in passing deep in an article doesn't tag the story.
+            apps = related_apps(f"{title}. {desc[:400]}", aliases)
             if feed["kind"] == "security":
                 if not apps or not SECURITY_WORDS.search(body):
                     continue
@@ -253,13 +291,16 @@ def main():
                 continue
             seen.append(sid)
             seen_set.add(sid)
+            kind = guess_kind(feed, body)
             candidates.append({
                 "id": sid,
+                "code": sid.rsplit(":", 1)[1][:5],
                 "date": date.isoformat(),
                 "title": title,
                 "url": url,
                 "source": feed["name"],
-                "kind": guess_kind(feed, body),
+                "kind": kind,
+                "summary": draft_summary(feed, title, kind),
                 "regions": [feed["region"]] if feed.get("region") else [],
                 "apps": apps,
                 "excerpt": desc[:400],
@@ -271,7 +312,7 @@ def main():
     candidates.sort(key=lambda c: (c["date"], c["id"]), reverse=True)
     os.makedirs(NEWS, exist_ok=True)
     dump(REVIEW, {
-        "note": "Candidates for the news feed. To publish one, add it to news/stories.json with a 2 to 3 sentence summary in your own words, then run python3 tools/build_news.py. Anything left here drops off after 21 days.",
+        "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
         "candidates": candidates[:MAX_CANDIDATES],
     })
     dump(SEEN, {"ids": seen[-MAX_SEEN:]})

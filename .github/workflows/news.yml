@@ -2,8 +2,8 @@ name: Collect privacy news
 
 # Free: GitHub Actions minutes are free for public repositories.
 # Reads public regulator and security news feeds. Nothing about Data Aware's users.
-# Nothing reaches the app from here: candidates go to news/review.json for a person
-# to summarize and approve into news/stories.json (see README).
+# Nothing reaches the app from here: candidates go to news/review.json and the
+# "News stories to review" issue, where the owner approves them (news-review.yml).
 on:
   schedule:
     - cron: "41 7 * * *"   # every day, 07:41 UTC
@@ -44,23 +44,23 @@ jobs:
           git commit -m "Collect privacy news" -q
           git push origin "HEAD:${GITHUB_REF_NAME}"
           echo "new=${new}" >> "$GITHUB_OUTPUT"
-      - name: Open an issue when there are new stories to review
-        if: github.ref == 'refs/heads/main' && steps.commit.outputs.new == 'true'
+      - name: Update the review issue
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
+          NEW: ${{ steps.commit.outputs.new }}
+          SUMMARY: ${{ steps.collect.outputs.summary }}
         run: |
-          list=$(python3 -c "
-          import json
-          for c in json.load(open('news/review.json'))['candidates'][:15]:
-              apps = ', '.join(c['apps']) or '-'
-              print(f\"- {c['date']} · {c['source']} · {c['kind']} · apps: {apps}\n  [{c['title']}]({c['url']})\")
-          ")
-          [ -z "$list" ] && exit 0
-          body="$(printf '%s\n\nNewest candidates in news/review.json:\n\n%s\n\nTo publish one, add it to news/stories.json with a 2 to 3 sentence summary in your own words and run python3 tools/build_news.py. Aim for a few stories a week; leave the rest, they drop off after 21 days.\n\nFeed health:\n```\n%s\n```' "${{ steps.collect.outputs.summary }}" "$list" "$(head -n -1 /tmp/collect.log)")"
+          python3 tools/review_news.py render > /tmp/body.md
           existing=$(gh issue list --state open --label news-review --json number --jq '.[0].number' || true)
           if [ -n "$existing" ]; then
-            gh issue comment "$existing" --body "$body"
-          else
+            gh issue edit "$existing" --body-file /tmp/body.md
+          elif [ "$NEW" = "true" ]; then
             gh label create news-review --color 1D3FD1 --force >/dev/null 2>&1 || true
-            gh issue create --title "News stories to review" --label news-review --body "$body"
+            existing=$(gh issue create --title "News stories to review" --label news-review --body-file /tmp/body.md | grep -o '[0-9]*$')
+          fi
+          # A comment, so a phone gets a notification, with which feeds could be read.
+          if [ -n "$existing" ] && [ "$NEW" = "true" ]; then
+            printf '%s. Tick the ones to publish in the list above.\n\nFeed health:\n```\n%s\n```\n' "$SUMMARY" "$(head -n -1 /tmp/collect.log)" > /tmp/comment.md
+            gh issue comment "$existing" --body-file /tmp/comment.md
           fi
