@@ -129,6 +129,18 @@ Cloudflare, like any website host, sees the connection itself; the relay keeps n
 
 `node relay/test.mjs` tests the relay. `.github/workflows/relay.yml` deploys it when `relay/` changes on `main`, once the `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and `REQUESTS_GITHUB_TOKEN` secrets are set.
 
+## Letter grades
+
+The app turns each record's levels into a public A–F grade, the same for everyone. It works the grade out itself (`core/.../Grader.kt` in the app), so nothing extra is stored here.
+
+1. Start at 100. Each category takes off up to its weight, in equal steps by level: `sell` 20, `ads` 15, `loc` 15, `sens` 15, `ai` 15, `content` 10, `ret` 10.
+2. A `null` level (policy doesn't say) takes off a third of the weight.
+3. Each category in `noOptOut` takes off 2 more.
+4. Letter: A 80+, B 65–79, C 50–64, D 35–49, F under 35.
+5. No better than C if the app sells data (`sell` 3), shares sensitive data (`sens` 2), shares precise location (`loc` 3), or has 3 or more `null` levels.
+
+Breaches don't count until breach history is checked. The app's "How we graded it" page shows each step for every app.
+
 ## Not covered yet
 
 - Scheduled rechecks of policies for changes.
