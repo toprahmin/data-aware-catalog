@@ -6,6 +6,10 @@ Public privacy grades for Android apps, used by the Data Aware app. One file per
 
 This repository holds only public information about apps: grades, reasons, quotes from public privacy policies, and links. It holds nothing about Data Aware's users.
 
+## App updates
+
+`app-version.json` holds the build number of the newest Data Aware app, published at `releases/latest/download/data-aware.apk`. The app's own build workflow rewrites it right after uploading a new APK, so don't edit it by hand. The app downloads it with `catalog.json`, the same way and as often, and shows an "Update available" notice when the number is higher than its own. Every phone gets the same file and sends nothing, so nobody can tell which version anyone runs.
+
 ## Record format
 
 ```json
