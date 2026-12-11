@@ -1,0 +1,74 @@
+{
+ "packageName": "com.azure.authenticator",
+ "name": "Microsoft Authenticator",
+ "developer": "Microsoft Corporation",
+ "group": "Utilities",
+ "color": "#0078D4",
+ "domain": "microsoft.com",
+ "iconUrl": "https://play-lh.googleusercontent.com/7Qf6PPkO5HPtxkkGdI56KAXonEzgzyUvQARaDWP3dUsmwweJEHAI1oiZf6tSZn1wkSKKj7SO-eemScUh9a5k",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "Microsoft Privacy Statement (last updated November 2026)",
+   "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.azure.authenticator&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate location and some content for app functionality, not advertising. Collects precise location optionally, for security checks.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "The label lists approximate location and some content as shared only to make the app work. Nothing is shared for advertising."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "Authenticator shows no ads, and the label lists no advertising purpose for any data."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Optionally collects precise location, for sign-in checks your organization may require."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Doesn't read contacts, photos or messages. It can back up your sign-in accounts to your Microsoft account if you turn backup on."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Fingerprint or face unlock stays on your phone. The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Microsoft keeps personal data as long as needed to provide its products and for other business and legal purposes, with no fixed periods stated.",
+   "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request.",
+   "optOut": "account.microsoft.com/privacy > clear activity data, or close your Microsoft account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Microsoft says it may use your data to develop and train its AI models. The privacy statement doesn't describe a way to opt out.",
+   "quote": "we may use your data to develop and train our AI models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Microsoft privacy dashboard",
+    "url": "https://account.microsoft.com/privacy"
+   },
+   {
+    "label": "Microsoft ad settings",
+    "url": "https://account.microsoft.com/privacy/ad-settings"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "list": []
+ }
+}

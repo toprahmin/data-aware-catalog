@@ -1,0 +1,72 @@
+{
+ "packageName": "ai.x.grok",
+ "name": "Grok",
+ "developer": "SpaceX Super Intelligence LLC",
+ "group": "Work and productivity",
+ "color": "#000000",
+ "domain": "x.ai",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "xAI Privacy Policy (last updated October 27, 2026)",
+   "url": "https://x.ai/legal/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=ai.x.grok&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares photos for fraud prevention. Collects photos, device IDs, search history and app activity. No advertising purposes listed.",
+ "grades": {
+  "sell": {
+   "level": null,
+   "reason": "The policy doesn't say whether it sells your data or shares it for advertising."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "The app shows no ads and the label lists no advertising use. The website may use cookies for targeted ads."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location only with your consent.",
+   "quote": "We obtain your consent prior to collecting precise location information."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Keeps your chats and the files, images, audio and video you upload."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Says it doesn't aim to collect sensitive data, and doesn't use uploaded images to identify people.",
+   "quote": "We do not aim to collect sensitive personal information"
+  },
+  "ret": {
+   "level": 0,
+   "reason": "You can delete conversations yourself; deleted ones are removed within 30 days, unless needed for legal or safety reasons.",
+   "optOut": "In Grok: open a chat > Delete."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "May use your prompts and Grok's answers to train its models. You can turn this off.",
+   "optOut": "In Grok: Settings > Data Controls > turn off Improve the model."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "xAI privacy portal",
+    "url": "https://x.ai/privacy-portal"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "xAI",
+   "SpaceX Super Intelligence"
+  ],
+  "list": []
+ }
+}

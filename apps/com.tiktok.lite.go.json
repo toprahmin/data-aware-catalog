@@ -1,0 +1,80 @@
+{
+ "packageName": "com.tiktok.lite.go",
+ "name": "TikTok Lite",
+ "developer": "TikTok Pte. Ltd.",
+ "group": "Social media",
+ "color": "#010101",
+ "domain": "tiktok.com",
+ "iconUrl": "https://play-lh.googleusercontent.com/S86MXXSj9_08E__by-NaXaKwJTSYZXWuwOdEkeOeD1jH1Yu-l6yIdjOvjQWyphkYoarRyMSHKzTN83L73ZPieA",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "TikTok US Privacy Policy (last updated July 15, 2026)",
+   "url": "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.tiktok.lite.go&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label, though the policy describes sharing with ad partners. Collects web browsing, purchases, search history and app activity for advertising, plus optional contacts, photos and messages.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists no sharing, but TikTok's policy says it shares data with business and advertising partners and doesn't sell or share it for ads only \"where restricted by applicable law\"."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your activity elsewhere online to target ads, and its ad network shows you ads in other apps.",
+   "quote": "If you have a TikTok account, you can navigate to “Ads” in your in-app settings to manage how your activity elsewhere online is used to serve you ads on our websites and apps.",
+   "optOut": "In TikTok: Profile > menu > Settings and privacy > Ads > turn off Personalized ads and Use of off-TikTok activity."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects approximate location from SIM, IP address and device settings, and precise location if you allow it. The label lists location for advertising, but not shared with other companies.",
+   "quote": "Location information about your approximate location based on your device and network information, such as SIM card region, IP address, and device system settings.",
+   "optOut": "Phone: Settings > Apps > TikTok > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Uploads your videos, and your phone contacts if you choose to sync them.",
+   "quote": "If you choose to sync your contacts, we will collect information, such as names, phone numbers, and email addresses from your device’s phone book, and friends list from your social network, and match that information to users who have TikTok accounts.",
+   "optOut": "In TikTok: Settings and privacy > Privacy > Sync contacts and Facebook friends > Off, then Remove previously synced contacts."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Analyzes faces, body parts and spoken words in your videos for effects and features. Processes sensitive data as state laws allow.",
+   "quote": "Content characteristics and features, including about the videos, images and audio recordings that are part of your user content, for example, by identifying objects and scenery; the existence and location of a face and other body parts; and the text of words spoken in your user content."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as necessary, and also when it has a business interest such as improving the service. Account data is kept as long as you have an account.",
+   "quote": "We retain information for as long as necessary to provide the Services and for the other purposes set out in this Privacy Policy.",
+   "optOut": "In TikTok: Settings and privacy > Account > Deactivate or delete account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses your activity and content to train machine learning models. No opt-out is described.",
+   "quote": "To review, support, improve, and develop the Services, and train, test, and improve technology, such as machine learning models and algorithms, including by analyzing how people are using the Services"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "TikTok Privacy Center",
+    "url": "https://www.tiktok.com/privacy/overview?lang=en"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "names": [
+   "TikTok"
+  ],
+  "list": []
+ }
+}

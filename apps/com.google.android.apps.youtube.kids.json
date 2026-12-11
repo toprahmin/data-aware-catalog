@@ -1,0 +1,94 @@
+{
+ "packageName": "com.google.android.apps.youtube.kids",
+ "name": "YouTube Kids",
+ "developer": "Google LLC",
+ "group": "Entertainment",
+ "color": "#FF0000",
+ "domain": "youtube.com",
+ "iconUrl": "https://play-lh.googleusercontent.com/XmNSJLiwxfeoGwofbTZ37le-jDNAdZmHbVo7un7y2g-d-A3iD0LKUm1FMAgdURw8PFEiFh4Vv14u7q_nvET-",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "YouTube Kids Privacy Notice (dated January 22, 2026)",
+   "url": "https://kids.youtube.com/t/privacynotice"
+  },
+  {
+   "title": "Google Privacy Policy (effective November 30, 2026)",
+   "url": "https://policies.google.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.youtube.kids&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects app activity, search history, approximate location and device IDs, some listed for advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Google says it does not sell your personal information and does not \"share\" it as California law defines it. It discloses data to service providers.",
+   "quote": "Google does not sell your personal information."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Shows contextual ads only. The notice says the app doesn't allow interest-based ads or remarketing.",
+   "quote": "The app does not allow interest-based advertising or remarketing."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses the device's IP address. The label lists only approximate location."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps your child's search terms and watch history. Voice searches are deleted right after they're processed.",
+   "quote": "the app briefly collects voice information"
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "Parents can clear watch and search history themselves in the app's parental settings.",
+   "optOut": "In YouTube Kids: Parental settings > Clear history."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The YouTube Kids notice says nothing about using children's data to train AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "My Ad Center",
+    "url": "https://myadcenter.google.com/"
+   },
+   {
+    "label": "Activity controls",
+    "url": "https://myactivity.google.com/activitycontrols"
+   },
+   {
+    "label": "Delete your Google data",
+    "url": "https://myaccount.google.com/delete-services-or-account"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "domains": [
+   "google.com"
+  ],
+  "names": [
+   "Google",
+   "YouTube"
+  ],
+  "list": [],
+  "ignored": [
+   {
+    "id": "ca:google:05/06/2016",
+    "why": "Google employees' data at a benefits vendor, not users."
+   }
+  ]
+ }
+}

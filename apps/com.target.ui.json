@@ -1,0 +1,80 @@
+{
+ "packageName": "com.target.ui",
+ "name": "Target",
+ "developer": "Target Corporation",
+ "group": "Shopping",
+ "color": "#CC0000",
+ "domain": "target.com",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "Target Privacy Policy (last updated August 15, 2026)",
+   "url": "https://www.target.com/c/target-privacy-policy/-/N-4sr7p"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.target.ui&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, address, phone, purchase history and app activity for advertising. Collects payment info and search history.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Lists categories of data it sells or shares for cross-context ads, including to Google and Meta.",
+   "quote": "We may share these identifiers with third parties (e.g., Google and Meta) to coordinate advertising.",
+   "optOut": "target.com/guest-privacy (Your Privacy Choices)."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shows ads tailored to how you browse and shop online.",
+   "quote": "display ads tailored to your individual interests based on how you browse and shop online",
+   "optOut": "target.com/guest-privacy, or the DAA opt-out at optout.aboutads.info."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location when location services are on, and lists geolocation among data shared with third parties.",
+   "optOut": "Phone: Settings > Apps > Target > Permissions > Location."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses the camera in real time without storing images. Doesn't collect your contacts."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects voiceprints and some health data for guest service and product development. Biometric data is deleted within 3 years.",
+   "quote": "Biometric information (e.g., voiceprints)"
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as reasonably necessary. Biometric data is deleted within 3 years of your last contact.",
+   "quote": "within 3 years of your last interaction with us"
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses personal information to develop and train AI models. No opt-out is described.",
+   "quote": "including development, deployment, and training of AI models and services"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Your Privacy Choices",
+    "url": "https://www.target.com/guest-privacy"
+   }
+  ],
+  "email": [
+   "Privacy.Request@target.com"
+  ],
+  "phone": "1-800-831-6880",
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "names": [
+   "Target"
+  ],
+  "list": []
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "packageName": "fr.vinted",
+ "name": "Vinted",
+ "developer": "Vinted UAB",
+ "group": "Shopping",
+ "color": "#007782",
+ "domain": "vinted.com",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "Vinted Privacy Policy (last updated February 25, 2026)",
+   "url": "https://www.vinted.com/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=fr.vinted&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs, user IDs and approximate location for advertising. Collects in-app messages, payment info and purchase history.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Lets advertising partners collect device data through cookies, if you agree. The US section gives you a right to opt out of sale and targeted ads.",
+   "optOut": "Vinted: Settings > Privacy settings, or Cookie Settings on the website."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "With your consent, shows personalized ads and lets ad partners track you to show tailored ads. The label lists IDs and location as shared for advertising.",
+   "quote": "We also allow our advertising partners to collect certain device and technical data via cookies or similar technologies to display tailored ads",
+   "optOut": "In Vinted: Settings > Privacy settings > personalised advertising."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses location based on your IP address. The label lists only approximate location."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores the item photos you post and your messages with other members."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or government ID data."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps most data while you use Vinted and for up to 5 years after you stop.",
+   "quote": "In most cases, we store your data while you're actively using Vinted, and for up to 5 years after you stop."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Uses your data to build internal machine learning models. No opt-out is described.",
+   "quote": "This includes developing tools such as internal machine learning models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Vinted privacy policy",
+    "url": "https://www.vinted.com/privacy-policy"
+   }
+  ],
+  "email": [
+   "privacysupport@vinted.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "names": [
+   "Vinted"
+  ],
+  "list": []
+ }
+}

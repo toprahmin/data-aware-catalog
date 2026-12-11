@@ -1,0 +1,75 @@
+{
+ "packageName": "com.newleaf.app.android.victor",
+ "name": "ReelShort",
+ "developer": "Crazy Maple Studio Inc.",
+ "group": "Entertainment",
+ "color": "#E50914",
+ "domain": "reelshort.com",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "Crazy Maple Studio Privacy Policy (last updated October 20, 2025)",
+   "url": "https://crazymaplestudios.com/v/privacy-agreement.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.newleaf.app.android.victor&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing with other companies, per the label. Collects approximate location and name, both optional.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell user data, but gives you a right to opt out of \"sharing\", which means it shares data for ads. The label lists no sharing.",
+   "quote": "We do not sell personal information about our users or players."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Ad partners may combine what they learn in the app with your activity on other websites and services.",
+   "quote": "in combination with information they have collected about you when you use third-party websites or services",
+   "optOut": "Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location with your consent and passes it to ad partners. The label lists only optional approximate location.",
+   "quote": "we will also collect your exact or precise location"
+  },
+  "content": {
+   "level": 1,
+   "reason": "Keeps images, audio and chat you choose to add. It doesn't read your phone contacts."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Doesn't describe collecting health or biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as needed for its purposes. Data for legal claims is kept at least 5 years.",
+   "quote": "We will retain your information for as long as it is needed to achieve the purposes for which it was collected."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI or machine learning training."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "ReelShort privacy policy",
+    "url": "https://crazymaplestudios.com/v/privacy-agreement.html"
+   }
+  ],
+  "email": [
+   "reelshort.support@crazymaplestudio.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Crazy Maple Studio",
+   "ReelShort"
+  ],
+  "list": []
+ }
+}

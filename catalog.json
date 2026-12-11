@@ -2,7 +2,7 @@
  "version": 2,
  "sample": false,
  "note": "Grades come from each app's own privacy policy and Google Play data safety label. Breach history comes from Have I Been Pwned (CC BY 4.0, haveibeenpwned.com) and the California and Washington attorney general breach lists.",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "apps": [
   {
    "packageName": "com.adobe.reader",
@@ -2504,6 +2504,65 @@
    ]
   },
   {
+   "packageName": "com.storymatrix.drama",
+   "name": "DramaBox",
+   "developer": "StoryMatrix Pte. Ltd.",
+   "group": "Entertainment",
+   "color": "#FF3D57",
+   "domain": "dramaboxdb.com",
+   "icon": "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",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 1,
+    "content": 1,
+    "sens": 0,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {
+    "sell": "We do not sell your personal information."
+   },
+   "reasons": {
+    "sell": "Says it doesn't sell data, but shares device IDs, cookies and browsing data with ad partners for cross-context behavioral ads.",
+    "ads": "Shares technical and usage data with ad partners for cross-context behavioral advertising. The label lists device IDs and installed apps for advertising.",
+    "loc": "The label lists no location. The policy describes none beyond your device and network details.",
+    "content": "Collects photos and videos only if you send them with feedback.",
+    "sens": "Says it uses sensitive information only as California law allows. The label lists none.",
+    "ret": "Keeps data only as long as necessary for its purpose, with no fixed periods stated.",
+    "ai": "The policy doesn't say whether your data trains AI."
+   },
+   "optOutSteps": {},
+   "contacts": {
+    "web": [
+     {
+      "label": "DramaBox privacy policy",
+      "url": "https://support.dramaboxdb.com/privacy.html"
+     }
+    ],
+    "email": [
+     "DPO@dramabox.com"
+    ],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "DramaBox Privacy Policy (last updated November 24, 2026)",
+     "url": "https://support.dramaboxdb.com/privacy.html"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.storymatrix.drama&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares device IDs for advertising. Collects search history, installed apps (for advertising), email and user IDs.",
+   "breachesChecked": false,
+   "breaches": []
+  },
+  {
    "packageName": "com.dropbox.android",
    "name": "Dropbox",
    "developer": "Dropbox, Inc.",
@@ -3216,6 +3275,101 @@
    ]
   },
   {
+   "packageName": "com.facebook.lite",
+   "name": "Facebook Lite",
+   "developer": "Meta Platforms, Inc.",
+   "group": "Social media",
+   "color": "#1877F2",
+   "domain": "facebook.com",
+   "icon": "UklGRkoCAABXRUJQVlA4TD4CAAAvf8AfAF/kuG0jSVIf4Uz+oe1R1W39dlNw3DaSI2n3Lv9A7+tNtzT/878LNnIHQiCUK/dPxBAUwoPIGbIQChEglCxGJIugEJE7XCFuOAgEJ1mE/oKcP4ZhIFmMLEhAGCfnQ4BwUQwlopyBUIQbQyI3Asa8MP9EVtRyAlnxeaMo50OG/Igw1MEcxg+FeN1h2VFP+sG6wZ8LB4QG4Z/Aj3egoOA54coADjiARMm2TdvZz7Zt236xnbwX29n72rbXf9+7TmXPGBH9nwDxD/lV9S2t3V3drS11FXBqBpevvA3GwqFgIBAIhiKx0Md7Z+dHGkF07rxL+J1WlaNi89Jic/nCyU39lS18DjsUsdsuaG8p5JZkpO285vpMniwZq7vDpCSjNffQS8br7bmDsD1yELYjL2EbSBA4qwS36iZsZcEsuEU3gZMSXE+IwO3ZjSpIk9lsNpuUtGtKSSOkwx+Jfnrx4OTk9OnLD97bWmqIEr8KfNnurxW6H/PyOd8PCYQHdjb/RYHx1MzlOidAOrNM6rUAWREn5lAviqYwk3ojULYFmJzLMIb9TIEOGONepng5jCkPT9YmYM4yqVc45tw8lrvwrqGzXv11boLrktbupxPFuonZmuDM7OvispW+Ut8ounAzuEJMgDM9QWc7g849iy7QgS5eDU4qAc5yC51zBZ1vBF2kAVw+LMCZHqOzH6PzTGvkZsBRrJlLOkpOtWtkcmujyPU7Zh75bG2j1N1KjZQ44+ax3BAw57iu//ffH5wA",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 1,
+    "ads": 3,
+    "loc": 2,
+    "content": 2,
+    "sens": 1,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "ai"
+   ],
+   "quotes": {
+    "sell": "We also do not sell any of your Personal Information, and we never will.",
+    "ads": "When we show you ads through Meta Audience Network when you visit other apps, our systems automatically process the information we have collected and stored about you and others to identify you as a Meta Product user and tailor the ads you see.",
+    "loc": "Information you’ve shared through your device settings (like GPS location)",
+    "content": "Content you provide through our camera feature or your camera roll settings, or through our voice-enabled features",
+    "sens": "Any information with special protections that you choose to provide, such as your religious views, your sexual orientation, political views, health, racial or ethnic origin, philosophical beliefs or trade union membership, or as part of surveys you choose to participate in, or where you have given your explicit consent",
+    "ret": "We keep Personal Information, including sensitive Personal Information, as long as we need it to provide our products, comply with legal obligations or protect our or other’s interests.",
+    "ai": "Develop and improve AI at Meta for Meta Products and for third parties."
+   },
+   "reasons": {
+    "sell": "Meta says it does not sell personal information and does not \"share\" it as California law defines it. It gives advertisers reports, not your identity.",
+    "ads": "Ads are tailored using what you do across Meta apps and \"activity information from ad partners\": what you do on other apps and websites that send data to Meta.",
+    "loc": "Collects GPS location you allow in your phone settings, plus location from your IP address. The data safety label lists location as used for advertising and personalization, but it is not shared with other companies.",
+    "content": "Uploads your photos and videos, and your phone contacts if you turn on contact upload.",
+    "sens": "Collects religious, political, health and similar details only if you choose to provide them, and uses them with your consent. The label lists health info as optional and not used for ads.",
+    "ret": "Keeps data as long as needed to run its products or meet legal duties. You can delete your account in the app, which deletes your data.",
+    "ai": "Uses information from its products to develop AI at Meta, including your interactions with Meta AI. The US policy offers no way to opt out."
+   },
+   "optOutSteps": {
+    "ads": "In Facebook: Settings > Accounts Center > Ad preferences > Manage info > Activity information from ad partners > No, don't make my ads more relevant by using this information.",
+    "loc": "Phone: Settings > Apps > Facebook > Permissions > Location > Don't allow.",
+    "content": "In Facebook: Settings > Accounts Center > Your information and permissions > Upload contacts > turn off, then delete uploaded contacts.",
+    "ret": "In Facebook: Settings > Accounts Center > Personal details > Account ownership and control > Deactivation or deletion."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Meta Privacy Center",
+      "url": "https://www.facebook.com/privacy/center/"
+     },
+     {
+      "label": "US privacy rights requests",
+      "url": "https://www.meta.com/legal/united-states/"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Meta Privacy Policy (effective July 23, 2026)",
+     "url": "https://www.facebook.com/privacy/policy/"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.facebook.lite&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares device IDs for advertising, and your name, email, IDs and phone for fraud prevention. Collects audio, political or religious beliefs and sexual orientation, among others.",
+   "breachesChecked": false,
+   "breaches": [
+    {
+     "title": "Facebook Marketplace",
+     "accounts": "77,267",
+     "data": "Email addresses, geographic locations, names, passwords, phone numbers, social media profiles",
+     "kind": "vendor",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/FacebookMarketplace",
+     "year": 2023,
+     "month": 10
+    },
+    {
+     "title": "Facebook",
+     "accounts": "509.5 million",
+     "data": "Dates of birth, email addresses, employers, genders, geographic locations, names, phone numbers, relationship statuses",
+     "kind": "scrape",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Facebook",
+     "year": 2019,
+     "month": 8
+    }
+   ]
+  },
+  {
    "packageName": "com.fetchrewards.fetchrewards.hop",
    "name": "Fetch",
    "developer": "Fetch Rewards, LLC",
@@ -3862,6 +4016,66 @@
    ],
    "dataSafety": "Shares searches, purchases, name, email, address, phone, location, app activity and device IDs, many for advertising. Collects the same, plus optional health info and photos.",
    "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.google.android.apps.authenticator2",
+   "name": "Google Authenticator",
+   "developer": "Google LLC",
+   "group": "Utilities",
+   "color": "#4285F4",
+   "domain": "google.com",
+   "icon": "UklGRrIFAABXRUJQVlA4WAoAAAAQAAAAfwAAfwAAQUxQSB0AAAABUNS2DcQfcnciyDsRMQEZ+MzDj/7Tf/pPQWXgAwBWUDggbgUAANAfAJ0BKoAAgAA+bTKURyQjIiEuEuiogA2JZADWLa7/Aarf2L+Ufs97PlJ/nf3p/lnJIou6qvzP29e7P/AexPzAP1G6QHmA/YD9VffK9EPoAfrh//+wU/YD2APLR/Zj4Qv7d/wf3O9r7NZJsPfBlWMCtIFNH8bn5h/qvYC6Uf7Y+iAdLgHbXlJq+kgS7LLauvflJ1gFGOm0Ap7clP65ZhGQlKcYtg8145nN9Vgd79i/Qo5MdoC8xBN3jXskhc8KGxvBI150ySViqvopwPsukghkKm2s+6G5XiXE3eB3KDR/s95lIDPJIUhVuTW7Npd1jeBFsx9734dX2jrKWG8woe6SlafvbUwAAP78qAABqFltPH+NbWcnVq/Y2u0MLppQWPEHFK+MfkieVleYlMXTUuF2DgvDUv3MUqbWJon/HubduF3rTc7MhvTj+q4dOhWlE79+DDe2wiMHTpJ7qWIg1uNmJPhS26gSIR3sbX1g2MH2FIkvfnfmsdZy+Cg7ZZB+9TBwzgFyzMHPpGIjIbouypGOHV0F2JnOs8lCZqnExq8P2zGzRDDzVbejcXuWJ5lJc7hKNa3qy3mk5dAP1ZuHGr4eNfq8DoAJVtqEOuhREd6kZppTxf0+vq9bffAmTkDzDoRk2i2b2tkP//LUCtoCqswdaLs+HXyEwseyqcryOuQWcDgEeORO8WQgv8i/A9b53QhcpP7tY/cgvuQCVVzRQFcBECbNOom2jTaoKF7BmnBKljheIUsClpKz6PBm5qDbss0w2Jz7/v69GA9cbjuG3tBqGr6e2qX9zXoCt9ODaWoDpyQejmu34MBFzuxnC/KttLOX2FQIovj/lOXT7v1+z2ksCMz6+Oo3Nrqej3gKHu0G/Y5es4oq9si2UoK9LspGeD19opB9KwShVATOoWdTUEuvdgm5LAG1RiQtWfXyYsukuY679WpfH2q7kopvNcHvKGCQr2MZ1iqucXXEn5M130uGGHpvFV6cX1PKSaCOFqdXpT3KRU9Yp+ytusF1aBfY87W0zsTy7Y+pm5W6ZZsKkg3JnqBq/ZcoAoDH6iwCHwCV+MJiDRnyvmQ4Q5W0eZ8oKNr3F9h34vqhp5HY5Yg+YG4JnyapBcuil64lGw/Wp2dVY/ZMG9uE5REHFXjaNse/zHrlFRwYdn4diV4VWrkjJf6GhudHk0xwngVk9KKtffhF05r+BTxTt7M//HmztG3ARjcGbc2q0WYs+M499Vfmfh+/klBgDOs1gmHgSmOVwXwikDFRkcOTZ/zYa/L+WchZ6Z6G9eSx5Jo9Fb5uoW0xGKUcr6KmBQuYLXc1WmyeUoTq35nDQm6+HBZRlmJzrpmIP7EYZKv9+dlI3TUbDhQviTAOq0wVDfCWePLTPRKNY85qRm9KLaeJegDINJ0B755Eta8U9DvHGxnpiMtta2vfYyGtImPLgB3CZvEdLg/5EpHVRW5APmhnAF4qvRHtTZHS8Ah3ghLU3Xc8xLP/BEb4bVutUVYPAPpZel7EgXavXJoH6Wia0vn7zDqZ+5u0hf7Fk94LlqqeZowDZBuLQgrTargqiSDBwU3A3NC9tZOJIX9SgHiJOQy3LuWwRsfEhdjtLw89R56DmF2KRo/a7vquckQlZYJvfa+p1NKqwHA8WQ7zr2hFZsbDjMpBGOuTM7v3PJ+6iYyh42JKBlgcJi0LLB9oNbO3RsqstkyXjocUeVSf3Qrd8nWtSpZx0JJY7HE8tyasuu5JlRuui2C3+D6ftiKfrplwteDfXMD3CVVnRF7dzvlmJ1FpogVT5ZOXH9QMvJzXJI85eVfH3SF830P/rZFADKP6Bsn6q7ySj0XrvKW8AvGsDhMbmk8tsAAAAAA=",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 1,
+    "ads": 0,
+    "loc": 1,
+    "content": 1,
+    "sens": 0,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {
+    "sell": "Google does not sell your personal information.",
+    "ret": "And some data we retain for longer periods of time when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping."
+   },
+   "reasons": {
+    "sell": "Google says it does not sell your personal information and does not \"share\" it as the California law defines it. The label lists no sharing with other companies.",
+    "ads": "Authenticator shows no ads, and the label lists no advertising purpose for any data.",
+    "loc": "The label lists no location. Google's policy says it can tell your general area from your IP address.",
+    "content": "Uses the camera to scan setup QR codes. If you sign in, your codes sync to your Google Account.",
+    "sens": "The label lists no health, biometric or financial data.",
+    "ret": "Kept until you delete it from your Google Account. Google says some data is kept longer for security, fraud prevention or financial record-keeping.",
+    "ai": "Google's policy says it uses publicly available information to train its AI models. It doesn't say whether your Authenticator data is used."
+   },
+   "optOutSteps": {
+    "ret": "Translate app > History > Clear all history; myactivity.google.com to delete saved activity."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Activity controls",
+      "url": "https://myactivity.google.com/activitycontrols"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Google Privacy Policy (effective November 30, 2026)",
+     "url": "https://policies.google.com/privacy?hl=en-US"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.authenticator2&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares no data with other companies. Collects account info, device IDs and app activity, and optionally photos (QR codes) and contacts. No advertising purposes listed.",
+   "breachesChecked": false,
    "breaches": []
   },
   {
@@ -4769,6 +4983,67 @@
    "breaches": []
   },
   {
+   "packageName": "ai.x.grok",
+   "name": "Grok",
+   "developer": "SpaceX Super Intelligence LLC",
+   "group": "Work and productivity",
+   "color": "#000000",
+   "domain": "x.ai",
+   "icon": "UklGRgoEAABXRUJQVlA4TP0DAAAvf8AfAAUlWtsOSdI7q9nZtm3btm3bbNu2bdtdtm3bVVmdXdP1DiK++OP//9j2iej/BOCwW+8MuukI+DQEfMPbAde2FMHeWopgbyKCvZE/B1szIxDoreyEla/8tG/ffq8foUEX+YltXpwfV9ND946y/ROP96OLTIRVB6SEqbJt91uquknCog9E9FJ9+yoVpx4gudger+TS76TbvVwTJtkNW56dSR0jZHf3kuR0W6yjrhMEd/eSZA/seFMztQ1/4/IYHdfZYSS1rRoI18fofL4VtlLX7Hfg/hidy2HDVKpszt69ZtrEqct3pTe4RV4E4WN0XWmDAnoOR/eHvE9kmD1rIX6R7m9YIJ1ec36Cyt8gf5FCmL+LHtNugYYfUVhr3ljKm16Fjh9Smm7c7ZRvhpafUbzbuDbZt9DyS8p3mraJ0vBD0PJLelxn2PWUhk+Fll/SLjmih6DlN/S806yXKf0BWv5M77vNKpBsgpY/U2GSUXdS2AAth1FlpVERkre0GEalnUYdEqRCx3F0ba0S0aR+FN6qw1g6//0LgBLJVwbFCTKg4Vg6F8FRstCgkOBzDcbSeRGc0wQp5txI9xD8n0zHjifg2k/QYs5YwW7/ptIxDlIBzdkr+N23mXQcBHGx4C9jigTwexH/X3MM5FsEi41pcGv0axH/vxlehwn2GtPrlu3TCpI8+CE8vyVINYbue/xZQZK5UCmoNG+7LytIcjr8qTFvlR8rSLbcjeBaTzICqm2yXd0Gkn8iAPYp20VWQP0DgixjWtzyVe0nV8PHAYIIY6rc2hRFMfQ2/FwrWGdMlBvVxDEN/mYJhhqzUDBeRSLHw+cewYnGvClIV5DWeRV8/ojuYZh7yI3esmPhe5Qgw6AswQIviYPgP4WzDJoiCHmYfzX8nyWByQLOFj0LHbsFRUYlCyjSciWFk4x6X5KhGYWHYHZIwElalUo2GhYl4VsaraMUhk8Q8QltBlO62rSvZdTlS0pDMP0y2aeafEPxz8ZdLum+HXrOoDgBxn8iaIKmsRR3wPyxboXQ8+MOyh+2QKRLDLQ8J4Ue+8CCIafl8HjUp0reSKbXWbDgJ3QcDfmFUWTXrt89vL+hhZ5XwIYFDp9B/G4WXRtSds0fN2Tk1K1RVVQ5HzZ8mSQPPATpwErqOhRWrCPZBOm8duoafglWXEayCMIZ1DcbdnycZBzEm3TpHQ1LdpKr4PGUdC0iYMsSchy8P5bmW/x5sGUs+QWUXrrnoA89W8+ANVfx4INQ3ifxgJJwwl+w6Fy2wt+n5sfXierjF70Aq45lKbR8uk//Af37PA37jmUyAn0w1yLQf+IkBPp3/A6B/jqfRqA/1IZgPzIHAb8UAf8QDrsVAA==",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": null,
+    "ads": 1,
+    "loc": 2,
+    "content": 2,
+    "sens": 0,
+    "ret": 0,
+    "ai": 2
+   },
+   "noOptOut": [],
+   "quotes": {
+    "loc": "We obtain your consent prior to collecting precise location information.",
+    "sens": "We do not aim to collect sensitive personal information"
+   },
+   "reasons": {
+    "sell": "The policy doesn't say whether it sells your data or shares it for advertising.",
+    "ads": "The app shows no ads and the label lists no advertising use. The website may use cookies for targeted ads.",
+    "loc": "Collects precise location only with your consent.",
+    "content": "Keeps your chats and the files, images, audio and video you upload.",
+    "sens": "Says it doesn't aim to collect sensitive data, and doesn't use uploaded images to identify people.",
+    "ret": "You can delete conversations yourself; deleted ones are removed within 30 days, unless needed for legal or safety reasons.",
+    "ai": "May use your prompts and Grok's answers to train its models. You can turn this off."
+   },
+   "optOutSteps": {
+    "ret": "In Grok: open a chat > Delete.",
+    "ai": "In Grok: Settings > Data Controls > turn off Improve the model."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "xAI privacy portal",
+      "url": "https://x.ai/privacy-portal"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "xAI Privacy Policy (last updated October 27, 2026)",
+     "url": "https://x.ai/legal/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=ai.x.grok&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares photos for fraud prevention. Collects photos, device IDs, search history and app activity. No advertising purposes listed.",
+   "breachesChecked": false,
+   "breaches": []
+  },
+  {
    "packageName": "com.grubhub.android",
    "name": "Grubhub",
    "developer": "Grubhub",
@@ -5587,6 +5862,69 @@
    ]
   },
   {
+   "packageName": "com.kalshi.mobile",
+   "name": "Kalshi",
+   "developer": "KalshiEX LLC",
+   "group": "Banking and finance",
+   "color": "#00D991",
+   "domain": "kalshi.com",
+   "icon": "UklGRmwEAABXRUJQVlA4IGAEAADwGgCdASqAAIAAPm02mUikIyKhI5SYsIANiWNu/HyZVOZiANYU6B+OXM37W9+tUB5bfHn+n81fqA/Dv+A9S3pAeYD9QP1s7AH0gfIB+nvWMegB+ynpn/tj8Fv7qfs77Sv//eZrAvyrWl90HgXpFPjPQc55nqjgYLPTvlFZ61BReBRS9rK9KXTDuROg0pBL551IOdNTjrfXexrdznT6cf6IsTIjs9qFN8/4Ib5YcGs92D3BVDIZN8mURrURnniGtNOAlgezbNFOpBgF0HWy8g48fAqypZANRVpagovAopeEAAD+/V/H/5z/+fhfn4Xzm0Au6ixvAT3F28ZJ0k/oEgvcZRpQHCutFH4vrCdYkW7B4gWnwr5jK+k/pBSsCB6oHkyrYOMf+e09csj8HUKPpoOTEfHpgcP70pucYfx3Mjv6zXIpH9Zf3SKBRG/PDrEw9TMPM+T3XPNTYG2hj4sBBJZr+YgwAIXluc8mbCo87+z4dX5Bpmcl2DGP6OcTqScoS/V2cBdN/SBGBke0Asi2YL4q6Psd1GH/nCXP6kwPEGUBxe7EDQWxe3b0KpHqfjZH5ukhX3k1K8MteCajU1cadftl/O8BE3w85pW2jKCrR0bIjXupzrf8y1Tv6QspR5b8Gv/YtxQ9a3O3Tn68dZmY3HhshGX0o9Z39D8DjTT/l7/9WCOJeevwOOa9sZjLh+j8c9kfmVPLbb0iXdzMs9JctnLHG4y8lah98ORCirAIe95R2nYMDDIy9NryNxcvLR5h/+Hvl01+HHCM4DgFBunhZGWy0nhX9Xh8GTbD56SsYpjSwPRsXmMm9LdZ+ZaCMYOfht0fHxVdFfyVCVQAF13s78XBJuPOAAT8cBxR/L57PbtOMJ0Ji5Q66wawnm3KfUAj3v++uPcWTNUvCiV+8i0lo1+AkumBU/RTCxpDWjf5vqxexPIgcybG6JCNevStwn3dfz/6WfAn44ufw4e74mHjD/f4sZDuE4fys+Z04IzAzGloSyPT99YkZ2hWGd/Vr5dE1bHicfPC8aClYVLg0LK3ULipCMPfQCtg+lujC8QBfE07JHxviYKAItp5eF+l0rYFwYglcBrZGdH0l11YkOlz2mYKvDRZBa9ZSuXPt34jjmtd1r+qKM2SIUF5pTLCVLzhKeN9/Yh/tK40a9L4pHnPmSNbwEDWV6DYJTUOwYnDu2GkLb7a+RYSvFK+sYLYSe858rbXRrPQ14Uu8sOeTCbWNAbgXfsxnHlZz+JB8siS4P+6FurYPx/siOuE1ZM5YU5kbktNkY15o9hYrP4mAYRHy4boj3QeAY/5M6jtLS4/1NqtW8L9VbZ8LGg62knuvvlb3QxtoL7v+s5swyqmuZU1pTidp3278K5O7p+wh/R49xsea+WWAS39kxmGuSLBSybseWLneGcKh6agULGh/03fJKyQFw+zKqUa6WeswhZbjP5HVuodLqR6Varjv8N4Ws8VC/GD//uSpAXzw1erwAAAAAAA",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 2,
+    "content": 0,
+    "sens": 1,
+    "ret": null,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {
+    "sell": "We do not sell or rent your personal information to third parties",
+    "ads": "serve you targeted advertisements based on your online browsing history",
+    "sens": "Identity Data includes your full name, date of birth, gender, social security number"
+   },
+   "reasons": {
+    "sell": "Says it doesn't sell or rent personal information, but lets ad networks collect data through cookies. The label lists device IDs and email as shared for advertising.",
+    "ads": "Shows targeted ads based on your browsing on other sites.",
+    "loc": "Collects precise location with your permission, to check you're allowed to trade where you are.",
+    "content": "Doesn't collect contacts, photos or messages. It may record phone calls with Kalshi.",
+    "sens": "Collects your Social Security number and date of birth to verify your identity for trading.",
+    "ret": "The policy states no retention periods.",
+    "ai": "The policy doesn't mention AI or machine learning."
+   },
+   "optOutSteps": {
+    "ads": "Industry opt-outs: optout.networkadvertising.org and optout.aboutads.info."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Kalshi privacy policy",
+      "url": "https://kalshi.com/docs/kalshi-privacy-policy.html"
+     }
+    ],
+    "email": [
+     "legal@kalshi.com"
+    ],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Kalshi Privacy Policy (no date stated)",
+     "url": "https://kalshi.com/docs/kalshi-privacy-policy.html"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.kalshi.mobile&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares device IDs and email address for advertising. Collects name, address, phone, payment info and app activity.",
+   "breachesChecked": false,
+   "breaches": []
+  },
+  {
    "packageName": "com.kayak.android",
    "name": "KAYAK",
    "developer": "KAYAK (Booking Holdings)",
@@ -5638,6 +5976,73 @@
    ],
    "dataSafety": "Shares device IDs and app activity for advertising, and payment info, email and phone for bookings. Collects device IDs, app activity, searches and optional contact and payment details.",
    "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.myklarnamobile",
+   "name": "Klarna",
+   "developer": "Klarna Bank AB (publ)",
+   "group": "Banking and finance",
+   "color": "#FFA8CD",
+   "domain": "klarna.com",
+   "icon": "UklGRn4DAABXRUJQVlA4IHIDAADQFgCdASqAAIAAPm00lkckLiIhKxaJIcANiWMA1E5Qh/OPaYX5gP0l9Yb0Nbw16AHTN36B1hrIB9tokxwK4CVBDHf1x81n5f/pfYJ/VH0gPZB+qvsIfsQQr3fMK8Yb2S3Bvc7CFHik/naCTmbTkRSu6muXePN9uu7eUDbb5RkUlWB/7Ey+d+zgXSiGI84BW233qsg3RQXodzsUXBRrcr3+Sc7zRvxemHoj5YLyBzsjtJ2ZIUUYkNlXq5TIigoyAAD+88HsfV/8Q5/gV/pWJIAAeuma0XohbH02HYINevRpXoh8uwR2w1OiB2rnwpIID9Xl/cdHob1DWxS0tly41+wAbxTlU2azN/Pco4OLZDRo/CIVG7x88Oylzo9C90QnA6DaDKdVegMkT3VOZen/6UeoRfBWMKj3vRTcE5CtPL44wZlfp7t4mboXUx4YyvE6YUW6LR8F0R5EGturulCSOqvadhpzu6IjcTcVK31IFf1vBkKLme1JIJ9Ve4qStpXiwu4Fph4GoODgauLCHFKNNcvT0sF3VQUP39vmqHBW/pIyg80ThZ00tw9reByQ/xcSikdn3TkC/jmGLN2u8zDNgR7s13y/UAX729Soj7Eui/at3eKXwpiDpyrqt0+Nms+TKvhY03b1ImxewpTi2+sB1W8YcT0ttniElJdpMrISPJQ7ryEIwMpsA9r5eLEoPtCpeE0GXv/7s3bk/vp00/U3Rn1P+ns/aHPoH3Zr9SOxgTbXI3bXB1LInZVwK7XcCfw+GDAJG02bkABfztz9iIx0Rlt8y0Sx7CUK0Zm7B2m9GJ5PPUpR/1NtJzIvHOusb6h2Y7N67HGQzWl3ScmrKtNssfg8BZK1oGxwqzcoD8vNyNH/pBZZXOIyB7UVGH+8mZLDUb9iQMxf1SGyWLd3HRyCoiIWTuf6i7rvNNb0wgTGZxIoStvF8NCYn1fqyJnsjEu1ZAQUWJfzNK93+uRjdCjNRX4CrSPOiyaoN1qrVGPh2aZ1RNPwBlkWD5oMk7JwCHOUtcNRa8NljZAUwqOYpR6/O+CyMuKk9KPQnp3A1Znet9vKaUE7CbhhF1OpU0xUtdul5Vd/x5AO6ySt76OMVUTtOl4/Qwat+CtRd0fIDOuRSjyTcn3Fqb9j4/N7HJyHiHe5Bet53CoYcdB8v7Yx2YXAyAAAAAA=",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 2,
+    "content": 2,
+    "sens": 1,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "ai"
+   ],
+   "quotes": {
+    "sell": "These marketing or advertising partners may allow third party companies to access information about you",
+    "content": "When you connect an account, you authorize Klarna to read and collect information from your emails and calendar",
+    "ret": "We keep information we extract from your accounts, such as your orders, for as long as you use the feature",
+    "ai": "we use your transactional data, account history, and interaction data"
+   },
+   "reasons": {
+    "sell": "Its ad partners may let other companies see information about you to market to you. Klarna treats a Global Privacy Control signal as an opt-out of sale and sharing.",
+    "ads": "Works with ad partners on interest-based ads, and the label lists app interactions as shared for advertising.",
+    "loc": "Collects your device's geolocation.",
+    "content": "If you connect an email account, reads and keeps information from your emails and calendar, such as orders.",
+    "sens": "Uses a face scan matched to your ID to verify you, and gets credit reports from credit bureaus for lending.",
+    "ret": "Keeps data as long as you use a feature or as the law requires, with no fixed periods stated.",
+    "ai": "Uses your transactions, account history and app activity to train machine learning and AI models. No opt-out is described."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or email privacy@klarna.com.",
+    "ads": "Phone: Settings > Google > Ads > Delete advertising ID."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Klarna US privacy policy",
+      "url": "https://cdn.klarna.com/1.0/shared/content/legal/terms/0/en_us/privacy"
+     }
+    ],
+    "email": [
+     "privacy@klarna.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Klarna US Privacy Policy",
+     "url": "https://cdn.klarna.com/1.0/shared/content/legal/terms/0/en_us/privacy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.myklarnamobile&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares app interactions for advertising. Collects device IDs and app activity for advertising, plus optional photos and in-app messages.",
+   "breachesChecked": false,
    "breaches": []
   },
   {
@@ -6549,6 +6954,72 @@
    "breaches": []
   },
   {
+   "packageName": "com.azure.authenticator",
+   "name": "Microsoft Authenticator",
+   "developer": "Microsoft Corporation",
+   "group": "Utilities",
+   "color": "#0078D4",
+   "domain": "microsoft.com",
+   "icon": "UklGRnYFAABXRUJQVlA4IGoFAAAwHQCdASqAAIAAPm0ylkakIyIhLBgJaIANiUAa1L3r68MPxXJNcSx7X9PIHOg5QD1IeYDznf7N6rfQA/wHUG+gB+2Ppxey7+4/7b4jz/h+sVIolr8a4qCRZ+hP9Ieej6i9F3rPeil+yxu/bXlKrGUsNA9Qzf7JAowMkRvQp0bp8gRFLPa//tor7sti1VOOeM0aGrLpyV7S8Eq/CuXrHw38JakkLMTcor4y34Y4Z0uNz/0+P1ZaqlsBQoXw5a2FhrLxQ/QiQgEu3Px6KD3UK9doN2azkuFyB5Upr2oR2EP1ECHvb7NBtaUh0jZeArrSHKd3IAD+/EoAApjn2feTHTQ7BsB4SulDCGyAc2+sKhLe13i+9LcITYtuVQtt87vi5R0UTIjKDwyGr1+i/Hfpxaf8AR8PdAEjTZUMMnvb1L4mj5o2tQ6i6W/uQxi/PHDZi4wyjju67G7ZYJ8X11fI9aT7DcgxImw0XiZx4IP5ah8eC2bdhg0Tc/67JHzAVzxUJSZBCgSdYp6sc+4YMejseTO7vagMFAv2yShGspfj5EpNnCejYrpfKEhYEeYwUBHRgCLeWxCPzJmzmwVuT1sXTOaijJMl3q7TLvJlKrB1X+s/w/JmlFPW5JOe5pmM1PHNAiYHrF99ue+THEl0zAhpXaWDgGJeT7GcU5/6SmSfeyQtg8YuJ8K0MWU+/9/g+7QvDf4DOUvXOF1uY0LutPYBHgrXPcmNGmCkBLqL7WNfZlyJT/3IYxnfEqafx3XdYqrsCDB+oX0ZIfvu7Gd5EmMuWF6KIjh60UWMFVNPUFxzynl4AuRb5ushpCW/U/9ExkOe7NOtgrUWDN3qPa7du0Ap+xPCliTpqCKirEqWgtFoo0KKPvrzD1k4A7iGQ/e5c3L+dBnsRnzU/+J+isOOUQzPLLrAv4fYHoe6wlLo28H7YFtNo3xjjbvVhX2as7ITTp+u5XnLME4TqPyuz1GN/pet2lkx0xauwC4poch8CBZmhIa5DBTZQv+UWwPJLm3JV8cMVQ0Pc2/gyNPkpZFsxLfHngBmjeD7w3gP7UtudLAg5r3Pp5WUrnKOYaOjkpdhVPt50R+j1uSlyjL7DEaaT3ZUSE/5VNAQS+6WhQrqgoWf8Pgo1oQPiXmama8sY48Z4E86hHySJa7t7zTsF5mRxEgtf8IPdrrbGYXdvWrMVZCKhPgdeTQEv7gGt8kI9uTdtdNLXjYv7ld6aSx35mHBLuBTbITyGK6Z2ngMP5z54p6CmNvqB1H64ObTZ9GcpkB7vDSrJOg3GPJ+X+hOBYg3A+ELCf2hYwe2KcjCxVcDonUAC0r2qeGPRb6rwI4f+aOq0o+7lLW1tob3tjpBcTwzTLOdlGp/ttt1ubU2WvEGPwiFnj11vxNAAOew2HBA1muC6tHPIDuMR0jDZoEjo6h7M4wJPXQwsAFDt7WJ00i51EaPYwqoyJHvkkMCiba53BRje0ODZG9IPKMOcTG6/u/XnWliwt0Z48i1Nw7yhXLQaztmE2A6QAZZea5q0tOOaDtgnbyIsIAk6qlR/6V9oGK8YMCqw0jX0lnzcumtv9Qg/5s2fBAf5KkM6VsbzFaFtid1TXVOOpaJWcSr5m28hFTpSPdIhCLIO/KAXLzXioj4FfnxcJIQe6y90cJTHxfi+QGK/S5YCHVtKdQJQ4tjIBqfRqVRxX17d6zYPRKd1ZnHdfDJU7JWW31foLtcPUvuI5F3/Aa9UHG9PfHcMzy88zNSw5EbiK5+6H9LO1gB00tmaA+emIY3hnoWj3ot8e/XKizVjf6CDGcGwbP4BoRmzpsBougIqLDufId9dO/lAXg1r5LyLIcSfdckyHYAAAAAAAA=",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 1,
+    "ads": 0,
+    "loc": 2,
+    "content": 1,
+    "sens": 0,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "ai"
+   ],
+   "quotes": {
+    "ret": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request.",
+    "ai": "we may use your data to develop and train our AI models."
+   },
+   "reasons": {
+    "sell": "The label lists approximate location and some content as shared only to make the app work. Nothing is shared for advertising.",
+    "ads": "Authenticator shows no ads, and the label lists no advertising purpose for any data.",
+    "loc": "Optionally collects precise location, for sign-in checks your organization may require.",
+    "content": "Doesn't read contacts, photos or messages. It can back up your sign-in accounts to your Microsoft account if you turn backup on.",
+    "sens": "Fingerprint or face unlock stays on your phone. The label lists no health, biometric or financial data.",
+    "ret": "Microsoft keeps personal data as long as needed to provide its products and for other business and legal purposes, with no fixed periods stated.",
+    "ai": "Microsoft says it may use your data to develop and train its AI models. The privacy statement doesn't describe a way to opt out."
+   },
+   "optOutSteps": {
+    "ret": "account.microsoft.com/privacy > clear activity data, or close your Microsoft account."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Microsoft privacy dashboard",
+      "url": "https://account.microsoft.com/privacy"
+     },
+     {
+      "label": "Microsoft ad settings",
+      "url": "https://account.microsoft.com/privacy/ad-settings"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Microsoft Privacy Statement (last updated November 2026)",
+     "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.azure.authenticator&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares approximate location and some content for app functionality, not advertising. Collects precise location optionally, for security checks.",
+   "breachesChecked": false,
+   "breaches": []
+  },
+  {
    "packageName": "com.microsoft.emmx",
    "name": "Microsoft Edge",
    "developer": "Microsoft Corporation",
@@ -6616,6 +7087,74 @@
    ],
    "dataSafety": "Shares approximate and precise location for app features, and user IDs for analytics. Collects optional browsing history, payment info, contacts, files and voice, plus user IDs and other info for advertising.",
    "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.microsoft.office.excel",
+   "name": "Microsoft Excel",
+   "developer": "Microsoft Corporation",
+   "group": "Work and productivity",
+   "color": "#107C41",
+   "domain": "microsoft.com",
+   "icon": "UklGRkoEAABXRUJQVlA4ID4EAABQGACdASqAAIAAPm00lkgkIyIloQuYsA2JQBqJxov7UMhRMyekDbq+Y3zgPRt5wHUuegB0yRtAaX2Zv5APpjUGiZLB/Q/m2FKv6PtJNs+XVDtqJe6tKy72PVamtalF5AM5YKbx3dOGzjdJielHs1yffgXDUtt/dZLyi3UKPRkLNML5seG9zCxqQ+mFckhZ8BFWT8JoytshohsOzvoDRKgO1G+tA/B73GymLUnyXCdpUzE+D1+p+qAqSu4XyjAoW0r9XeLoUP8cffgRiAD+/EoAACCkdoSD3z+NSlBc/UoH18j/OIqiJATP1Bff+97skuSY7Z+oL73LH7UO+bFSHVuxUH8sLODyJOtFT7D/JRIwnypcox47Oub605IS0kNbp3aKozudZVzLwZ5gNDPfPJpU5e8zKlC8BZZJFPCsiLuOvxJFoegAhm2uGqmpcNUJTFuHPF2ja59m1HgwdcMen1cICC1qnSblBe6jUgVrOShe3gyxCFyVOdEFMRi0UqWGSYBQmQA7/yQD1BotSA/VmaqnaYUEH435yAfYH8PPNureVeIQb9a29zz0MDlP+dE8TvwerQZQyUzBsjEjAcdwzVLxh31Y/S3jeeU+wbaRDAHCKrIIlPvl4CmGQ8uK+z6QqbZpjsYX6EMY669SCWHt2/0DStpGwKP73MXLmg7PJRCwR9K2s/zrFU1uNGqL3sJW6q0FPaiREjpXwP/Oet63C5gblU+Z3PMAi5b5m4fzP/WDwzW5qnAl7fO4/mWy9C3rb8Z3dT+ODvOqkMMuL+whdlubRKv3QNgsFf8yms/8xxZUskaTKIfH8YmHMHO4LVPpRD07rgNVdzhvT2eFwlMIS2iqPmF9lzGAjC7aTcn00oq18S9VspLH9n2AUqP9JhVyv1cJLscSiV56UPqdm+flCxj7PhBtjZE1A2Kn5o2lzdZeTRY/5Y78z39fhEqoug1JCyG2pUIUyRnh0l8riM5djuOfQ4QfRSCgdgbRSh/J6c79jNCl9Xr41eWv/VjktC6WRoRzUTTe+j2FtzUs5hs8Wg7hUWrPfz/0ROlJno6xvfkwH1XLAnMpy/OggMoXhGES2YA/UM0Dz8njJfiKYutfn+7xQSmNT6Fb5fqdI/b2Q6qtqeof0Q7lOfmcR7+0sn+ygVKe/132iHabOGh32LPnAnFLgZoOwn7Lt7NntY26KTe87dQv/i7LiDCvcFYa5twM/U15z1LOFwB3JRHOua1ltL3UZNpkxtMLsIvMVsUuMqyAst+S5t74JR8UFytuvNw1GUqWvDKKKoHU4MknriS34k81DfjPfoBvEtyR+1Hay1FHbmcx3q3bFw8MbRtj0qDhpR9nc2/ewdua7MyNNtR3UV/vIGQ7GRSsF0ewuHKY4MqoLNRyNbApUH818URaN7jRmbyO7KgmmfKLFE/+cFP/IRZ/WH2ykwufPgAAAAAAAAA=",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 1,
+    "content": 2,
+    "sens": 0,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "content",
+    "ai"
+   ],
+   "quotes": {
+    "ret": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request.",
+    "ai": "we may use your data to develop and train our AI models."
+   },
+   "reasons": {
+    "sell": "The label lists approximate location and device IDs as shared with other companies for advertising.",
+    "ads": "Shares your device IDs and location with others for advertising, per the label. Microsoft offers an opt-out.",
+    "loc": "Collects approximate location only, though the label says it's shared for advertising.",
+    "content": "Stores your spreadsheets and files, and can access photos you add.",
+    "sens": "The label lists no health, biometric or financial account data.",
+    "ret": "Microsoft keeps personal data as long as needed to provide its products and for other business and legal purposes, with no fixed periods stated.",
+    "ai": "Microsoft says it may use your data to develop and train its AI models. The privacy statement doesn't describe a way to opt out."
+   },
+   "optOutSteps": {
+    "ads": "Microsoft ad settings: account.microsoft.com/privacy/ad-settings",
+    "ret": "account.microsoft.com/privacy > clear activity data, or close your Microsoft account."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Microsoft privacy dashboard",
+      "url": "https://account.microsoft.com/privacy"
+     },
+     {
+      "label": "Microsoft ad settings",
+      "url": "https://account.microsoft.com/privacy/ad-settings"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Microsoft Privacy Statement (last updated November 2026)",
+     "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.microsoft.office.excel&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares approximate location and device IDs for analytics and advertising. Collects files, photos, app activity and purchase history.",
+   "breachesChecked": false,
    "breaches": []
   },
   {
@@ -6886,6 +7425,74 @@
    ],
    "dataSafety": "Shares your name for app features only. Collects messages, files, photos, videos, voice recordings, calendar, contacts and optional precise location. No advertising purposes listed.",
    "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.microsoft.office.word",
+   "name": "Microsoft Word",
+   "developer": "Microsoft Corporation",
+   "group": "Work and productivity",
+   "color": "#185ABD",
+   "domain": "microsoft.com",
+   "icon": "UklGRtwEAABXRUJQVlA4INAEAAAwGwCdASqAAIAAPm00lkgkIqKjo5SbOIANiWIA1fGhfx2xDmr5FvO0Ux4GOX4m3Tc8x369/tv7tPon9AD+1/0nrWPQA/aT03/ZtlwGQf/h4tV9ANMTmAf2D/G+oxou+jiJ61X1Gxk67O33Fwgr7j2d42vE+6BHNi4ls49dbn/9F1pSDoVg6uR571pVdXo3RSaVVFtNSDM9FVeKHMidfHIys7kYp+P46/apCcV3piq23ZaivnpkhsokRAcxFuOOBNKw4LNHNeZkN+4AgobQVGMDA5n9mIv+3W7gt+MOrsMMD6cAAP78SgABQ14BZankG2JBSJLTOJWWhQisCrs/JQiRdC1VbtG6zVRhgaTPcptz1/Kvxf49fnN8NgeimosKsQybp/IEOKNgMi8z9lvdEcPY8v0x4M+9s3e5RVACoWu0kaVSRDBSRQjnDrNkculMavxaASJwq9kTJDlvEysctT8PThSUzFPjcjDBT/FPECCO049TLZoEWdbGsk+A0le+oNeCMpwpYfnKUozn9BUAJ58v9o8WRphf8EsfiOtPJwPPIYn4vvGNGFXyipxAeLMyLJY/JIJfA9IlmV9RmtAP14iKhEaqvJMO4OtTgr82aKc+36R0zaaOVIe8+pxTmPWzBtY19sfR+KC02p20ggg40sJiZaNyyNjNjYz9yTOE7eB1i4+V1SZMraPWzWkBFQYt6mOwkR7niquryIAsN+6zor8Ia7HKWK+zrY7SHzNeTcwUlhucEuzI5E/58qewxZ5WPfO4a6BqhcKD9DzWeep1SMeo0TV4ZL7vcrybW/X+uWTwCt8FdogF+XQV8ElvnPdyWQDoLG9XDuOgJ07rBIn3NB85N9IctD8E9GESJHtGK0aqv22uqd+BqR9lL4rXLZFGzG/2I6WzvQ5iSMUM+f5gj4Rrv+lKb9wy3qN+EjfPjx1NZ0uientO9AeIwodPXmnnz+/o21MtCgzBoBspP0wSFyhxd5bxnVDOOiQlmHYcNbBeU6KzyezJ4JBr8xFRDo5SZZ5Eaguod3Rt9ZgxUuBNnFbfcwTHHBEO84jfCok6vQZ9cyN8qArLnDd0gdai+ZSqV5pN05R6oQgTqbhgxj7hawop5X+at12D485nmLw/ErGANBOAOj98M0CtQgK12c2mB6PatTlPjP+pDP/g+wrhWY1kbWMCFNnGB+f4PPu4+TnmjxuflhUq2Y0DKwB8QmB+mfKYEdW37LF7cAUOfT5+vNYOhY1imKubYJoPJzdna6mMfO9tUT0cRGjBMPVpaUJb6x92lpXojD39H/+yrMzTik/4ybf7Cybb6Hy/S5xXcOJz5zHb17+nrngRj6C8uuOFl7eutRQC3XnGPqhC1Is23uAdVhxR6e0ixd9BVI1ODHzmGZTKPzyfArDdBeJPUVf2eP6lkrqDGbX60tj6FJ+/Dg7/EwZoFY9I1U824eKtP6b27PfrD8lYgk9mCjOBkcEBvVfVOkQqkpvNcibXtGrjI/ygl90v9JE05k6nf6wHRoZd8nH/tj1Pg9gCwGGY1RuZ7u1TEuySPAEAy0xRkRgNbm+/sXfHWOcE7Clr62oktFowE/WKm283eHhXtwYqgl5Dlll5ut5KwANJ9sZfB0zmkc27Om7CI+t57F/3AAAAAAAAAA==",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 1,
+    "content": 2,
+    "sens": 0,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "content",
+    "ai"
+   ],
+   "quotes": {
+    "ret": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request.",
+    "ai": "we may use your data to develop and train our AI models."
+   },
+   "reasons": {
+    "sell": "The label lists approximate location and device IDs as shared with other companies for advertising.",
+    "ads": "Shares your device IDs and location with others for advertising, per the label. Microsoft offers an opt-out.",
+    "loc": "Collects approximate location only, though the label says it's shared for advertising.",
+    "content": "Stores your documents, and can access photos and voice recordings you add.",
+    "sens": "The label lists no health, biometric or financial account data.",
+    "ret": "Microsoft keeps personal data as long as needed to provide its products and for other business and legal purposes, with no fixed periods stated.",
+    "ai": "Microsoft says it may use your data to develop and train its AI models. The privacy statement doesn't describe a way to opt out."
+   },
+   "optOutSteps": {
+    "ads": "Microsoft ad settings: account.microsoft.com/privacy/ad-settings",
+    "ret": "account.microsoft.com/privacy > clear activity data, or close your Microsoft account."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Microsoft privacy dashboard",
+      "url": "https://account.microsoft.com/privacy"
+     },
+     {
+      "label": "Microsoft ad settings",
+      "url": "https://account.microsoft.com/privacy/ad-settings"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Microsoft Privacy Statement (last updated November 2026)",
+     "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.microsoft.office.word&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares approximate location and device IDs for analytics and advertising. Collects files, photos, voice recordings, app activity and purchase history.",
+   "breachesChecked": false,
    "breaches": []
   },
   {
@@ -8636,6 +9243,70 @@
    "breaches": []
   },
   {
+   "packageName": "com.newleaf.app.android.victor",
+   "name": "ReelShort",
+   "developer": "Crazy Maple Studio Inc.",
+   "group": "Entertainment",
+   "color": "#E50914",
+   "domain": "reelshort.com",
+   "icon": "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",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 3,
+    "content": 1,
+    "sens": 0,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {
+    "sell": "We do not sell personal information about our users or players.",
+    "ads": "in combination with information they have collected about you when you use third-party websites or services",
+    "loc": "we will also collect your exact or precise location",
+    "ret": "We will retain your information for as long as it is needed to achieve the purposes for which it was collected."
+   },
+   "reasons": {
+    "sell": "Says it doesn't sell user data, but gives you a right to opt out of \"sharing\", which means it shares data for ads. The label lists no sharing.",
+    "ads": "Ad partners may combine what they learn in the app with your activity on other websites and services.",
+    "loc": "Collects precise location with your consent and passes it to ad partners. The label lists only optional approximate location.",
+    "content": "Keeps images, audio and chat you choose to add. It doesn't read your phone contacts.",
+    "sens": "Doesn't describe collecting health or biometric data.",
+    "ret": "Keeps data as long as needed for its purposes. Data for legal claims is kept at least 5 years.",
+    "ai": "The policy doesn't mention AI or machine learning training."
+   },
+   "optOutSteps": {
+    "ads": "Phone: Settings > Google > Ads > Delete advertising ID."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "ReelShort privacy policy",
+      "url": "https://crazymaplestudios.com/v/privacy-agreement.html"
+     }
+    ],
+    "email": [
+     "reelshort.support@crazymaplestudio.com"
+    ],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Crazy Maple Studio Privacy Policy (last updated October 20, 2025)",
+     "url": "https://crazymaplestudios.com/v/privacy-agreement.html"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.newleaf.app.android.victor&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing with other companies, per the label. Collects approximate location and name, both optional.",
+   "breachesChecked": false,
+   "breaches": []
+  },
+  {
    "packageName": "com.ringapp",
    "name": "Ring",
    "developer": "Ring LLC (Amazon)",
@@ -8850,6 +9521,71 @@
      "month": 7
     }
    ]
+  },
+  {
+   "packageName": "com.roku.web.trc",
+   "name": "Roku",
+   "developer": "Roku, Inc.",
+   "group": "Entertainment",
+   "color": "#6F1AB1",
+   "domain": "roku.com",
+   "icon": "UklGRrQEAABXRUJQVlA4IKgEAADwGwCdASqAAIAAPm02mUikIyKhJBYIuIANiU3cLn14Aa1z3n8gPYsqf913KwwHZFjV/3PsX8SLpV+an9hv1m91X/F/qN2AH9Q/xnWZ+hX5ZHsjf3//g+lVc4OT79kuWCxW/AZmDfrMhbqXWvI6fPB/1/LX+Vf3f/r+4N/K/6l6QHUpfruK7D2y8ps6oc+Bops6fv3fgBXsKB/MqxHBJMSUI5fVIP7iuQU2igDEvckncO+UlJO/6g3z8jb+4h5n0KrcHZgwpfYt9xC+XjrVOzvfurvo6ngWyHUMGdpS6RMvKbOqHSJ/oIoAAP7/KUl/9VR/Ko/lUe0t/wyISIRIi4x1mhAAa4lhSrbF8tvIF8R/x/zjp82BdtsT4GdnvsLIxP431dlluiTfKRF027jVFnkyJK81Gu1TqqvJ6gey//yK/0NuMp1HyizKYz/g24uwewhvYZsPv8DmaoDPNdD98A/cLC/ZW597muUsk1D9/+qO9wvaszMxskWPKpbSN0SJEbPQUOuGjjPDIP0eB5P5wpwPQebcGRNzB9UwGfOAnRVSoJnU6VsAhjHPWgGOj8iuoqrlJ5AguXFrDl7YmbBcBwT/c3KVgYvJQ4CXZ6aKgVaO7o6pQBzQIu88O0B7E3JpTQR4U/zqH8TjyCcX8thnP3+35oRIaleM8dfVF5GDM8+r3cL0Tpcppl411g0XYvkFssy88Fz8Tkmdwy09+tfb8EH4A988jMaPI6IuhjBRdx1vzOQjC/2z7jmpmEQ4lpjmn14NRb0nSbhWP/uwW1XYI9QPSfghsdy6DAcVS9cMEXlw146lfPl02rT8qqH92Ht7Yb//ugel7OcXyWK0uA0W4/FOnrtrXWo7sx0hMv7RP/kV/NiEMphpp0qMuCtEnTcvV5UOm7aWwr4NexnITRuaNGedKO3H8eTKnk41jBfBBh6kw1dhlXSnzng9Nid9Onyo0xyikuMg3DFFnehAcMlVg/H8G+6tNhhJbw8aD7j9SmtEnTt2k/SQVy48il1bNpnSKswA0Ih3SHQdk5yAb3NcF3gQbgmy83/CsXSLIi1tzPpTlB/bmb1B8UhRu3ZrXrORfD8C5u3tRrbeTBHIekHl9fzkkqsdny54T3GRuH8lr59K/Qji+qfTbh8u1gb542xGmoxdhBPe6jqsCUCoQvUfGtuKtYk4yMvZoayvJhx3rMgBDJ33d8rnG0WoVs/hBb7bVnyQFwBusoTrv5vdDrx1rU4ATeHHVXUZ1f8IEgNBl0qcjxECLxHDZmimNG/IT/RDCsOW+R7oGYzNEAEG+0dgM3Lx+e39+qYHv/Bso0M3n+O37gKksXIarEBD0sDJU9K/Z+J1/Ef7hRYgTg8jMJJU5KRFgrrDQnqKN3ZOggPDbjzBDZvEp1vjii4ljHGknqEodaYu6ZXWi1k9NFS2oObEdB9+zA4wIJpFdGc+KU9l0fvSZYwf+8NA2ueHtQ+b3MGmr6bwCS1jSPP/e1Dnap+BepSFptIUElO8AF7GAF0JzBc76H1Ixy6PbB2CxUxz+jtq7q6Q/iDVqnlp75anZJp4P9NpRXN1z7x1C++cOwsvSK+Ssg0AAAAAAAAA",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 3,
+    "ads": 3,
+    "loc": 2,
+    "content": 2,
+    "sens": 2,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "ai"
+   ],
+   "quotes": {
+    "sell": "Roku has collected, processed, disclosed, shared for cross-context behavioral advertising, and sold each of the categories of Personal Information",
+    "ads": "We use your information to show you ads (including personalized ads) through the Roku Services, on Third-Party Channels, and on third-party websites",
+    "ai": "data collected from you or your devices may be used to improve Roku’s internal machine learning models"
+   },
+   "reasons": {
+    "sell": "Says that in the past 12 months it sold and shared for cross-context ads each category of personal information it lists.",
+    "ads": "Uses your information to show personalized ads on Roku and on other websites, apps and devices.",
+    "loc": "Collects precise geolocation, for example to provide and personalize the service.",
+    "content": "Collects and may review photos, videos or audio you upload, and voice commands from linked assistants.",
+    "sens": "Gets health, wellness and demographic information about you from business partners, and its sale list covers every category it collects.",
+    "ret": "Keeps data as long as needed for business purposes. You can turn off keeping voice recordings in Voice Settings.",
+    "ai": "May use data from you and your devices to train its machine learning models. No opt-out is described."
+   },
+   "optOutSteps": {
+    "ret": "roku.com: My account > Voice Settings."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Roku privacy policy",
+      "url": "https://docs.roku.com/published/userprivacypolicy/en/us"
+     }
+    ],
+    "email": [
+     "privacy@roku.com"
+    ],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Roku Privacy Policy (last updated November 6, 2026)",
+     "url": "https://docs.roku.com/published/userprivacypolicy/en/us"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.roku.web.trc&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares device IDs for analytics and advertising. Collects user IDs, search history and app activity.",
+   "breachesChecked": false,
+   "breaches": []
   },
   {
    "packageName": "com.dreamgames.royalmatch",
@@ -9853,6 +10589,75 @@
    "breaches": []
   },
   {
+   "packageName": "com.target.ui",
+   "name": "Target",
+   "developer": "Target Corporation",
+   "group": "Shopping",
+   "color": "#CC0000",
+   "domain": "target.com",
+   "icon": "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",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 3,
+    "ads": 3,
+    "loc": 3,
+    "content": 1,
+    "sens": 1,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "ai"
+   ],
+   "quotes": {
+    "sell": "We may share these identifiers with third parties (e.g., Google and Meta) to coordinate advertising.",
+    "ads": "display ads tailored to your individual interests based on how you browse and shop online",
+    "sens": "Biometric information (e.g., voiceprints)",
+    "ret": "within 3 years of your last interaction with us",
+    "ai": "including development, deployment, and training of AI models and services"
+   },
+   "reasons": {
+    "sell": "Lists categories of data it sells or shares for cross-context ads, including to Google and Meta.",
+    "ads": "Shows ads tailored to how you browse and shop online.",
+    "loc": "Collects precise location when location services are on, and lists geolocation among data shared with third parties.",
+    "content": "Uses the camera in real time without storing images. Doesn't collect your contacts.",
+    "sens": "Collects voiceprints and some health data for guest service and product development. Biometric data is deleted within 3 years.",
+    "ret": "Keeps data as long as reasonably necessary. Biometric data is deleted within 3 years of your last contact.",
+    "ai": "Uses personal information to develop and train AI models. No opt-out is described."
+   },
+   "optOutSteps": {
+    "sell": "target.com/guest-privacy (Your Privacy Choices).",
+    "ads": "target.com/guest-privacy, or the DAA opt-out at optout.aboutads.info.",
+    "loc": "Phone: Settings > Apps > Target > Permissions > Location."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Your Privacy Choices",
+      "url": "https://www.target.com/guest-privacy"
+     }
+    ],
+    "email": [
+     "Privacy.Request@target.com"
+    ],
+    "phone": "1-800-831-6880",
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Target Privacy Policy (last updated August 15, 2026)",
+     "url": "https://www.target.com/c/target-privacy-policy/-/N-4sr7p"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.target.ui&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares name, email, address, phone, purchase history and app activity for advertising. Collects payment info and search history.",
+   "breachesChecked": false,
+   "breaches": []
+  },
+  {
    "packageName": "org.telegram.messenger",
    "name": "Telegram",
    "developer": "Telegram FZ-LLC",
@@ -10360,6 +11165,75 @@
    ],
    "dataSafety": "Shares photos, videos, voice and user IDs for analytics. Collects contacts, location, web browsing, purchases and app activity, many for advertising.",
    "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.tiktok.lite.go",
+   "name": "TikTok Lite",
+   "developer": "TikTok Pte. Ltd.",
+   "group": "Social media",
+   "color": "#010101",
+   "domain": "tiktok.com",
+   "icon": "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",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 2,
+    "content": 2,
+    "sens": 1,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "ai"
+   ],
+   "quotes": {
+    "ads": "If you have a TikTok account, you can navigate to “Ads” in your in-app settings to manage how your activity elsewhere online is used to serve you ads on our websites and apps.",
+    "loc": "Location information about your approximate location based on your device and network information, such as SIM card region, IP address, and device system settings.",
+    "content": "If you choose to sync your contacts, we will collect information, such as names, phone numbers, and email addresses from your device’s phone book, and friends list from your social network, and match that information to users who have TikTok accounts.",
+    "sens": "Content characteristics and features, including about the videos, images and audio recordings that are part of your user content, for example, by identifying objects and scenery; the existence and location of a face and other body parts; and the text of words spoken in your user content.",
+    "ret": "We retain information for as long as necessary to provide the Services and for the other purposes set out in this Privacy Policy.",
+    "ai": "To review, support, improve, and develop the Services, and train, test, and improve technology, such as machine learning models and algorithms, including by analyzing how people are using the Services"
+   },
+   "reasons": {
+    "sell": "The label lists no sharing, but TikTok's policy says it shares data with business and advertising partners and doesn't sell or share it for ads only \"where restricted by applicable law\".",
+    "ads": "Uses your activity elsewhere online to target ads, and its ad network shows you ads in other apps.",
+    "loc": "Collects approximate location from SIM, IP address and device settings, and precise location if you allow it. The label lists location for advertising, but not shared with other companies.",
+    "content": "Uploads your videos, and your phone contacts if you choose to sync them.",
+    "sens": "Analyzes faces, body parts and spoken words in your videos for effects and features. Processes sensitive data as state laws allow.",
+    "ret": "Keeps information as long as necessary, and also when it has a business interest such as improving the service. Account data is kept as long as you have an account.",
+    "ai": "Uses your activity and content to train machine learning models. No opt-out is described."
+   },
+   "optOutSteps": {
+    "ads": "In TikTok: Profile > menu > Settings and privacy > Ads > turn off Personalized ads and Use of off-TikTok activity.",
+    "loc": "Phone: Settings > Apps > TikTok > Permissions > Location > Don't allow.",
+    "content": "In TikTok: Settings and privacy > Privacy > Sync contacts and Facebook friends > Off, then Remove previously synced contacts.",
+    "ret": "In TikTok: Settings and privacy > Account > Deactivate or delete account."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "TikTok Privacy Center",
+      "url": "https://www.tiktok.com/privacy/overview?lang=en"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "TikTok US Privacy Policy (last updated July 15, 2026)",
+     "url": "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.tiktok.lite.go&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing with other companies, per the label, though the policy describes sharing with ad partners. Collects web browsing, purchases, search history and app activity for advertising, plus optional contacts, photos and messages.",
+   "breachesChecked": false,
    "breaches": []
   },
   {
@@ -11096,6 +11970,72 @@
    "breaches": []
   },
   {
+   "packageName": "fr.vinted",
+   "name": "Vinted",
+   "developer": "Vinted UAB",
+   "group": "Shopping",
+   "color": "#007782",
+   "domain": "vinted.com",
+   "icon": "UklGRkYEAABXRUJQVlA4IDoEAABwGACdASqAAIAAPm02mEekIyKhKZKIuIANiUBdgNR1GDXBvD/lLzn/QRoP27TgPMA8//oA8wHmnf6r1ZfZLxHf859QD9gPTe9n+u3fvddj/qa4GWB9S9ZamOf3D/keoNoa+oCJ28x8q4XPfp29afrGCBIoru0C8J84q7eDRR3GszbDMOq9r7JJ6zn/PaNvwy6vZB3suKxqqpHl8WitTxCq1zZXJ13nX9B0kKqOsBDMl3CqMQYM/y5oTImRs5T419FsWueF4cIL7sj8xvAA/unzo+nUHeR1f/2Kf9FP+in88SPFC0jnNZSw4IMI8unAGFIW6vJXU8mZGb+80FOsOGjwk5XNur7zTr/8F8BFWMKj6RHLnj7BQAeFh1A7nuHm9kpinqxtpjBnf2RGUE6QNLWQCWfGmJzyd/Mee5hAGef+GytlYCvRZ5MRXDL+egw5ysPnES0oU03dyASWgi2UdNzldgHZSyHzxZy1Tkda8PgxlyeMb6WxbVB/nq/epd2X+zikyHXZ+66rxMOnn8Vb8Bv/B1F/DYJVvmOFQjCS/Fh9Sv7h/PAnLR5uizaFUEeaMYcL7p8mP/mljk6YFqk+ZU6cjOqFm87OpgeCXryk8LlinLDwBCY8+HrZxYO76hc5B/C1QXHP5dLDthgL+SOcUIuaRz7CQU5oGzMkyZluByhFwo7LteEme1mCiTTZJa2/0//y4w0HYjBrn9X2ogJlTQLVLjENEno7pykqP5PdTJwlTJYrNe/7tF1yXAQQ7yfRO5/E7sPA6u7QWIj3LhBxZqwHjUhX1azaWaq5HblsWcoA0zUSzTw+Gawl9SxAMesOBLcPfacdXVWVc5oQPvzud7hyGo/Kwof6RyC7c8pgLyDan7MJ3NXXVTHGAViIe5r4xEyFUh88A3uB8M7p0bEXC2vr1u4pn/T2dJm6NVoVfugOAm6eTABattPK/Gz2wIKSavWlDD6EY8rPQZ8OyY0U2PfHv5F+mLSODbmM+KiXsoVVj4LiSz04Q87jiwT0bhDtx08AHTx5QObfand23O/98eStmuQ7WH7E3N7rBj9/QN7JEfPeaHq6CXQpS4XC1w0yE8vaEAwbUm7HsaXJZ2F1nNTe5XecMWuuA5KthnmDzdTrT2XPYmjg0HUIGAfNCNcUc2bx29Du7UChz9l6Ii0BrW39DdUXaTmR1fcOB5s+s8BVbLSuu6P2diDBWrHVrylHxTA/cTh86RVYP23QNGioimPmPE+gQMtwBugDBR8qrgOwbZ+pIr/rMyrtp2aF+401FfpKWmnO1cYDgcrpeSreIy7pcU7MpMVjZER+nX98AY9PAfxC1wpkIAHABdXFYgBypnSy5NBD4MdmUaFR+8n4d+DvNJYRNX1S/6FzH4DqNHvoXoRRvD4j2HzAOonEer6XmRGES3WkbmQIxa0tCnWxAkKMzkB5xgigdIKAAA==",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 1,
+    "content": 2,
+    "sens": 0,
+    "ret": 2,
+    "ai": 3
+   },
+   "noOptOut": [
+    "ai"
+   ],
+   "quotes": {
+    "ads": "We also allow our advertising partners to collect certain device and technical data via cookies or similar technologies to display tailored ads",
+    "ret": "In most cases, we store your data while you're actively using Vinted, and for up to 5 years after you stop.",
+    "ai": "This includes developing tools such as internal machine learning models."
+   },
+   "reasons": {
+    "sell": "Lets advertising partners collect device data through cookies, if you agree. The US section gives you a right to opt out of sale and targeted ads.",
+    "ads": "With your consent, shows personalized ads and lets ad partners track you to show tailored ads. The label lists IDs and location as shared for advertising.",
+    "loc": "Uses location based on your IP address. The label lists only approximate location.",
+    "content": "Stores the item photos you post and your messages with other members.",
+    "sens": "The label lists no health, biometric or government ID data.",
+    "ret": "Keeps most data while you use Vinted and for up to 5 years after you stop.",
+    "ai": "Uses your data to build internal machine learning models. No opt-out is described."
+   },
+   "optOutSteps": {
+    "sell": "Vinted: Settings > Privacy settings, or Cookie Settings on the website.",
+    "ads": "In Vinted: Settings > Privacy settings > personalised advertising."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Vinted privacy policy",
+      "url": "https://www.vinted.com/privacy-policy"
+     }
+    ],
+    "email": [
+     "privacysupport@vinted.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Vinted Privacy Policy (last updated February 25, 2026)",
+     "url": "https://www.vinted.com/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=fr.vinted&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares device IDs, user IDs and approximate location for advertising. Collects in-app messages, payment info and purchase history.",
+   "breachesChecked": false,
+   "breaches": []
+  },
+  {
    "packageName": "com.usablenet.mobile.walgreen",
    "name": "Walgreens",
    "developer": "Walgreens Co.",
@@ -11458,6 +12398,69 @@
    "breaches": []
   },
   {
+   "packageName": "com.whatnot_mobile",
+   "name": "Whatnot",
+   "developer": "Whatnot Inc.",
+   "group": "Shopping",
+   "color": "#FFE600",
+   "domain": "whatnot.com",
+   "icon": "UklGRmYEAABXRUJQVlA4IFoEAADQGQCdASqAAIAAPm02lEekIyIhKhWYuIANiUAa03RPTvyZ/GbrNuPcYGcR+9nKr2gPMA/GTqAeYD9h+ql6AH9A/x3Wn+gB5Wv7VfBj+5HpAf//OWv7H2Yf3Wu53wZVj0DGlY5POj+jPOP9Eewb+tPV6/ar2PP2xLBOG3VV5PpB73FPMrHCLcMvXvBNlQYYuF/blCRoy5msWEPhSkezAm1d2/w3GwzcBupHNvUBAZ89+qgWwoj9s/tlGMDE/saQAlkvxl1wwq2ZsRtnts/xH9JGyAiuGG3PgAD++8CqMlCO+NABv1Zv7QXdBlsUFI7/mX/1jVHZZ1ivNhjqJdcXeflJggWERDjGSaGfP+QenilvK+jmVVGFgVuHaueDK5HcsSK4liMyzlNWzaV/LVqT78tau5KjJPahURMl/Z/0WlSLqYuXdg54/o+kFM0vY+N7oxDXvTVZPj7bv6Nbh2MjQFIdSiLt9KH5LvNhWeay/m+rx4hPmrSX9MTBtKJ9lq7JTHNm6i9/SQB9D8RhZ+/1ty0HtXv8RaMFoS/SE8mg96l2zYoON3evTomK+c92psNVH4Phs+AMb4bfUv06joTveqonKvkzn2Jv+cwkZwoQ4oc8++QAmDcIHbcukrZwe+W6z1pqa303z/gwsawFBzsO5zVNNu+N0b+zY/7tVXw0Nnk8k6BFYUAlRfEbGTfXyi1kKQE/iJbrTrZQtolDo8MofQaRhcIAdKOwkEQSIx3PGJUm9pfYVvB+0bNXdpb2q7sv/8e/4R3StjPaaK+D02OJV3zqem1sGNFG8BqO4c79SvHFStgtiymsPoCiEBG64LXP/IOeGY4ahUQnx428252kCCHCAcRWlEwjxO/8ST2+SFv9Ww8SQrVf0p4IPFBvfAlu2oRTno0sN8+fjDTRTEkbBtQiVcGFlP+ljnqOleC2zJBD8fNyLc4Aiw5lK9U96vYFoLYYDRMKQwIFJHsizjEon7rD1zlgp7f/jcP+b2tMpDphtMHlkEhu9QvTM/iaOIsu0RgBoAjr6mhLqM/xUyunnZuB3IwKDxm098hMahNsIcxCs40w1iN0LoY6LgjCU5GIFggQq6vNq6NbSYyrbf7c9itZrF/praHigwfeALfYHd2bk0Wev4qR9V6V+ZuGydteky6EDF2+vWH+Ed8AIHWdNH/2jA1bITV3//n24FEhudnSYCn9lzAmIv/3771HTDpbYZ7Yyc5Hoydb0Qf801YHyF6g+5iihyjvYEKV39RPR+9dXQHHWYs/t/zDzTdvMTUrYoQ+RR+3mKh3kIePw4ofkDUHpXdkpiVubGSolszNdE/8zf1GEsXGXH3nuQDheRSfCHHvvZVNj0KxpM5cp0sidKZuGPQQu/xZX4ljdsxOeBE3TOok8vFsaiKmJu459HCBuD/A+cNUinzA+mKfB091DdPT2D3Xl7DPn6b1PNR6wL/m8PmYB6PRz8q//Z4/Esz2x1jDctywAAAAAAAA",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 2,
+    "content": 2,
+    "sens": 1,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {
+    "ads": "This is also known as interest-based advertising, targeted advertising, or sharing for the purposes of cross-context behavioral advertising.",
+    "loc": "We may request to collect precise location-based information via our mobile application for shipping verification and address lookup.",
+    "content": "When you stream on our Services, we record and store your streaming session, including your image and voice, for a limited period of time."
+   },
+   "reasons": {
+    "sell": "Says it \"shares\" personal information for cross-context behavioral advertising, as California law defines it.",
+    "ads": "Uses interest-based advertising, custom audiences and cross-device tracking to market to you.",
+    "loc": "May ask for precise location, for shipping checks and address lookup.",
+    "content": "Records and stores livestreams, including your image and voice, for a limited time.",
+    "sens": "Sellers must give a photo of a government ID and a tax ID number (such as a Social Security number) for verification.",
+    "ret": "Keeps data while it has an ongoing business need, with no fixed periods stated.",
+    "ai": "The policy doesn't mention AI or machine learning training."
+   },
+   "optOutSteps": {
+    "ads": "Email privacy@whatnot.com to opt out of marketing use."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Whatnot privacy policy",
+      "url": "https://www.whatnot.com/privacy"
+     }
+    ],
+    "email": [
+     "privacy@whatnot.com"
+    ],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Whatnot Privacy Policy",
+     "url": "https://www.whatnot.com/privacy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.whatnot_mobile&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares voice recordings for app features. Collects name, address, phone, payment info, photos, videos and app activity. No advertising purposes listed on the label.",
+   "breachesChecked": false,
+   "breaches": []
+  },
+  {
    "packageName": "com.whatsapp",
    "name": "WhatsApp",
    "developer": "WhatsApp LLC",
@@ -11519,6 +12522,69 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects location, user IDs, device IDs and app activity, some for advertising.",
    "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.whatsapp.w4b",
+   "name": "WhatsApp Business",
+   "developer": "WhatsApp LLC",
+   "group": "Messaging",
+   "color": "#25D366",
+   "domain": "whatsapp.com",
+   "icon": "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",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 1,
+    "ads": 2,
+    "loc": 2,
+    "content": 2,
+    "sens": 0,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {
+    "loc": "We collect and use precise location information from your device with your permission when you choose to use location-related features, like when you decide to share your location with your contacts or view locations nearby or locations others have shared with you.",
+    "content": "You can use the contact upload feature and provide us, if permitted by applicable laws, with the phone numbers in your address book on a regular basis, including those of users of our Services and your other contacts.",
+    "ret": "You can delete your WhatsApp account at any time (including if you want to revoke your consent to our use of your information pursuant to applicable law) using our in-app delete my account feature."
+   },
+   "reasons": {
+    "sell": "The policy doesn't mention selling. It shares information with service providers and the other Meta companies.",
+    "ads": "The 2021 policy doesn't describe ads, but the label lists device IDs and app interactions as used for advertising.",
+    "loc": "Collects precise location only with your permission when you use location features like sharing your location; approximate location otherwise.",
+    "content": "If you allow it, regularly uploads the phone numbers in your address book, including people who don't use WhatsApp. Messages are end-to-end encrypted.",
+    "sens": "Doesn't collect health, biometric or financial account data beyond optional payments.",
+    "ret": "Keeps information as long as necessary. Deleting your account in the app deletes undelivered messages and other information.",
+    "ai": "The privacy policy, last updated in 2021, says nothing about AI or Meta AI chats."
+   },
+   "optOutSteps": {
+    "loc": "Phone: Settings > Apps > WhatsApp > Permissions > Location > Don't allow.",
+    "content": "Phone: Settings > Apps > WhatsApp > Permissions > Contacts > Don't allow.",
+    "ret": "In WhatsApp: Settings > Account > Delete account."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "WhatsApp privacy policy",
+      "url": "https://www.whatsapp.com/legal/privacy-policy"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "WhatsApp Privacy Policy (effective January 4, 2021)",
+     "url": "https://www.whatsapp.com/legal/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.whatsapp.w4b&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing with other companies, per the label. Collects device IDs and app activity, some for advertising, plus optional contacts and payment info.",
+   "breachesChecked": false,
    "breaches": []
   },
   {
@@ -11825,6 +12891,79 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects purchase history, web browsing, location, search history, installed apps and contact details for advertising.",
    "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.google.android.apps.youtube.kids",
+   "name": "YouTube Kids",
+   "developer": "Google LLC",
+   "group": "Entertainment",
+   "color": "#FF0000",
+   "domain": "youtube.com",
+   "icon": "UklGRqgFAABXRUJQVlA4IJwFAAAQHwCdASqAAIAAPm00lEckIyIhK5TpKIANiUAa6pVxavfOSn4Q7dfjx0eJ8uxb8d9rvaA8UX6Je455kv4V/Rf147Fv4ze4B/ZP8Z1sXoAfsB6Xnsq/tL+tntGatX4Y7G/8l0Q/sFQR7L3wdrb/I765cfxo/VLWPoyP9l6j2ej6R/8fsTf1r/l9iD0XP2gM9sQ18as6cO/5/+Cpi05X7Fwaei/DNvxOswYG+9K3qxF0KR3f6ksiOBotGwXTGmsVkGAqt7WgX4MXncJz+Yfe59F3uB4v5FeoEHTmuxgBBUr4P0fK1QVqzBNxrl/deFITHdRZJ6kmaXfXNfLaD8kIBYksAAD+/KgABdQB8kHRse9bcPTsuTIFACA/dY39bKz1pXZV/0gGMkHrE6pkj1/wvJ+fzXwSe2WF36TfK/Ig8xUQmrwvaKVImvJubhH5PfTvh/qE0zcOv0jbV66KwncfRtdRMVgsdj3HWdo4H75NwZESLoSuWMq5+bm3//NEnnO64eiicyLJpluZYeMrPc93Ou1jUipddF4HfY3PRJzVtq1j41Xq8zoVbbTFm93QCi3asKQ5oU3q7/5K4jcdWx/7r8t+5ZcJTnXpjwroaSvG/cuXZlhfOj7KYfaZnmTvM+Qu0ILNFq2wEKTR7lwdVOQTr7ufHk9/pxjLGfp9M0+dzau3SzeHckR/B58LHwTc8dqnifKORmEfW5KCmwqihiFesVFPYD9BbAO/giX8ZJDdSNSnJZWWsdukFzAazL4ZQaV/xr4v/16XdHu4gxzq20BBVRHcKiLukU+ATzU8Hxyn37B0vy3yJlguX9f+zGZC8X7l3Ass+2c3UeGvgB8C4HXkUSE6PHO8YGreAj8/8cf7g/8jOQIXniEdBez4uoCpOm87Yba9BZzxeukVmweuc1B9TKZkYz9NCrADtjE1r+Yz2w3iIZZNYRCoPqY8eXnVlR5dnqPwNSI0dDdYRrgig9N5NmdgPwPvXLM2OLU3uOIoH422AUo7fZE8Lnn5NS/MnGTmVilE54G2TXKG5RHdm2tmJud+Oqdw1QaRUIEqLM8WuJmwdCywbV9RVb76G2X3N+LGaZzLFLja76kbqd92jqCKHgE8i9c2z9ygVJYkT5sj8aOGucDq55P01yGK+/1P6nfkm9ftJSyGKsl0vJ5M3b6QBz54sPtWi//VQQm4cWubzGoTqjHIw+apwl80gNrES7CsKKmxIAiIDw7FfTZUoDIZYOV32GB2jeXKo6kZ3pj+k2CJ1gKeoZvWwfyEbCW5/pMzLZ0j626OhwG36AlOvDdGsyCK3QsHwW+Y8N+P8CSBAwdkY8Ocqopf691v7WFtd4xjVc+kx2xDkmSZVX5Y9GNSePcqQasSseDr1J9ZhAnA4MlZBBk8dY6upRZmiekG+4OXkid8CuMkTfRb6KZ8UdhJC5WDwq/RxoZYAmTnt96/jyW9nxK04/m8kxyBAp7n8u2TezXozN0uiwT+lMP+zqUI1st+VbS+axW2iWr29YObxKRrL1I75no1BF0sx3r/L08WZi/XSBcQ0Cn8jk1yAku6r+2AMasOqFJGrXyi34pbRBcpnS+bVbMKmgQDShiaspfPcTYidjaXyGFIUCVJE50pbd1h6b9mZePqpDjZXiSzeFpMHJdQ6Bvdp8s30xr97DevxW+/BnLFH9Bd8Npl4CAqnMvIohb3IQHPnkJ0MgqAc/wRW/KK0BxxtAQs2L2TMI1QVWYVuZs5L8opgDqkafijE46F5T1lxGkseRv3868p/aE8ZYnlYtkRMmSHFyO2W/tKjxFKJo6HuvQQ/9Z0+GMM0bevIz+BiQRoUYW1lMxPAllKUPYR+Wxj2IsLKUg+A69sZtqAkPRVdO1q9Jt6GcNytfgBjE+gIqx7cHYg6L1d6mC5IcbTDRHsAAAAAAAAAA==",
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 1,
+    "ads": 1,
+    "loc": 1,
+    "content": 1,
+    "sens": 0,
+    "ret": 0,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {
+    "sell": "Google does not sell your personal information.",
+    "ads": "The app does not allow interest-based advertising or remarketing.",
+    "content": "the app briefly collects voice information"
+   },
+   "reasons": {
+    "sell": "Google says it does not sell your personal information and does not \"share\" it as California law defines it. It discloses data to service providers.",
+    "ads": "Shows contextual ads only. The notice says the app doesn't allow interest-based ads or remarketing.",
+    "loc": "Uses the device's IP address. The label lists only approximate location.",
+    "content": "Keeps your child's search terms and watch history. Voice searches are deleted right after they're processed.",
+    "sens": "The label lists no health, biometric or financial data.",
+    "ret": "Parents can clear watch and search history themselves in the app's parental settings.",
+    "ai": "The YouTube Kids notice says nothing about using children's data to train AI."
+   },
+   "optOutSteps": {
+    "ret": "In YouTube Kids: Parental settings > Clear history."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "My Ad Center",
+      "url": "https://myadcenter.google.com/"
+     },
+     {
+      "label": "Activity controls",
+      "url": "https://myactivity.google.com/activitycontrols"
+     },
+     {
+      "label": "Delete your Google data",
+      "url": "https://myaccount.google.com/delete-services-or-account"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "YouTube Kids Privacy Notice (dated January 22, 2026)",
+     "url": "https://kids.youtube.com/t/privacynotice"
+    },
+    {
+     "title": "Google Privacy Policy (effective November 30, 2026)",
+     "url": "https://policies.google.com/privacy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.youtube.kids&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing with other companies, per the label. Collects app activity, search history, approximate location and device IDs, some listed for advertising.",
+   "breachesChecked": false,
    "breaches": []
   },
   {

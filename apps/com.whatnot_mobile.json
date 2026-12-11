@@ -1,0 +1,73 @@
+{
+ "packageName": "com.whatnot_mobile",
+ "name": "Whatnot",
+ "developer": "Whatnot Inc.",
+ "group": "Shopping",
+ "color": "#FFE600",
+ "domain": "whatnot.com",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "Whatnot Privacy Policy",
+   "url": "https://www.whatnot.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.whatnot_mobile&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares voice recordings for app features. Collects name, address, phone, payment info, photos, videos and app activity. No advertising purposes listed on the label.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it \"shares\" personal information for cross-context behavioral advertising, as California law defines it."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses interest-based advertising, custom audiences and cross-device tracking to market to you.",
+   "quote": "This is also known as interest-based advertising, targeted advertising, or sharing for the purposes of cross-context behavioral advertising.",
+   "optOut": "Email privacy@whatnot.com to opt out of marketing use."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "May ask for precise location, for shipping checks and address lookup.",
+   "quote": "We may request to collect precise location-based information via our mobile application for shipping verification and address lookup."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Records and stores livestreams, including your image and voice, for a limited time.",
+   "quote": "When you stream on our Services, we record and store your streaming session, including your image and voice, for a limited period of time."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Sellers must give a photo of a government ID and a tax ID number (such as a Social Security number) for verification."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data while it has an ongoing business need, with no fixed periods stated."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI or machine learning training."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Whatnot privacy policy",
+    "url": "https://www.whatnot.com/privacy"
+   }
+  ],
+  "email": [
+   "privacy@whatnot.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Whatnot"
+  ],
+  "list": []
+ }
+}
