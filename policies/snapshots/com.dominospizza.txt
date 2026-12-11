@@ -1,0 +1,254 @@
+=== https://www.dominos.com/content/privacy
+Privacy Policy
+Terms Of Use | Accessibility Policy | Privacy Policy | Gift Cards | CA Transparency In Supply Chains Act Disclosure | Biometric Data Policy For Employees Of Domino's Pizza LLC
+Effective Date: August 2026
+Introduction
+This Privacy Policy describes Domino's data practices regarding information we collect about you and the choices available to you regarding such information. For purposes of this Privacy Policy, "information" or "personal information" means information relating to an identified or identifiable individual, and "Domino's" refers to Domino's Pizza LLC, the franchisor and data controller, and its subsidiaries.
+This Privacy Policy applies to information we collect where Domino's controls the purposes and means of processing, specifically information collected:
+Through our consumer websites (e.g., www.dominos.com) ("Web Sites"), mobile apps (e.g., iOS and Android) ("Applications"), voice-activated skills (e.g., Alexa) ("Skills"), and any other online platform or service that links to this Privacy Policy (collectively, the "Service.")
+Through orders placed via the Service, by phone, or in-store at a franchisee location to the extent Domino's (not the franchisee) determines the purposes and means of processing.
+From other sources, as described below, where we link or combine such information with information covered by this Privacy Policy.
+This Privacy Policy does not cover:
+Data practices of our franchisees (each is a separate legal entity with its own privacy policy).
+Situations in which Domino's processes information solely on behalf of its franchisees.
+Third parties whose processing we do not control.
+Recruitment, hiring, or employment-related information.
+Information that has been anonymized, or where permitted by law, de-identified.
+See additional disclosures if you live in the following regions:
+US States: California; Colorado; Connecticut; Delaware; Indiana; Iowa; Kentucky; Maryland; Minnesota; Montana; Nebraska; New Hampshire; New Jersey; Oregon; Rhode Island; Tennessee; Texas; Utah; Virginia
+International: European Economic Area; United Kingdom; Switzerland
+Your use of the Service is subject to our Terms of Use. For our contact details, see the Contact Us section below.
+Collection
+This section describes the information we collect and how we collect it.
+Information You Provide to Domino's
+Domino's collects information you provide directly to us. The categories of information we collect in this context include:
+Contact Identifiers, including your name, postal address, email address, and phone number.
+Commercial or Transactions Information, including records of products or services you purchased, obtained, or considered, such as your order details and coupons.
+Account Credentials, including your password and other information for authentication and account access.
+Payment Information, including your payment instrument number (such as a credit or debit card number), expiration date, and security code. This information is processed by our payment processors and tokenized.
+Profile Information, including your favorites and preferences.
+Content, including product reviews, feedback or other content you provide to us.
+Examples of how Domino's collects this information include:
+Orders. You can place an order via the Service, by phone, or in-store at a franchisee location. As part of this process, Domino's may require you to provide your contact identifiers, commercial or transactions information, and payment information. If you place the order by phone or in-store at a franchisee location, the franchisee may also collect and process the information you provide in accordance with its own privacy policy.
+Profile. You can register a profile via the Service. As part of this process, Domino's will require you to provide contact identifiers and account credentials. Domino's may also ask you to fill out your profile using profile information and to save your payment information for future orders.
+Domino's Rewards. You can join Domino's Rewards by registering a profile via the Service. Domino's will collect information you provide as indicated above.
+Promotions. In addition to Domino's Rewards, Domino's may offer other promotions (e.g., sweepstakes, contests, or surveys). To participate, you may be required to register a profile via the Service or separately provide information such as contact identifiers or content.
+Order Tracking. You can track your order and potentially communicate with your driver by providing your contact identifiers.
+Customer Support. You can contact our Customer Support team by email, through our online form, or by chatting with our Support Bot. When you contact us, you may be required to provide contact identifiers, commercial or transactions information, content, and other information in connection with your request.
+Please do not provide information that we do not request.
+Information from Your Device
+When you use the Service, we and third parties we work with automatically collect information from your browser or device. The categories of information we automatically collect in this context include:
+Device identifiers, including your device's IP address, MAC address, and Ad ID.
+Device information, including your device's operating software and browser (e.g., type, version, and configuration), internet service provider, and regional and language settings.
+Internet activity, including information about your browsing history and interactions, such as the features you use, pages you visit, content, ads, and emails you view, purchases you make or consider, time of day you browse, and referring and exiting pages.
+Non-precise location data, such as location derived from an IP address or data that indicates a city or postal code level.
+This information is automatically collected through cookies and other tracking technologies incorporated into our Service, as described below:
+Cookies. Cookies are browser-based text files which are dropped on your browser when you visit a website, open or click on an email, or interact with an advertisement. There are various types of cookies, including session cookies (which are cookies that expire when you close your browser) and persistent cookies (which are cookies that do not expire until a set expiration date or you manually delete them). Cookies may be first party (which are cookies served directly by us) or third party (which are cookies served by third parties we work with).
+Pixels. Pixels (also known as web beacons) are code embedded in a service. There are various types of pixels, including image pixels (which are one-pixel transparent images) and JavaScript pixels (which contain JavaScript code). Pixels are often used in conjunction with cookies. When you access a service that contains a pixel, the pixel may permit us or a third party to collect information from your browser or device, or to drop or read cookies on your browser.
+App technologies. App technologies are technologies included in apps that are not browser-based like cookies. For example, our Applications may include Software Development Kits (SDKs), which are tools released by third parties that provide certain functionality. When you access our Applications, these technologies may permit us or a third party to collect information from your browser or device.
+Device Fingerprinting. Device fingerprinting is the process of analyzing and combining sets of data from your device, such as JavaScript objects and installed fonts, to create a "fingerprint" and uniquely identify your browser or device.
+We use these tracking technologies for a variety of purposes, including to help make our Service work, personalize your browsing experience, prevent fraud and assist with security, perform measurement and analytics, offer abandon cart functionality, and provide advertising (including targeted advertising).
+To exercise choice around tracking technologies, see Your Privacy Choices below.
+Sensitive Information from Your Device
+With your consent, we and third parties we work with collect information that may be considered sensitive under applicable law from your browser or device as follows:
+Precise Location Data. We collect data that can precisely locate your device (e.g., latitude/longitude) with your consent. For example, you can give us access to your precise location data to help us determine your delivery address or share your location with your driver.
+Voice and Audio Data. We collect your voice and other audio data through the microphone on your device when you activate a voice-activated skill. We only maintain the voice and audio data long enough to complete your request and then immediately delete it.
+Information from Our Franchisees
+We collect information, such as contact identifiers and commercial or transactions information, from our franchisees when you place an order by phone or in‑store at their locations. Typically, we process this information on the franchisee's behalf to fulfill and support your order, in which case the franchisee's privacy policy applies (please review it for details). If Domino's determines the purposes and means of processing that information, then this Privacy Policy applies.
+Information from Other Sources
+We also collect information from other sources. The categories of other sources from which we collect information include:
+Delivery Marketplaces. If you place an order through a delivery marketplace, such as Uber Eats or DoorDash, we receive your contact identifiers and commercial or transactions information.
+Social Media. If you interact with our social media channels, we may collect information associated with your profile. If you publicly reference us (such as through a hashtag), we may feature your post in our Service or marketing materials.
+Business Partners. We receive information from business partners that offer co-branded services, sell or distribute our products, or engage in joint marketing or promotional activities.
+Third Party Vendors. We receive information from vendors that provide analytics, advertising, security, and fraud prevention services to us.
+Data Providers. We receive information from licensors of private and public databases.
+Publicly Available Sources. We collect information in the public domain.
+Information We Infer
+We infer new information from other information we collect, including to generate information about your likely preferences or other characteristics.
+Purposes for Collection and Use
+We collect and use information for the following purposes:
+Providing Services and Fulfilling Orders. We collect and use information to operate and maintain the Service, manage your profile, process and track orders (including delivery and pickup), and provide customer support.
+Personalization. We collect and use information to tailor content, recommendations, and offers to your interests and past interactions.
+Communications. We collect and use information to send transactional messages (e.g., order confirmations, security alerts, policy updates). We also collect and use information to personalize and send marketing messages, including by email, and, where you opt-in, text and push notifications. Text messaging originator opt-in status data and consent will not be shared with any third parties, except as necessary to provide the messaging services.
+Analytics. We collect and use information to understand trends, usage, and activities, for example through surveys you respond to and tracking technologies that we incorporate into the Service (such as Google Analytics).
+Improvements. We collect and use information to develop new features, enhance functionality, and train our models and algorithms.
+Advertising. We collect and use information to advertise our products and services. Various third parties such as ad agencies, ad networks, publishers, social media platforms, and technology providers may be involved in this process. For example, we place ads on third party publisher websites and social media platforms. These ads incorporate tracking technologies to help serve the ads, measure their performance, detect ad fraud, limit the frequency of ads shown, and provide insights. If you visit our Service after seeing an ad on a third party service, tracking technologies on our Service help us attribute conversions and determine how effectively we use our ad budgets.
+Some of the advertising we engage in may be “targeted advertising,” which is the practice of showing you more relevant or personalized ads based on your activity collected over time and across non-affiliated services. Targeted advertising often involves us incorporating third party tracking technology into our Service or providing (often hashed) contact or device identifiers to a third party, which then matches common factor between our data and their data (or a partner’s data) to serve ads to you or individuals like you. For example, we incorporate the Meta pixel on our website to serve ads to audiences created by Meta based on the data we provide.
+We also use audience modeling services, where we and a partner each provide (often hashed) data to a technology provider. The technology provider then matches common factors between our and the partner’s data to allow us to gain insights into audience overlap and campaign effectiveness.
+Domino's Rewards. We collect and use information to provide you with Domino's Rewards, including allowing you to redeem awards when you place an order. Please review the Domino's Rewards Terms for details.
+Promotions. When you enter a promotion, we collect and use information to provide the promotion to you subject to any terms that specifically govern the promotion. By entering a promotion, you agree to the official terms that govern that promotion, and that, except where prohibited by applicable law, we, the sponsor, and related entities may use your name, voice and/or likeness in advertising or marketing materials.
+Security and enforcement. We collect and use information to prevent, detect, investigate, and address fraud, breach of policies or terms, or threats or harm.
+At your direction or with your consent. We collect and use information for additional purposes where you direct us to use it in a certain way or with notice to you and your consent.
+Non-personal information. Sometimes we anonymize or deidentify information so it is no longer considered personal information under applicable law. Where we deidentify information, we commit to maintain and use the deidentified information in deidentified form and not attempt to reidentify it. We may use non-personal information for any purpose to the extent permitted by applicable law.
+Disclosure
+We disclose information we collect for the purposes described in this Privacy Policy. The categories of persons to whom we disclose information include:
+Service Providers. Domino's discloses information to service providers that collect and process information on our behalf. This includes entities that help us with maintaining and operating our Service, payment processing, data analytics, marketing and advertising, and other business purposes. To the extent required by law, we contractually limit our service providers from retaining, using, or disclosing information for any purpose other than performing these functions, although we may permit them to use non-personal information for any purpose to the extent permitted by applicable law.
+Third Party Vendors. Some of the third parties we work with independently control the purposes and means of processing your information. For example, we disclose information to vendors that provide analytics, security, and fraud prevention services to us. We also disclose information to ad networks, technology providers, and other third parties that help provide targeted advertising.
+Affiliates. We disclose information to our affiliates and related entities, including where they act as our service providers subject to this Privacy Policy or use the information in accordance with their own privacy policies.
+Franchisees. We disclose information to our franchisees in connection with the services we provide to them. For example, we disclose information to process your orders, manage and administer your online accounts, handle inquiries and requests, market and advertise to you, and otherwise comply with applicable law. Franchisees are independent entities, and their processing of information is subject to their own privacy policies.
+Delivery Marketplaces. If you place an order through a delivery marketplace, such as Uber Eats or DoorDash, we disclose information for that marketplace to process and fulfill your order.
+Business Partners. We disclose information with our business partners in connection with offering you co-branded services, selling or distributing our products, or engaging in joint marketing or promotional activities.
+Merger or Acquisition. We disclose information in connection with, or during negotiations of, any proposed or actual merger, purchase, sale or any other type of acquisition or business combination of all or any portion of our assets, or transfer of all or a portion of our business to another business.
+Security and Enforcement. We disclose information to comply with the law or other legal process, and where required, in response to lawful requests by public authorities, including to meet national security or law enforcement requirements. We also disclose information to protect the rights, property, life, health, security and safety of us, the Service or anyone else.
+At Your Direction or With Your Consent. We disclose information where you direct us to or with notice to you and your consent.
+Non-personal information. We may disclose non-personal information for any purpose to the extent permitted by applicable law.
+To exercise choice around our disclosures, see Your Privacy Choices below.
+Third Parties
+Our Service may link to, or be incorporated into, websites and online services controlled by third parties. In addition, we may integrate technologies into our Service, including those disclosed in the Collection section above, controlled by third parties. Except where third parties act as our service providers, they, and not us, control the purposes and means of processing any information they collect from you, and you should contact them directly to address any concerns you have about their processing. Third party data practices are subject to their own policies and disclosures, including what information they collect, your choices, and whether they store information in the U.S. or elsewhere. We encourage you to familiarize yourself with and consult their privacy policies and terms of use.
+Your Privacy Choices
+This section describes the choices available to you regarding your information.
+Profile
+If you have a profile with the Service, you can edit your profile through your profile settings. To delete your profile, you must contact us. See the Contact Us section below. We will address your request in accordance with our data retention practices.
+Browser and Device Controls
+Cookies and Pixels. You may be able to manage cookies through your browser settings. When you manage cookies, pixels associated with such cookies may also be impacted. Please note that cookie management only applies to our Web Site. If you use multiple browsers, you will need to instruct each browser separately. If you delete or reset your cookies, you will need to reconfigure your settings. Your ability to limit cookies is subject to your browser settings and limitations.
+App Technologies. Unlike cookies, app technologies cannot be controlled by your browser settings. For some platforms (like Apple iOS), we will only receive access to your device's Ad ID if you provide consent. You can reset your device's Ad ID through your device settings, which is designed to limit how the prior Ad ID can be used. See your device settings for details. You can stop all collection of information through an Application by uninstalling the Application.
+Precise Location Technologies. You can stop collection of precise location data within an app through your device settings or by uninstalling the Application.
+Preference Signals. Your browser or extension may allow you to automatically transmit a "Do Not Track" signal to online services you visit. Except where required by law, Domino's does not respond to "Do Not Track" signals or other preference signals.
+Third party opt-out tools. Some third parties we work with offer their own opt-out tools related to information collected through cookies and pixels. To opt out of your information being used by Google Analytics, please visit https://tools.google.com/dlpage/gaoptout. We are not responsible for the effectiveness of their tools.
+Industry opt-out tools for targeted advertising. Some third parties we work with are part of the National Advertising Initiative or follow the Digital Advertising Alliance's Self-Regulatory Principles for Online Behavioral Advertising, which offer their own opt-outs tools for targeted advertising. For details, visit https://www.networkadvertising.org/choices/ and https://youradchoices.com/control. We are not responsible for the effectiveness of their tools.
+Communications
+You can opt-out of receiving certain communications from us as follows:
+Emails. To stop receiving marketing emails, follow the unsubscribe instructions near the bottom of such emails, or visit https://www.dominos.com/content/unsubscribe and complete the online form to be removed from email marketing lists. Please note that you cannot opt out of transactional emails.
+Text Messages. To stop receiving text messages that you have opted-in to, text STOP to 366466 or visit https://www.dominos.com/content/unsubscribe and complete the online form to be removed from the text messaging list.
+Push Notifications. If you have opted-in to receive push notifications on your device, you can opt-out by adjusting your device settings or uninstalling the app.
+Region-Specific Choice
+See additional disclosures regarding your rights if you live in the following regions:
+US States: California; Colorado; Connecticut; Delaware; Indiana; Iowa; Kentucky; Maryland; Minnesota; Montana; Nebraska; New Hampshire; New Jersey; Oregon; Rhode Island; Tennessee; Texas; Utah; Virginia
+International: European Economic Area; United Kingdom; Switzerland
+Gift Cards
+For details about how we process information for Gift Cards, please see our Gift Card Policy.
+International Transfer
+We are based in the U.S. If you are located outside the U.S., please be aware that your information may be transferred to and processed in the U.S. and other jurisdictions. Data protection laws in the U.S. and other jurisdictions may be different from those of your country of residence. Where required by applicable law, we will provide appropriate safeguards for data transfers.
+Children
+The Service is not directed toward children under 16 years old. If you are a parent or guardian and believe we have collected information from children in violation of applicable law, please contact us as set out in the Contact Us section below.
+Security
+Domino's maintains reasonable physical, electronic, and procedural safeguards to help guard your information from loss, theft, misuse and unauthorized access, disclosure, alteration, and destruction. Please be aware, however, that transmission via the internet cannot be completely protected, and we cannot guarantee the security of information about you.
+Retention
+We retain information for the length of time that is reasonably necessary for the purpose for which it was collected, and as necessary to comply with our legal obligations, resolve disputes, prevent fraud, and enforce our agreements.
+Changes to this Privacy Policy
+Domino's reserves the right to modify or supplement this policy at any time. Any changes will be effective immediately upon posting of the revised Privacy Policy. Your continued use of our Service indicates your consent to the Privacy Policy then posted. If the changes are material, we may provide additional notice to you, such as through email or prominent notice on the Web Sites or Applications.
+Contact Us
+If you have questions about our practices regarding your information or have trouble accessing this Privacy Policy, please contact us:
+By Mail:
+Domino's Pizza LLC
+ATTN: Customer Care
+30 Frank Lloyd Wright Drive, Ann Arbor MI 48105
+By Email:
+privacy@dominos.com
+Through Our Form:
+Contact Us
+The individual with primary responsibility for directing the policies and procedures under this Privacy Policy is Kelly Garcia, EVP—Chief Technology & Data Officer, who may be contacted through the postal and email addresses above.
+For International requests, you can also direct your request to GDPR@dominos.com.
+Region-Specific Disclosures
+California
+Notice at Collection
+For residents of California, at or before the time of collection of your personal information, you have the right to receive notice of our data practices. Our data practices are as follows:
+Collection. The categories of personal information we have collected in the past 12 months and the categories of sources from which the personal information is collected are set out in the Collection section above.
+Purpose. The specific business and commercial purposes for collecting and using personal information are set out in the Purposes for Collection and Use section above.
+Disclosure. The categories of persons to whom personal information is disclosed, including service providers for business purposes, are set out in the Disclosure section above. We disclose the categories of personal information listed in the Collection section above to service providers for business purposes.
+Sales and Shares. Some of our disclosures of personal information may be considered a "sale" or “share” as those terms are defined under California privacy law. A “sale” is broadly defined to include a disclosure for something of value, and a “share” is broadly defined to include a disclosure for cross-context behavioral advertising. We collect, sell, or share the following categories of personal information for commercial purposes: contact identifiers, commercial or transactions information, characteristics or demographics, device identifiers, device information, internet activity, non-precise geolocation data and inferences drawn from any of the above. The categories of third parties to whom we may sell or share your personal information include, where applicable, vendors and other parties involved in cross-context behavioral advertising. We do not knowingly sell or share the personal information of minors under 16 years old who are California residents.
+Sensitive Personal Information. Some of the personal information we collect may be considered sensitive personal information under California law. For example, precise location data. We collect, use, and disclose sensitive personal information only for the permissible business purposes for sensitive personal information under California privacy law or without the purpose of inferring characteristics about consumers. We do not sell or share sensitive personal information.
+Retention. The criteria used to determine the period of time we retain your personal information is set out in the Retention section above.
+Requests
+You have the right to exercise choice over your personal information as follows:
+Verifiable Requests: You have the right to:
+Know what personal information we have collected about you, specifically have the right to know the categories of sources from which personal information was collected, the business or commercial purposes for collecting, selling, or sharing personal information, the categories of personal information that we sold, shared, or disclosed for a business purpose, the categories of third parties to whom we disclosed personal information, and the specific pieces of personal information we have collected about you;
+Correct inaccurate personal information we maintain about you; and
+Delete personal information that we have collected from you.
+These rights are verifiable rights, meaning that we need to verify your identity before fulfilling them. To exercise any of these rights, please submit a request through our form here or call our toll free number at 877-883-9641. If you have a profile with us, you can also correct certain of your information through your profile. We will confirm receipt of your request within 10 days. To verify your identity, we may require you to confirm receipt of an email sent to an email address that matches our records, provide us with details relating to your history with us, or provide additional information. If we cannot verify your identity, we may deny your request in accordance with applicable law.
+Sales and Shares. You have the right to opt-out of us selling or sharing your personal information to third parties. To exercise this right, click CA Consumer Privacy Act to manage your technology preferences or turn on a recognized opt-out preference signal, such as Global Privacy Control, in your browser or extension. Please note that when you opt-out through either of the above methods we do not know who you are within our systems, and your opt-out will apply only to information collected through tracking technologies on the specific browser from which you opt-out. If you delete or reset your cookies, or use a different browser or device, you will need to reconfigure your settings. If you are logged into your account when you submit the request, where required by law, we will apply the request to your account. If you want the opt-out to apply to information we have about you in our systems, such as your email address, please also submit a request through our CA Consumer Privacy Act form (specifying the right you wish to exercise).
+Shine the Light. If you are a customer, you may request (i) a list of the categories of personal information disclosed by us to third parties during the immediately preceding calendar year for those third parties’ own direct marketing purposes; and (ii) a list of the categories of third parties to whom we disclosed such information. To make a request, please write us at the email or postal address set out in the Contact Us section above and specify that you are making a “California Shine the Light Request.”
+We have compiled metrics for the previous calendar year regarding the number of requests to know, requests to correct, requests to delete, and requests to opt out of sale and sharing that we received, complied with, and denied as well as the mean number of days within which we responded to each request. The metrics for 2026 are below.
+No. Received
+No. Complied
+No. Denied
+Mean Days to Respond
+Request to Know
+266
+266
+0
+5
+Request to Correct
+1
+0
+0
+2
+Request to Delete
+53,155
+53,155
+0
+42
+Request to Opt-out
+120,488
+120,488
+0
+5
+Your rights are subject to exceptions and our retention practices. You have the right not to be discriminated against for exercising your rights. To the extent permitted by law, rights requests must be exercised through the applicable designated method listed above. You may make a rights request using an authorized agent. Except for rights requests made by opt-out preference signal, we will require written and signed proof of the agent’s permission to do so and we may verify your identity directly with you.
+Please note that Domino's franchisees are independent entities and their processing of information is subject to their own privacy policies. If you wish to exercise any of these rights with respect to the processing of information by Domino's franchisees, please visit your local franchise-owned and operated store location to effectuate your requests, and we will work with the franchisee to address your request to the extent required by applicable law.
+Financial Incentives
+Under the California privacy law, earned points in Domino’s Rewards loyalty program may be considered a financial incentive provided in exchange for the collection and retention of your personal information. The value of your personal information is based upon a comparison of the amount spent by loyalty program customers compared to similarly situated customers who do not participate in the loyalty program over a 12-month period and also includes the following considerations:
+categories of personal information collected;
+transferability of such personal information;
+the use of such personal information in connection with marketing activities; and/or
+the volume of consumers enrolled in the loyalty program.
+We will update this over time as appropriate.
+Note that you are provided with the material terms of the loyalty program when you join and are asked to provide your opt-in consent to participate, which you can withdraw from at any time. For further details of the loyalty program and its terms, including how to opt-in or withdraw your opt-in, refer to the loyalty program’s description and terms available at www.dominos.com/rewards.
+If you opt-out of the loyalty program, you can continue to receive most discounted prices by emailing us at customercare@dominoscustomercare.com.
+Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Jersey, New Hampshire, Oregon, Rhode Island, Tennessee, Texas, Utah, and Virginia
+Data Practices
+For residents of Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah, and Virginia, our practices regarding the collection, use, disclosure, and retention of your personal data are set out in the main Privacy Policy above.
+Some of our disclosures of personal data may be considered a “sale” under applicable law, which is often defined to include a disclosure for something of value. We also may process your personal data for purposes of targeted advertising. We do not process personal data for purposes of profiling in furtherance of decisions that produce legal or similarly significant effects concerning consumers.
+Some of the personal data we collect may be considered sensitive personal data under applicable law. For example, precise location data. We collect sensitive personal data with your consent.
+Requests
+You have the right to exercise choice over your data as follows:
+Verifiable Requests: You have the right to:
+Confirm whether or not we are processing your personal data
+Access your personal data
+Correct inaccuracies in your personal data
+Delete your personal data;
+Obtain a copy of your personal data that you previously provided to us in a portable and readily usable format.
+If you are a Minnesota or Oregon resident, you also have the right to obtain a list of the specific third parties to which we have disclosed personal data.
+If you are a Connecticut or Rhode Island resident, you also have the right to obtain a list of the specific third parties to which we have sold personal information.
+If you are a Delaware or Maryland resident, you also have the right to obtain a list of categories of third parties to which we have disclosed your personal data.
+These rights are verifiable rights, meaning that we need to verify your identity before fulfilling them. To exercise any of these rights, please submit a request through our form here or call our toll free number at 877-883-9641. If you have a profile with us, you can also correct certain of your information through your profile. We will confirm receipt of your request consistent with applicable law. To verify your identity, we may require you to confirm receipt of an email sent to an email address that matches our records, provide us with details relating to your history with us, or provide additional information. If we cannot verify your identity, we may deny your request in accordance with applicable law.
+Sales and Targeted Advertising. You have the right to opt-out of us selling your personal data or processing your personal data for purposes of targeted advertising. To exercise this right, click here to manage your technology preferences or turn on a recognized opt-out preference signal, such as Global Privacy Control, in your browser or extension. Please note that when you opt-out through either of the above methods we do not know who you are within our systems, and your opt-out will apply only to information collected through tracking technologies on the specific browser from which you opt-out. If you delete or reset your cookies, or use a different browser or device, you will need to reconfigure your settings. If you are logged into your account when you submit the request, where required by law, we will apply the request to your account. If you want the opt-out to apply to information we have about you in our systems, such as your email address, please also submit a request through our CA Consumer Privacy Act form (specifying the right you wish to exercise). We do not collect or use personal data to train large language models. However, when we sell personal data to third parties, they may use the data to train their own large language models. See their privacy policies for details.
+Consent. You have the right to revoke consent previously given to us for the processing of your personal data. To revoke consent, write us at the email or postal address set out in the Contact Us section above (specifying the consent you wish to withdraw). If you withdraw consent, you may not be able to receive certain services related to that consent.
+Your rights are subject to exceptions and our retention practices. You have the right not to be discriminated against for exercising any of your rights. To the extent permitted by law, rights requests must be exercised through the applicable designated methods listed above. You may make a rights request using an authorized agent. Except for rights requests made by opt out preference signal, we will require written and signed proof of the agent’s permission to do so and we may verify your identity directly with you.
+Please note that Domino's franchisees are independent entities and their processing of personal data is subject to their own privacy policies. If you wish to exercise any of these rights with respect to the processing of personal data by Domino's franchisees, please visit your local franchise-owned and operated store location to effectuate your requests, and we will work with the franchisee to address your request to the extent required by applicable law.
+You have the right to appeal our decision in response to your request. To appeal, please write us at the email or postal address set out in the Contact Us section above and specify what you wish to appeal. We will review and respond to your appeal in accordance with applicable law. If we deny your appeal, you may submit a complaint to your Attorney General as follows:
+For Colorado residents: https://coag.gov/file-complaint/
+For Connecticut residents: https://www.dir.ct.gov/ag/complaint/
+For Delaware residents: https://attorneygeneral.delaware.gov/fraud/cmu/complaint/
+For Indiana residents: https://www.in.gov/attorneygeneral/consumer-protection-division/file-a-complaint/
+For Iowa residents: https://www.iowaattorneygeneral.gov/for-consumers/file-a-consumer-complaint/complaint-form
+For Kentucky residents: https://www.ag.ky.gov/Resources/Consumer-Resources/Consumers/Pages/Consumer-Complaints.aspx
+For Maryland residents: https://www.marylandattorneygeneral.gov/Pages/CPD/Complaint.aspx
+For Minnesota residents: https://www.ag.state.mn.us/Office/Forms/ConsumerAssistanceRequestForm.pdf
+For Montana residents: https://dojmt.gov/consumer/
+For Nebraska residents: https://www.nebraska.gov/apps-ago-complaints/
+For New Hampshire residents: https://www.doj.nh.gov/citizens/consumer-protection-antitrust-bureau/consumer-complaints
+For New Jersey residents: https://www.njconsumeraffairs.gov/Pages/Consumer-Complaints.aspx
+For Oregon residents: https://justice.oregon.gov/consumercomplaints/
+For Rhode Island residents: https://riag.ri.gov/forms/consumer-complaint
+For Tennessee residents: https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/file-a-complaint.html
+For Texas residents: https://oag.my.salesforce-sites.com/CPDOnlineForm
+For Utah residents: https://attorneygeneral.utah.gov/contact/complaint-form/
+For Virginia residents: https://www.oag.state.va.us/consumercomplaintform
+EEA, Switzerland, and the UK
+Data Practices
+For individuals located in the European Economic Area, Switzerland, or the United Kingdom, our practices regarding the collection, use, disclosure, and retention of your personal data are set out in the main Privacy Policy above.
+Lawful Basis for Processing
+Data protection laws in your region require a "lawful basis" for processing personal data. Our lawful bases include where: (a) you have given consent to the processing for one or more specific purposes, either to us or to our service providers, partners, or franchisees; (b) processing is necessary for the performance of a contract with you; (c) processing is necessary for compliance with a legal obligation; or (d) processing is necessary for the purposes of the legitimate interests pursued by us or a third party, and your interests and fundamental rights and freedoms do not override those interests. Some of our lawful bases for processing your information stem from our independent franchisees on whose behalf we provide services. Where applicable, we will transfer your personal data to third countries subject to appropriate safeguards, such as standard contractual clauses or Data Privacy Framework, as discussed below.
+Requests
+You have the right to access, rectify, or erase any personal data we have collected about you. You also have the right to data portability and the right to restrict or object to our processing of personal data we have collected about you. In addition, you have the right to ask us not to process your personal data (or provide it to third parties to process) for marketing purposes or purposes materially different than for which it was originally collected or subsequently authorized by you. You may withdraw your consent at any time for any data processing we do based on consent you have provided to us.
+To exercise any of these rights, submit a request through our form here or write us at the email or postal address set out in the Contact Us section above (specifying the rights you wish to exercise).
+Please note that Domino's franchisees are independent entities and their processing of personal data is subject to their own privacy policies. If you wish to exercise any of these rights with respect to the processing of personal data by Domino's franchisees, please visit your local franchise-owned and operated store location to effectuate your requests, and we will work with the franchisee to address your request to the extent required by applicable law.
+Complaints
+You have the right to lodge a complaint with the data protection regulator in your jurisdiction.
+Data Transfer and Data Privacy Framework
+Domino's Pizza LLC and its subsidiaries Domino's Pizza Distribution LLC, Domino's Pizza International Franchising Inc., and Domino's Pizza International Payroll Services, Inc. (for this section collectively referred to as “Domino's”) comply with the EU-U.S. Data Privacy Framework (EU-U.S. DPF), the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. Data Privacy Framework (Swiss-U.S. DPF) as set forth by the U.S. Department of Commerce. Domino's has certified to the U.S. Department of Commerce that it adheres to the EU-U.S. Data Privacy Framework Principles (EU-U.S. DPF Principles) with regard to the processing of personal data received from the European Union in reliance on the EU-U.S. DPF and from the United Kingdom (and Gibraltar) in reliance on the UK Extension to the EU-U.S. DPF. Domino's has certified to the U.S. Department of Commerce that it adheres to the Swiss-U.S. Data Privacy Framework Principles (Swiss-U.S. DPF Principles) with regard to the processing of personal data received from Switzerland in reliance on the Swiss-U.S. DPF. If there is any conflict between the terms in this Data Privacy Framework Notice and the EU-U.S. DPF Principles and/or the Swiss-U.S. DPF Principles, the DPF Principles shall govern. To learn more about the Data Privacy Framework (DPF) program, and to view our certification, please visit https://www.dataprivacyframework.gov/.
+Domino's is responsible for the processing of personal data it receives under the DPF program and subsequently transfers to a third party acting as an agent on its behalf. Domino's complies with the DPF Principles for all onward transfers of personal data from the EU, UK, and Switzerland, including the onward transfer liability provisions.
+The Federal Trade Commission has jurisdiction over Domino's compliance with the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF. In certain situations, Domino's may be required to disclose personal data in response to lawful requests by public authorities, including to meet national security or law enforcement requirements.
+In compliance with the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF, Domino’s commits to resolve DPF Principles-related complaints about our collection and use of your personal information. EU, UK, and Swiss individuals with inquiries or complaints regarding our handling of personal data received in reliance on the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF should first contact Domino’s at: privacy@dominos.com.
+In compliance with the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF, Domino's commits to refer unresolved complaints concerning our handling of Non-HR personal data received in reliance on the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF to JAMS, an alternative dispute resolution provider based in the United States. For clarity, Non-HR data includes all personal data processed by Domino's on behalf of its customers. If you do not receive timely acknowledgment of your DPF Principles-related complaint from Domino's, or if Domino's has not addressed your DPF Principles-related complaint to your satisfaction, please visit https://www.jamsadr.com/DPF-Dispute-Resolution for more information or to file a complaint. The services of JAMS are provided at no cost to you.
+For complaints regarding DPF compliance not resolved by any of the other DPF mechanisms, you have the possibility, under certain conditions, to invoke binding arbitration. Further information can be found on the official DPF website at https://www.dataprivacyframework.gov/framework-article/ANNEX-I-introduction.
