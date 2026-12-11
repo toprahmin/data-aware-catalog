@@ -43,6 +43,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORDS = os.path.join(ROOT, "apps")
 SNAPSHOTS = os.path.join(ROOT, "policies", "snapshots")
 STATE = os.path.join(ROOT, "policies", "state.json")
+# How each page was read last time ("plain" download or "browser"), so it's read the same way next time.
+METHODS = os.path.join(ROOT, "policies", "methods.json")
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
@@ -98,28 +100,106 @@ def fetch(url):
     return text
 
 
-def read_policy(record, cache):
-    """The text of all of an app's policy pages, or raises CantCheck."""
-    parts = []
+class Browser:
+    """Headless Chromium (pip install playwright; python -m playwright install chromium), for pages
+    built by JavaScript and sites that turn away plain downloads. Started only when first needed."""
+
+    def __init__(self):
+        self.pw = self.browser = None
+
+    def available(self):
+        try:
+            import playwright.sync_api  # noqa: F401
+            return True
+        except ImportError:
+            return False
+
+    def fetch(self, url):
+        if self.browser is None:
+            from playwright.sync_api import sync_playwright
+            self.pw = sync_playwright().start()
+            self.browser = self.pw.chromium.launch()
+        ctx = self.browser.new_context(user_agent=HEADERS["User-Agent"], locale="en-US")
+        try:
+            page = ctx.new_page()
+            try:
+                resp = page.goto(url, wait_until="load", timeout=45_000)
+                page.wait_for_timeout(3000)
+            except Exception as e:  # noqa: BLE001 - any browser failure means we couldn't read it
+                raise CantCheck(f"the page didn't load in a browser ({type(e).__name__})")
+            if resp is not None and resp.status in (401, 403, 429, 451):
+                raise CantCheck(f"the site blocks automated reading (HTTP {resp.status})")
+            text = html_to_text(page.content())
+        finally:
+            ctx.close()
+        if len(text) < MIN_CHARS:
+            if any(h in text.lower() for h in BLOCK_HINTS):
+                raise CantCheck("the site shows a robot check to automated readers")
+            raise CantCheck("the page shows no policy text, even in a browser")
+        return text
+
+    def close(self):
+        if self.browser:
+            self.browser.close()
+            self.pw.stop()
+
+
+# A plain download shorter than this may be missing text that a browser would show.
+SHORT_CHARS = 8000
+
+
+def read_url(url, last, browser):
+    """(text, how) for one page: "plain" download, or "browser" when a plain download fails or
+    looks cut short. Tries the way that worked last time first, so readings compare cleanly."""
+    if last == "browser" and browser:
+        try:
+            return browser.fetch(url), "browser"
+        except CantCheck:
+            pass
+    try:
+        text = fetch(url)
+    except CantCheck as e:
+        if not browser or "PDF" in str(e):
+            raise
+        return browser.fetch(url), "browser"
+    if last == "plain" or not browser or len(text) >= SHORT_CHARS:
+        return text, "plain"
+    try:
+        b = browser.fetch(url)
+    except CantCheck:
+        return text, "plain"
+    return (b, "browser") if len(b) > len(text) * 1.2 else (text, "plain")
+
+
+def read_policy(record, cache, methods=None, browser=None):
+    """(text of all of an app's policy pages, whether any page was read differently from last time).
+    Raises CantCheck when a page can't be read."""
+    parts, switched = [], False
+    methods = {} if methods is None else methods
     for url in policy_urls(record):
         if url not in cache:
             try:
-                cache[url] = fetch(url)
+                cache[url] = read_url(url, methods.get(url), browser)
             except CantCheck as e:
                 cache[url] = e
         got = cache[url]
         if isinstance(got, CantCheck):
             raise CantCheck(f"{url}: {got}")
-        parts.append(f"=== {url}\n{got}")
+        text, how = got
+        if methods.get(url) not in (None, how):
+            switched = True
+        methods[url] = how
+        parts.append(f"=== {url}\n{text}")
     if not parts:
         raise CantCheck("no policy link in the record")
-    return "\n".join(parts)
+    return "\n".join(parts), switched
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--changes", help="folder for the new text of changed policies")
     ap.add_argument("--only", help="comma-separated package names to check")
+    ap.add_argument("--no-browser", action="store_true", help="never use headless Chromium")
     ap.add_argument("--today", default=datetime.date.today().isoformat())
     args = ap.parse_args()
 
@@ -128,6 +208,13 @@ def main():
     os.makedirs(SNAPSHOTS, exist_ok=True)
     if args.changes:
         os.makedirs(args.changes, exist_ok=True)
+    methods = json.load(open(METHODS, encoding="utf-8")) if os.path.exists(METHODS) else {}
+    browser = None
+    if not args.no_browser:
+        browser = Browser()
+        if not browser.available():
+            print("playwright isn't installed: pages that need a browser will be listed as couldn't check")
+            browser = None
     cache, changes, counts = {}, [], {"first": 0, "unchanged": 0, "changed": 0, "couldn't check": 0}
     failed = []
 
@@ -139,7 +226,7 @@ def main():
         entry = state.get(pkg, {})
         snap = os.path.join(SNAPSHOTS, pkg + ".txt")
         try:
-            text = read_policy(record, cache)
+            text, switched = read_policy(record, cache, methods, browser)
         except CantCheck as e:
             entry.update(status="couldn't check", why=str(e))
             entry.setdefault("failingSince", args.today)
@@ -152,7 +239,8 @@ def main():
         entry["checked"] = args.today
         entry["hash"] = hashlib.sha256(text.encode()).hexdigest()[:16]
         old = open(snap, encoding="utf-8").read() if os.path.exists(snap) else None
-        if old is None:
+        if old is None or switched:
+            # A page read a different way looks different without the policy changing: start again from here.
             status = "first"
             open(snap, "w", encoding="utf-8").write(text)
         else:
@@ -171,6 +259,11 @@ def main():
         state[pkg] = entry
         counts[status] += 1
 
+    if browser:
+        browser.close()
+    with open(METHODS, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(methods.items())), f, indent=1)
+        f.write("\n")
     with open(STATE, "w", encoding="utf-8") as f:
         json.dump(dict(sorted(state.items())), f, indent=1, ensure_ascii=False)
         f.write("\n")

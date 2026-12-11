@@ -147,8 +147,7 @@
    ],
    "dataSafety": "Shares payment info, user IDs, address, device IDs, app activity and approximate location; several for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.alibaba.aliexpresshd",
@@ -213,8 +212,7 @@
    ],
    "dataSafety": "Shares your name and email for advertising, and purchase history, address and phone to fulfil orders. Collects web browsing history, app activity, search history and account info for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.americanexpress.android.acctsvcs.us",
@@ -267,8 +265,7 @@
    ],
    "dataSafety": "Shares photos, crash logs and device IDs for app features, fraud prevention and analytics. Collects app activity, device IDs, and optionally photos, files, financial info and contact details.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.innersloth.spacemafia",
@@ -320,8 +317,7 @@
    ],
    "dataSafety": "Shares nothing, per the label. Collects device IDs, purchases, crash logs, user IDs, game actions, optional chat content and email.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.babbel.mobile.android.en",
@@ -380,8 +376,7 @@
    ],
    "dataSafety": "Shares device IDs and other info for advertising, and purchases and name for fraud prevention. Collects purchases, device IDs, approximate location, optional voice recordings and app activity, much of it for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.infonow.bofa",
@@ -466,8 +461,7 @@
      "year": 2020,
      "month": 4
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.bereal.ft",
@@ -533,8 +527,7 @@
    ],
    "dataSafety": "Shares user IDs and approximate location for advertising. Collects phone number, photos and videos you post, messages, voice recordings, SMS for invites, optional approximate location, and app activity.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.bestbuy.android",
@@ -670,8 +663,7 @@
    ],
    "dataSafety": "Shares app activity, posts and IDs for analytics and app features. Collects email, user IDs, optional photos, posts, and app activity.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.booking",
@@ -741,8 +733,7 @@
    ],
    "dataSafety": "Shares device IDs and name for advertising, and photos, videos, voice, calendar, files, address, phone, payment and financial info with others, for bookings. Collects app and search activity, email and account info.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.bumble.app",
@@ -811,8 +802,7 @@
    ],
    "dataSafety": "Shares app interactions, device IDs, email, user IDs and other info for advertising, and approximate location, messages, purchases, name and phone for app features. Collects photos, precise location, contacts (optional), sexual orientation and other sensitive details.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.calm.android",
@@ -876,8 +866,7 @@
    ],
    "dataSafety": "Shares app interactions, device IDs, purchase history, email and user IDs for advertising. Collects fitness info, app activity, approximate location and account info.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.intsig.camscanner",
@@ -933,8 +922,7 @@
    ],
    "dataSafety": "Shares device IDs for advertising. Collects your scanned files and photos (optional), purchases, device IDs, and optionally email and phone number.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.king.candycrushsaga",
@@ -1076,8 +1064,7 @@
      "year": 2019,
      "month": 5
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.lemon.lvoverseas",
@@ -1144,8 +1131,7 @@
    ],
    "dataSafety": "Shares installed apps for app functionality. Collects approximate location, photos and voice recordings.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.konylabs.capitalone",
@@ -1244,8 +1230,7 @@
      "year": 2017,
      "month": 2
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.squareup.cash",
@@ -1315,8 +1300,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects payment and financial info, credit score, contacts, photos and approximate location.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "ai.character.app",
@@ -1504,8 +1488,7 @@
      "year": 2013,
      "month": 12
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.openai.chatgpt",
@@ -1577,8 +1560,7 @@
    ],
    "dataSafety": "Shares device IDs for advertising and security. Collects messages, email and approximate location.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.chickfila.cfaflagship",
@@ -1769,8 +1751,7 @@
    ],
    "dataSafety": "Shares device IDs and app activity for analytics and advertising. Collects user IDs, purchases, app activity, approximate location, optional chat and email, much of it for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.anthropic.claude",
@@ -1831,8 +1812,7 @@
    ],
    "dataSafety": "Shares approximate location, email, user IDs and phone number for app features, analytics and Anthropic's own marketing. Collects your chats and files, name, email, phone number, approximate location and optional precise location.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.clue.android",
@@ -1903,8 +1883,7 @@
    ],
    "dataSafety": "Shares email and device IDs for advertising, and name, crash logs and health info for other purposes. Collects cycle and health data you track, fitness info, app interactions and account info.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.coinbase.android",
@@ -1992,8 +1971,7 @@
      "year": 2021,
      "month": 3
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.costco.app.android",
@@ -2145,8 +2123,7 @@
    ],
    "dataSafety": "Shares device IDs, email and user IDs for advertising, and name, address, phone and other info for other purposes. Collects credit score and other financial info, name, address and user IDs for advertising and personalization.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.cvs.launchers.cvs",
@@ -2290,8 +2267,7 @@
      "year": 2025,
      "month": 9
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.disney.disneyplus",
@@ -2356,8 +2332,7 @@
    ],
    "dataSafety": "Shares approximate location, user IDs and device IDs for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.dominospizza",
@@ -2426,8 +2401,7 @@
    ],
    "dataSafety": "Shares installed apps for advertising, plus app interactions, user IDs and device IDs for analytics and marketing. Collects orders, payment info, address, optional precise location, and email and user IDs for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.dd.doordash",
@@ -2527,8 +2501,7 @@
      "year": 2019,
      "month": 5
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.storymatrix.drama",
@@ -2587,8 +2560,7 @@
    ],
    "dataSafety": "Shares device IDs for advertising. Collects search history, installed apps (for advertising), email and user IDs.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.dropbox.android",
@@ -2660,8 +2632,7 @@
      "year": 2012,
      "month": 7
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.duckduckgo.mobile.android",
@@ -2722,8 +2693,7 @@
    ],
    "dataSafety": "Shares no data with other companies. Collects app interactions, crash logs and diagnostics, and an optional email address.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.dunkinbrands.otgo",
@@ -2788,8 +2758,7 @@
      "year": 2018,
      "month": 11
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.duolingo",
@@ -2937,8 +2906,7 @@
    ],
    "dataSafety": "Shares device IDs, app activity, contact details and approximate location, some for advertising. Collects messages, payment info and web browsing.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.espn.score_center",
@@ -3004,8 +2972,7 @@
    ],
    "dataSafety": "Shares device IDs, purchases, name, email, approximate location and app activity for advertising and other purposes, and precise location for app features. Collects the same.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.etsy.android",
@@ -3134,8 +3101,7 @@
    ],
    "dataSafety": "Shares crash logs, diagnostics and device IDs for analytics. Collects your notes, files, optional photos, audio, contacts, calendar and precise location, plus email and device IDs used for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.expedia.bookings",
@@ -3465,8 +3431,7 @@
    ],
    "dataSafety": "Shares name, email, purchases, installed apps, location, photos, fitness info, receipts from your email, app activity and device IDs, much of it for advertising. Collects the same.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "org.mozilla.firefox",
@@ -3531,8 +3496,7 @@
    ],
    "dataSafety": "Shares no data with other companies. Optionally collects approximate location (for sponsored content), email and user IDs (for an account), device IDs, crash logs and app interactions.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.fitbit.FitbitMobile",
@@ -3599,8 +3563,7 @@
    ],
    "dataSafety": "Shares no data with other companies. Collects fitness info, optional health info, photos, voice recordings and precise location, plus name, email, purchase history and app interactions partly for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "flipboard.app",
@@ -3730,8 +3693,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects health and fitness info, approximate location and app activity; some for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.delta.mobile.android",
@@ -3799,8 +3761,7 @@
      "year": 2017,
      "month": 9
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "gbis.gbandroid",
@@ -3860,8 +3821,7 @@
    ],
    "dataSafety": "Shares name, address, phone number, device IDs and precise location, including for advertising. Collects optional email, user IDs, device IDs and location.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.inputmethod.latin",
@@ -3929,8 +3889,7 @@
    ],
    "dataSafety": "Shares nothing, per the label. Collects crash logs, device IDs, and optionally voice input, app activity, search history, installed apps and text you choose to share.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.gm",
@@ -4001,8 +3960,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects emails, contacts, approximate location and app activity; location and activity are listed for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.goodrx",
@@ -4118,8 +4076,7 @@
    ],
    "dataSafety": "Shares no data with other companies. Collects account info, device IDs and app activity, and optionally photos (QR codes) and contacts. No advertising purposes listed.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.calendar",
@@ -4190,8 +4147,7 @@
    ],
    "dataSafety": "Shares nothing, per the label. Collects calendar events, name, email, optional contacts, voice and photos, approximate location and app activity.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.android.chrome",
@@ -4263,8 +4219,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects approximate location, app activity and payment info, some for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.docs",
@@ -4331,8 +4286,7 @@
    ],
    "dataSafety": "Shares no data with other companies. Collects files, photos, contacts, messages, account info and approximate location, with no advertising purposes listed.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.bard",
@@ -4408,8 +4362,7 @@
    ],
    "dataSafety": "Shares no data with other companies. Collects chats, files, photos, contacts, calendar, emails, health and fitness info (optional), precise location (optional), and device IDs and app activity partly for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.chromecast.app",
@@ -4483,8 +4436,7 @@
    ],
    "dataSafety": "Shares nothing, per the label. Collects your address, email, optional voice recordings, photos, contacts and location, and app activity used for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.maps",
@@ -4558,8 +4510,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects precise location, searches, app activity and web browsing, some for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.tachyon",
@@ -4630,8 +4581,7 @@
    ],
    "dataSafety": "Shares nothing, per the label. Collects contacts, calls and recordings, messages, calendar events, files, photos, approximate location and app activity.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.messaging",
@@ -4702,8 +4652,7 @@
    ],
    "dataSafety": "Shares name, email, phone number, IDs and optional precise location for app features. Collects your texts, optional contacts, photos, audio and files, installed apps and app activity.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.photos",
@@ -4776,8 +4725,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects photos, videos, contacts, location and device IDs; several for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.translate",
@@ -4838,8 +4786,7 @@
    ],
    "dataSafety": "Shares no data with other companies. Collects account info, approximate location, device IDs, app activity, and optionally photos and contacts. No advertising purposes listed.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.walletnfcrel",
@@ -4908,8 +4855,7 @@
    ],
    "dataSafety": "Shares payment info, name, IDs, address and phone with others for payments and fraud prevention, not advertising. Collects device IDs and app activity partly for advertising, precise location optional, emails and files.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.grammarly.android.keyboard",
@@ -4962,8 +4908,7 @@
    ],
    "dataSafety": "Shares diagnostics for analytics. Collects device IDs, crash logs, diagnostics, and optionally email and user IDs.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.grindrapp.android",
@@ -5035,8 +4980,7 @@
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects precise location, device IDs, app interactions, email and purchase history for advertising, plus photos, messages and optional HIV status, race and sexual orientation.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "ai.x.grok",
@@ -5097,8 +5041,7 @@
    ],
    "dataSafety": "Shares photos for fraud prevention. Collects photos, device IDs, search history and app activity. No advertising purposes listed.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.grubhub.android",
@@ -5164,8 +5107,7 @@
    ],
    "dataSafety": "Shares precise and approximate location, phone, device IDs, app activity, installed apps and purchase history for advertising. Collects orders, payment info, messages and optional photos and voice.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.wbd.stream",
@@ -5303,8 +5245,7 @@
    ],
    "dataSafety": "Shares name, email, user IDs, precise location, device IDs, crash logs and app interactions, none for advertising. Collects account info, approximate location, app activity and search history.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.hilton.android.hhonors",
@@ -5369,8 +5310,7 @@
      "year": 2014,
      "month": 11
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "co.hinge.app",
@@ -5440,8 +5380,7 @@
    ],
    "dataSafety": "Shares app interactions and device IDs for advertising, and photos, approximate location, name, email, user IDs and phone for app features. Collects optional sexual orientation, race, religion and political beliefs.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.hopper.mountainview.play",
@@ -5495,8 +5434,7 @@
    ],
    "dataSafety": "Shares name, email and purchases for bookings and fraud prevention. Collects name, email, phone, payment info, searches, app activity and device IDs, some used for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.hulu.plus",
@@ -5566,8 +5504,7 @@
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects precise and approximate location, device IDs, app activity, name, email and user IDs, all for advertising and personalization.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.ibotta.android",
@@ -5685,8 +5622,7 @@
    ],
    "dataSafety": "Shares device IDs for analytics and advertising. Collects device IDs, name, email, phone, optional voice recordings and approximate location, and app activity, much of it for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.indeed.android.jobsearch",
@@ -5757,8 +5693,7 @@
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects resumes and files, messages, emails, web browsing and search history, account info, and device IDs and approximate location for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.instacart.client",
@@ -5825,8 +5760,7 @@
    ],
    "dataSafety": "Shares purchase history, device IDs, contact details, app activity and approximate location for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.instagram.android",
@@ -6042,8 +5976,7 @@
    ],
    "dataSafety": "Shares device IDs and app activity for advertising, and payment info, email and phone for bookings. Collects device IDs, app activity, searches and optional contact and payment details.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.myklarnamobile",
@@ -6110,8 +6043,7 @@
    ],
    "dataSafety": "Shares app interactions for advertising. Collects device IDs and app activity for advertising, plus optional photos and in-app messages.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.kroger.mobile",
@@ -6180,8 +6112,7 @@
      "year": 2020,
      "month": 12
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.overdrive.mobile.android.libby",
@@ -6433,8 +6364,7 @@
    ],
    "dataSafety": "Shares device IDs for advertising. Collects phone number, optional contacts, photos, messages, location, voice and payment info, and app activity, with phone number and address used for ads.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.linkedin.android",
@@ -6526,8 +6456,7 @@
      "year": 2012,
      "month": 5
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.lowes.android",
@@ -6655,8 +6584,7 @@
    ],
    "dataSafety": "Shares approximate and precise location, name, email, phone and device IDs; some for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.marriott.mrt",
@@ -6852,8 +6780,7 @@
    ],
    "dataSafety": "Shares app activity, purchases, approximate location, device IDs and user IDs, including for advertising. Collects the same, plus optional photos, address and payment info.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.facebook.orca",
@@ -7024,8 +6951,7 @@
    ],
    "dataSafety": "Shares device IDs, user IDs, approximate location, app interactions and other actions for advertising. Collects files, photos, videos, voice, purchase history and search history.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.azure.authenticator",
@@ -7091,8 +7017,7 @@
    ],
    "dataSafety": "Shares approximate location and some content for app functionality, not advertising. Collects precise location optionally, for security checks.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.microsoft.emmx",
@@ -7162,8 +7087,7 @@
    ],
    "dataSafety": "Shares approximate and precise location for app features, and user IDs for analytics. Collects optional browsing history, payment info, contacts, files and voice, plus user IDs and other info for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.microsoft.office.excel",
@@ -7231,8 +7155,7 @@
    ],
    "dataSafety": "Shares approximate location and device IDs for analytics and advertising. Collects files, photos, app activity and purchase history.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.microsoft.skydrive",
@@ -7298,8 +7221,7 @@
    ],
    "dataSafety": "Shares nothing, per the label. Collects your files, photos, videos and audio, name, email, approximate location, purchases and diagnostics.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.microsoft.office.outlook",
@@ -7372,8 +7294,7 @@
    ],
    "dataSafety": "Shares device IDs for advertising. Collects emails and contacts for app functionality.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.touchtype.swiftkey",
@@ -7442,8 +7363,7 @@
    ],
    "dataSafety": "Shares nothing, per the label. Collects app activity, installed apps, device IDs, and optionally email, search history, typed text, photos and location, some of it used for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.microsoft.teams",
@@ -7505,8 +7425,7 @@
    ],
    "dataSafety": "Shares your name for app features only. Collects messages, files, photos, videos, voice recordings, calendar, contacts and optional precise location. No advertising purposes listed.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.microsoft.office.word",
@@ -7574,8 +7493,7 @@
    ],
    "dataSafety": "Shares approximate location and device IDs for analytics and advertising. Collects files, photos, voice recordings, app activity and purchase history.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.mojang.minecraftpe",
@@ -7646,8 +7564,7 @@
    ],
    "dataSafety": "Shares user IDs, app activity and approximate location, including for advertising. Collects in-game chat, purchases, content you make, user IDs and diagnostics.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.scopely.monopolygo",
@@ -7701,8 +7618,7 @@
    ],
    "dataSafety": "Shares approximate location and device IDs, including for advertising. Collects app activity, purchases, approximate location, device IDs and optional contacts, photos and files.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "epic.mychart.android",
@@ -7834,8 +7750,7 @@
      "year": 2018,
      "month": 2
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.netflix.mediaclient",
@@ -7900,8 +7815,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects approximate location, app activity, device IDs and email for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.nextdoor",
@@ -8030,8 +7944,7 @@
    ],
    "dataSafety": "Shares health and fitness info, race and ethnicity, photos, approximate location, name, email, searches, messages and browsing history, many for advertising. Collects the same.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.nordvpn.android",
@@ -8147,8 +8060,7 @@
    ],
    "dataSafety": "Shares app activity, email and device IDs for analytics and advertising. Collects name, email, your pages and files, optional photos and audio, and app activity.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.offerup",
@@ -8215,8 +8127,7 @@
    ],
    "dataSafety": "Shares device IDs, installed apps and approximate location for advertising. Collects messages, photos, name, email, searches, installed apps, and approximate or optional precise location.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.opera.browser",
@@ -8274,8 +8185,7 @@
    ],
    "dataSafety": "Shares device IDs for advertising and fraud prevention. Collects device IDs, installed apps, browsing history, optional app activity and approximate location.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.pandora.android",
@@ -8345,8 +8255,7 @@
    ],
    "dataSafety": "Shares device IDs, approximate location, email, user IDs, other info and voice recordings for advertising. Collects precise location (optional), purchase and search history, and app activity for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.cbs.app",
@@ -8421,8 +8330,7 @@
      "year": 2018,
      "month": 1
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.paypal.android.p2pmobile",
@@ -8570,8 +8478,7 @@
    ],
    "dataSafety": "Shares approximate location, device IDs, app interactions, name, email, user IDs and address for advertising. Collects viewing and search activity, installed apps and account info, almost all for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.onepeloton.callisto",
@@ -8626,8 +8533,7 @@
    ],
    "dataSafety": "Shares app activity, approximate location and device IDs for analytics and advertising. Collects app activity, optional contacts, location, photos, fitness info and contact details.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "ai.perplexity.app.android",
@@ -8744,8 +8650,7 @@
    ],
    "dataSafety": "Shares app activity, device IDs and user IDs for analytics and advertising, and photos for app features. Collects photos of problems, app activity, purchases and device IDs.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.picsart.studio",
@@ -8883,8 +8788,7 @@
      "year": 2017,
      "month": 11
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "tv.pluto.android",
@@ -8959,8 +8863,7 @@
      "year": 2018,
      "month": 10
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.nianticlabs.pokemongo",
@@ -9025,8 +8928,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects precise location, device IDs, email and purchases for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.poshmark.app",
@@ -9099,8 +9001,7 @@
      "year": 2018,
      "month": 5
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "ch.protonvpn.android",
@@ -9152,8 +9053,7 @@
    ],
    "dataSafety": "Shares nothing, per the label. Collects email, user IDs, purchases, and optionally phone number and crash logs.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.quizlet.quizletandroid",
@@ -9340,8 +9240,7 @@
    ],
    "dataSafety": "Shares device IDs, purchases, email, user IDs and app activity for advertising. Collects browsing history, installed apps, purchases, location and app activity, much of it for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.newleaf.app.android.victor",
@@ -9405,8 +9304,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects approximate location and name, both optional.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.ringapp",
@@ -9464,8 +9362,7 @@
    ],
    "dataSafety": "Shares approximate and precise location, videos, email and phone number for app features, analytics and fraud prevention. Collects videos, photos, location, address and app activity.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.robinhood.android",
@@ -9547,8 +9444,7 @@
      "year": 2021,
      "month": 11
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.roblox.client",
@@ -9744,8 +9640,7 @@
    ],
    "dataSafety": "Shares approximate location and device IDs for advertising. Collects app activity, purchases, approximate location, user IDs and device IDs, much of it for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.shazam.android",
@@ -9811,8 +9706,7 @@
    ],
    "dataSafety": "Shares no data with other companies. Collects crash logs, diagnostics, app interactions, search history, approximate location, and optional device IDs, email and purchase history, some for personalization.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.zzkko",
@@ -9948,8 +9842,7 @@
    ],
    "dataSafety": "Shares name, email, user IDs and phone number for advertising. Collects purchases, searches, app activity, optional emails from your inbox, address and approximate location.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "org.thoughtcrime.securesms",
@@ -10005,8 +9898,7 @@
    ],
    "dataSafety": "No data shared or collected, per the label.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.Slack",
@@ -10076,8 +9968,7 @@
      "year": 2015,
      "month": 3
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "jp.gocro.smartnews.android",
@@ -10133,8 +10024,7 @@
    ],
    "dataSafety": "Shares approximate and precise location, user IDs, app activity and device IDs, much of it for advertising. Collects the same, plus optional name, email and photos.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.snapchat.android",
@@ -10215,8 +10105,7 @@
      "year": 2014,
      "month": 1
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.sofi.mobile",
@@ -10272,8 +10161,7 @@
    ],
    "dataSafety": "Shares name, email, phone, IDs, payment info, purchases, credit score and app activity, much of it for advertising. Collects the same, plus files and optional contacts.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.soundcloud.android",
@@ -10435,8 +10323,7 @@
      "year": 2020,
      "month": 4
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.starbucks.mobilecard",
@@ -10503,8 +10390,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects device IDs, contact details, purchases and app activity for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.strava",
@@ -10573,8 +10459,7 @@
    ],
    "dataSafety": "Shares device IDs, crash logs and diagnostics. Collects GPS activities, optional health and fitness info, photos and contacts, plus email, user IDs, purchases and activity partly for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.kiloo.subwaysurf",
@@ -10640,8 +10525,7 @@
    ],
    "dataSafety": "Shares purchase history, approximate location, app interactions, other actions and user IDs for advertising, plus device IDs and diagnostics. Collects the same, mostly for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.tacobell.ordering",
@@ -10771,8 +10655,7 @@
    ],
    "dataSafety": "Shares name, email, address, phone, purchase history and app activity for advertising. Collects payment info and search history.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "org.telegram.messenger",
@@ -10835,8 +10718,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects messages, contacts, location and media only for app functionality.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.einnovation.temu",
@@ -10900,8 +10782,7 @@
    ],
    "dataSafety": "Shares device IDs for advertising. Collects payment info, photos and approximate location.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.enflick.android.TextNow",
@@ -11047,8 +10928,7 @@
      "year": 2014,
      "month": 2
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.weather.Weather",
@@ -11116,8 +10996,7 @@
    ],
    "dataSafety": "Shares approximate location for advertising, and app interactions, search history, device IDs, precise location, name, email and user IDs for other purposes. Collects optional approximate and precise location for advertising and personalization.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.instagram.barcelona",
@@ -11286,8 +11165,7 @@
    ],
    "dataSafety": "Shares photos, videos, voice and user IDs for analytics. Collects contacts, location, web browsing, purchases and app activity, many for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.tiktok.lite.go",
@@ -11356,8 +11234,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label, though the policy describes sharing with ad partners. Collects web browsing, purchases, search history and app activity for advertising, plus optional contacts, photos and messages.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.thetileapp.tile",
@@ -11481,8 +11358,7 @@
    ],
    "dataSafety": "Shares photos, device IDs, app activity, contact details and approximate location. Collects optional sexual orientation.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.tripadvisor.tripadvisor",
@@ -11605,8 +11481,7 @@
    ],
    "dataSafety": "Shares app interactions, other actions, device IDs, email and user IDs for advertising. Collects viewing and search activity, device IDs and optional location, mostly for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.tumblr",
@@ -11680,8 +11555,7 @@
      "year": 2013,
      "month": 2
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "tv.twitch.android.app",
@@ -11856,8 +11730,7 @@
      "year": 2014,
      "month": 5
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.ubercab.eats",
@@ -11962,8 +11835,7 @@
      "year": 2014,
      "month": 5
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.venmo",
@@ -12029,8 +11901,7 @@
    ],
    "dataSafety": "No data shared, per the label. Collects contacts optionally.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.viber.voip",
@@ -12096,8 +11967,7 @@
    ],
    "dataSafety": "Shares device IDs, email and approximate location for advertising, plus payment, purchase and precise location data for fraud prevention. Collects contacts, phone number, browsing history, app activity and location, and optionally political or religious beliefs.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "fr.vinted",
@@ -12223,8 +12093,7 @@
    ],
    "dataSafety": "Shares address, phone, payment info, photos, location (including for advertising), searches, app activity and device IDs. Collects name, email, optional health info, purchases, location and messages.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.walmart.android",
@@ -12296,8 +12165,7 @@
    ],
    "dataSafety": "Shares email, user IDs and device IDs for advertising. Collects precise location, health and payment info, app activity and searches.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.waze",
@@ -12360,8 +12228,7 @@
    ],
    "dataSafety": "Shares device IDs for analytics and advertising. Collects precise location, searches and address for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.naver.linewebtoon",
@@ -12416,8 +12283,7 @@
    ],
    "dataSafety": "Shares app activity, installed apps, other info and device IDs for advertising. Collects app activity, purchases, name, user IDs, approximate location, installed apps and device IDs.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.tencent.mm",
@@ -12477,8 +12343,7 @@
    ],
    "dataSafety": "Shares nothing, per the label. Collects phone number, messages, photos, videos, files, voice, optional contacts and payment info, and app activity and purchases used for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.wf.wellsfargomobile",
@@ -12530,8 +12395,7 @@
    ],
    "dataSafety": "The label says the app collects and shares no data.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.whatnot_mobile",
@@ -12594,8 +12458,7 @@
    ],
    "dataSafety": "Shares voice recordings for app features. Collects name, address, phone, payment info, photos, videos and app activity. No advertising purposes listed on the label.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.whatsapp",
@@ -12883,8 +12746,7 @@
      "year": 2021,
      "month": 1
     }
-   ],
-   "policyChecked": "Dec 11, 2026"
+   ]
   },
   {
    "packageName": "com.yelp.android",
@@ -12953,8 +12815,7 @@
    ],
    "dataSafety": "Shares email, user IDs, approximate and precise location, device IDs, app interactions and search history for advertising. Collects reviews, photos, messages, purchase history and account info, much of it for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.youtube",
@@ -13030,8 +12891,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects purchase history, web browsing, location, search history, installed apps and contact details for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.youtube.kids",
@@ -13104,8 +12964,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects app activity, search history, approximate location and device IDs, some listed for advertising.",
    "breachesChecked": false,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.google.android.apps.youtube.music",
@@ -13176,8 +13035,7 @@
    ],
    "dataSafety": "Shares nothing, per the label. Collects device IDs, purchases, app activity, search history and installed apps, with IDs and activity used for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   },
   {
    "packageName": "com.zillow.android.zillowmap",
@@ -13314,8 +13172,7 @@
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects messages, contacts, photos, audio and optional precise location for app functionality; name for advertising.",
    "breachesChecked": true,
-   "breaches": [],
-   "policyChecked": "Dec 11, 2026"
+   "breaches": []
   }
  ]
 }

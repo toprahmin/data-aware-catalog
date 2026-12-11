@@ -10,7 +10,7 @@ on:
   schedule:
     - cron: "23 10 * * 1"   # every Monday, 10:23 UTC
   workflow_dispatch:
-  push:  # TEMPORARY: first run on the work branch, to save the first snapshots
+  push:  # TEMPORARY: first runs on the work branch, to save the first snapshots
     branches: [claude/project-thread-5i937i]
     paths: [.github/workflows/policies.yml]
 
@@ -30,6 +30,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Install a headless browser, for pages built by JavaScript
+        run: |
+          pip install --quiet playwright
+          python3 -m playwright install --with-deps chromium > /dev/null
       - name: Read every policy and compare it with the saved copy
         run: |
           python3 tools/check_policies.py --changes /tmp/policy-changes | tee /tmp/policies.log
