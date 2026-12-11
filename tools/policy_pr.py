@@ -17,7 +17,7 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from policy_text import changed_lines, diff_text, grade  # noqa: E402
+from policy_text import changed_lines, diff_text, grade, line_id  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEYS = {"sell": "Selling or sharing", "ads": "Ads", "loc": "Location", "content": "Your content",
@@ -67,9 +67,9 @@ def main():
     old_rec = json.loads(at_ref(args.base, rec_rel) or here(rec_rel))
     old_snap, new_snap = at_ref(args.base, snap_rel) or "", here(snap_rel) or ""
     # Leave out lines known to change on every reading (see check_policies.py).
-    noise = set(json.loads(at_ref(args.base, "policies/ignore.json") or "{}").get(args.package, []))
-    old_snap = "".join(l + "\n" for l in old_snap.splitlines() if l not in noise)
-    new_snap = "".join(l + "\n" for l in new_snap.splitlines() if l not in noise)
+    noise = set((json.loads(at_ref(args.base, "policies/memory.json") or "{}").get(args.package) or {}).get("noisy", []))
+    old_snap = "".join(l + "\n" for l in old_snap.splitlines() if line_id(l) not in noise)
+    new_snap = "".join(l + "\n" for l in new_snap.splitlines() if line_id(l) not in noise)
 
     ol, os_ = grade(old_rec)
     regraded = new_rec != old_rec

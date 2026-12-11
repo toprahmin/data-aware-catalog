@@ -8,6 +8,7 @@ works out an app's public A-F policy grade the same way the Data Aware app does
 No dependencies beyond Python 3.
 """
 import difflib
+import hashlib
 import html.parser
 import math
 import re
@@ -81,24 +82,57 @@ def html_to_text(page):
 
 
 def words(line):
-    return len(re.findall(r"\w+", line))
+    """Real words in a line: two or more letters, so dates, times, numbers and codes don't count."""
+    return len(re.findall(r"[^\W\d_]{2,}", line))
 
 
-def changed_lines(old, new, min_words=5, ignore=()):
-    """Lines removed and added between two snapshots, leaving out short lines such as menu items or
-    counters, and lines in ignore (ones seen to come and go between two readings of the same page)."""
-    removed, added = [], []
+def counts(line, min_words=5):
+    """Whether a line is long enough to be policy text, and isn't code or data left in the page."""
+    return words(line) >= min_words and not line.startswith(("{", "["))
+
+
+def line_id(text):
+    return hashlib.sha1(text.encode()).hexdigest()[:10]
+
+
+def changed_lines(old, new, ignore=()):
+    """Policy lines removed and added between two snapshots, in page order. Leaves out short lines
+    (menus, counters), lines that only moved, and lines whose line_id is in ignore (ones known to
+    come and go between readings)."""
     ignore = set(ignore)
-    for op in difflib.ndiff(old.splitlines(), new.splitlines()):
-        if op[2:] in ignore:
-            continue
-        if op.startswith("- ") and words(op[2:]) >= min_words:
-            removed.append(op[2:])
-        elif op.startswith("+ ") and words(op[2:]) >= min_words:
-            added.append(op[2:])
-    # A line that only moved isn't a change.
-    moved = set(removed) & set(added)
-    return [l for l in removed if l not in moved], [l for l in added if l not in moved]
+    old_l = [l for l in old.splitlines() if counts(l) and line_id(l) not in ignore]
+    new_l = [l for l in new.splitlines() if counts(l) and line_id(l) not in ignore]
+    old_s, new_s = set(old_l), set(new_l)
+    removed = list(dict.fromkeys(l for l in old_l if l not in new_s))
+    added = list(dict.fromkeys(l for l in new_l if l not in old_s))
+    return removed, added
+
+
+def compare(old, new, memory):  # noqa: C901
+    """Decides whether a policy really changed, using what earlier weeks saw (memory, updated in place):
+
+    - memory["pending"]: line_ids that were new or missing last week, not yet confirmed.
+    - memory["noisy"]: line_ids seen to come and go (shown for a week, then gone again; or different
+      between two readings a minute apart). They never count.
+
+    A line counts as changed only when it's new or missing two weekly checks in a row.
+    Returns (removed, added): the confirmed changed lines.
+    """
+    noisy = set(memory.get("noisy", []))
+    pending = set(memory.get("pending", []))
+    if memory.get("snapshot") != line_id(old):
+        # The saved copy was replaced since last week (a pull request was merged or closed):
+        # last week's differences were against the old copy, so they mean nothing now.
+        pending = set()
+    memory["snapshot"] = line_id(old)
+    removed, added = changed_lines(old, new, noisy)
+    now = {line_id(l) for l in removed + added}
+    # Something new or missing last week that's back to normal now was just passing through.
+    noisy |= pending - now
+    confirmed = now & pending
+    memory["noisy"] = sorted(noisy)
+    memory["pending"] = sorted(now)
+    return [l for l in removed if line_id(l) in confirmed], [l for l in added if line_id(l) in confirmed]
 
 
 def diff_text(old, new, limit=80):

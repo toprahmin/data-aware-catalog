@@ -8,8 +8,10 @@ copy saved in policies/snapshots/<package name>.txt.
 - No saved copy yet: the text is saved as the first snapshot.
 - Same text, or only short lines changed (menus, dates in a footer, counters):
   the snapshot is refreshed and nothing else happens.
-- Whole sentences added or removed: the new text is written to the --changes
-  folder, with changes.json listing those apps. The saved snapshot is left as
+- Whole sentences added or removed, and the same ones were new or missing last
+  week too (so a passing difference, like a rotating ad or a notice that
+  depends on where the reader is, doesn't count): the new text is written to
+  the --changes folder, with changes.json listing those apps. The saved snapshot is left as
   it is, so the change shows up as a diff in the pull request the workflow
   opens for that app.
 - The page couldn't be read (blocked, timed out, needs a browser, not a web
@@ -21,6 +23,7 @@ catalog.json as "policyChecked".
 
     python3 tools/check_policies.py --changes /tmp/policy-changes
     python3 tools/check_policies.py --only com.whatsapp,com.discord
+    python3 tools/check_policies.py --same com.whatsapp a.txt b.txt   # exit 0 if no real difference
 
 No dependencies beyond Python 3.
 """
@@ -37,7 +40,7 @@ import urllib.request
 import zlib
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from policy_text import changed_lines, html_to_text  # noqa: E402
+from policy_text import changed_lines, compare, html_to_text, line_id  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORDS = os.path.join(ROOT, "apps")
@@ -45,9 +48,9 @@ SNAPSHOTS = os.path.join(ROOT, "policies", "snapshots")
 STATE = os.path.join(ROOT, "policies", "state.json")
 # How each page was read last time ("plain" download or "browser"), so it's read the same way next time.
 METHODS = os.path.join(ROOT, "policies", "methods.json")
-# Per app, lines seen to differ between two readings of the same page a minute apart (rotating
-# ads, region notices, pop-ups). They are left out when comparing.
-IGNORE = os.path.join(ROOT, "policies", "ignore.json")
+# Per app, what earlier weeks saw: lines waiting for a second sighting, and lines known to come and
+# go (rotating ads, notices that depend on where the reader is). See compare() in policy_text.py.
+MEMORY = os.path.join(ROOT, "policies", "memory.json")
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
@@ -198,7 +201,17 @@ def read_policy(record, cache, methods=None, browser=None):
     return "\n".join(parts), switched
 
 
+def same(pkg, a, b):
+    """Exit status 0 when two readings of an app's policy differ only in short or known-noisy lines."""
+    memory = json.load(open(MEMORY, encoding="utf-8")) if os.path.exists(MEMORY) else {}
+    noisy = (memory.get(pkg) or {}).get("noisy", [])
+    removed, added = changed_lines(open(a, encoding="utf-8").read(), open(b, encoding="utf-8").read(), noisy)
+    raise SystemExit(1 if removed or added else 0)
+
+
 def main():
+    if sys.argv[1:2] == ["--same"]:
+        return same(*sys.argv[2:5])
     ap = argparse.ArgumentParser()
     ap.add_argument("--changes", help="folder for the new text of changed policies")
     ap.add_argument("--only", help="comma-separated package names to check")
@@ -212,24 +225,17 @@ def main():
     if args.changes:
         os.makedirs(args.changes, exist_ok=True)
     methods = json.load(open(METHODS, encoding="utf-8")) if os.path.exists(METHODS) else {}
-    ignore = json.load(open(IGNORE, encoding="utf-8")) if os.path.exists(IGNORE) else {}
+    memory = json.load(open(MEMORY, encoding="utf-8")) if os.path.exists(MEMORY) else {}
     recheck_cache = {}
 
-    def noise(pkg, record, text):
-        """Reads the policy a second time and remembers the lines that differ as noise."""
+    def noisy_lines(record, text):
+        """Reads the policy a second time; the line_ids of lines that differ between the two readings."""
         try:
             again, _ = read_policy(record, recheck_cache, dict(methods), browser)
         except CantCheck:
-            return
-        differ = set(text.splitlines()) ^ set(again.splitlines())
-        if differ:
-            ignore[pkg] = sorted(set(ignore.get(pkg, [])) | differ)
-    browser = None
-    if not args.no_browser:
-        browser = Browser()
-        if not browser.available():
-            print("playwright isn't installed: pages that need a browser will be listed as couldn't check")
-            browser = None
+            return set()
+        return {line_id(l) for l in set(text.splitlines()) ^ set(again.splitlines())}
+
     cache, changes, counts = {}, [], {"first": 0, "unchanged": 0, "changed": 0, "couldn't check": 0}
     failed = []
 
@@ -254,18 +260,21 @@ def main():
         entry["checked"] = args.today
         entry["hash"] = hashlib.sha256(text.encode()).hexdigest()[:16]
         old = open(snap, encoding="utf-8").read() if os.path.exists(snap) else None
+        mem = memory.setdefault(pkg, {})
         if old is None or switched:
             # A page read a different way looks different without the policy changing: start again from here.
             status = "first"
             open(snap, "w", encoding="utf-8").write(text)
-            ignore.pop(pkg, None)
-            noise(pkg, record, text)
+            memory[pkg] = {"snapshot": line_id(text), "noisy": sorted(noisy_lines(record, text))}
         else:
-            removed, added = changed_lines(old, text, ignore=ignore.get(pkg, ()))
+            removed, added = compare(old, text, mem)
             if removed or added:
-                # Make sure it isn't something that changes on every reading.
-                noise(pkg, record, text)
-                removed, added = changed_lines(old, text, ignore=ignore.get(pkg, ()))
+                # Make sure it isn't something that differs on every reading.
+                extra = noisy_lines(record, text)
+                if extra:
+                    mem["noisy"] = sorted(set(mem["noisy"]) | extra)
+                    removed = [l for l in removed if line_id(l) not in extra]
+                    added = [l for l in added if line_id(l) not in extra]
             if removed or added:
                 status = "changed"
                 changes.append({"packageName": pkg, "name": record["name"],
@@ -274,16 +283,18 @@ def main():
                     open(os.path.join(args.changes, pkg + ".txt"), "w", encoding="utf-8").write(text)
             else:
                 status = "unchanged"
-                if old != text:
+                if old != text and not mem["pending"]:
+                    # Only short or known-noisy lines differ: keep the copy current.
                     open(snap, "w", encoding="utf-8").write(text)
+                    mem["snapshot"] = line_id(text)
         entry["status"] = status
         state[pkg] = entry
         counts[status] += 1
 
     if browser:
         browser.close()
-    with open(IGNORE, "w", encoding="utf-8") as f:
-        json.dump(dict(sorted(ignore.items())), f, indent=1, ensure_ascii=False)
+    with open(MEMORY, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(memory.items())), f, indent=1)
         f.write("\n")
     with open(METHODS, "w", encoding="utf-8") as f:
         json.dump(dict(sorted(methods.items())), f, indent=1)

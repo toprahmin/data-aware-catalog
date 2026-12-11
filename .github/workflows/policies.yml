@@ -66,7 +66,7 @@ jobs:
             git checkout -q main
             if [ -n "$pr" ]; then
               git checkout -q -B "$branch" "origin/$branch"
-              if cmp -s "/tmp/policy-changes/${pkg}.txt" "$snap"; then
+              if python3 tools/check_policies.py --same "$pkg" "$snap" "/tmp/policy-changes/${pkg}.txt"; then
                 echo "- ${pkg}: already waiting in #${pr}" >> /tmp/prs.md
                 continue
               fi
