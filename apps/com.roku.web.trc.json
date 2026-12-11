@@ -1,0 +1,75 @@
+{
+ "packageName": "com.roku.web.trc",
+ "name": "Roku",
+ "developer": "Roku, Inc.",
+ "group": "Entertainment",
+ "color": "#6F1AB1",
+ "domain": "roku.com",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "Roku Privacy Policy (last updated November 6, 2026)",
+   "url": "https://docs.roku.com/published/userprivacypolicy/en/us"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.roku.web.trc&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for analytics and advertising. Collects user IDs, search history and app activity.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says that in the past 12 months it sold and shared for cross-context ads each category of personal information it lists.",
+   "quote": "Roku has collected, processed, disclosed, shared for cross-context behavioral advertising, and sold each of the categories of Personal Information"
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses your information to show personalized ads on Roku and on other websites, apps and devices.",
+   "quote": "We use your information to show you ads (including personalized ads) through the Roku Services, on Third-Party Channels, and on third-party websites"
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise geolocation, for example to provide and personalize the service."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Collects and may review photos, videos or audio you upload, and voice commands from linked assistants."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Gets health, wellness and demographic information about you from business partners, and its sale list covers every category it collects."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as needed for business purposes. You can turn off keeping voice recordings in Voice Settings.",
+   "optOut": "roku.com: My account > Voice Settings."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "May use data from you and your devices to train its machine learning models. No opt-out is described.",
+   "quote": "data collected from you or your devices may be used to improve Roku’s internal machine learning models"
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Roku privacy policy",
+    "url": "https://docs.roku.com/published/userprivacypolicy/en/us"
+   }
+  ],
+  "email": [
+   "privacy@roku.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "names": [
+   "Roku"
+  ],
+  "list": []
+ }
+}

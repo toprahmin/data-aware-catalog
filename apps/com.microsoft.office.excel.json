@@ -1,0 +1,76 @@
+{
+ "packageName": "com.microsoft.office.excel",
+ "name": "Microsoft Excel",
+ "developer": "Microsoft Corporation",
+ "group": "Work and productivity",
+ "color": "#107C41",
+ "domain": "microsoft.com",
+ "iconUrl": "https://play-lh.googleusercontent.com/yycGmvRqYttLxLsu_2mMo17jb5KVfrSSj0W67w5nN6QcOn30HIxQ7DBwdNVtbTRTFCQNd5vNyd-bgeGfmiSS",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "Microsoft Privacy Statement (last updated November 2026)",
+   "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.microsoft.office.excel&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares approximate location and device IDs for analytics and advertising. Collects files, photos, app activity and purchase history.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "The label lists approximate location and device IDs as shared with other companies for advertising."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares your device IDs and location with others for advertising, per the label. Microsoft offers an opt-out.",
+   "optOut": "Microsoft ad settings: account.microsoft.com/privacy/ad-settings"
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location only, though the label says it's shared for advertising."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your spreadsheets and files, and can access photos you add."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial account data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Microsoft keeps personal data as long as needed to provide its products and for other business and legal purposes, with no fixed periods stated.",
+   "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request.",
+   "optOut": "account.microsoft.com/privacy > clear activity data, or close your Microsoft account."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Microsoft says it may use your data to develop and train its AI models. The privacy statement doesn't describe a way to opt out.",
+   "quote": "we may use your data to develop and train our AI models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Microsoft privacy dashboard",
+    "url": "https://account.microsoft.com/privacy"
+   },
+   {
+    "label": "Microsoft ad settings",
+    "url": "https://account.microsoft.com/privacy/ad-settings"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content",
+  "ai"
+ ],
+ "breaches": {
+  "list": []
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "packageName": "com.google.android.apps.authenticator2",
+ "name": "Google Authenticator",
+ "developer": "Google LLC",
+ "group": "Utilities",
+ "color": "#4285F4",
+ "domain": "google.com",
+ "iconUrl": "https://play-lh.googleusercontent.com/4qyuLCJkVpVfoIeu6b0ld6LkKzPHHby9ZilLbxhUZLK4f64o65oHGW-ZsuVe3LAWDVuIZpkQISmmVvA4-qnofw",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "Google Privacy Policy (effective November 30, 2026)",
+   "url": "https://policies.google.com/privacy?hl=en-US"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.authenticator2&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares no data with other companies. Collects account info, device IDs and app activity, and optionally photos (QR codes) and contacts. No advertising purposes listed.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Google says it does not sell your personal information and does not \"share\" it as the California law defines it. The label lists no sharing with other companies.",
+   "quote": "Google does not sell your personal information."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "Authenticator shows no ads, and the label lists no advertising purpose for any data."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "The label lists no location. Google's policy says it can tell your general area from your IP address."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses the camera to scan setup QR codes. If you sign in, your codes sync to your Google Account."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "The label lists no health, biometric or financial data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Kept until you delete it from your Google Account. Google says some data is kept longer for security, fraud prevention or financial record-keeping.",
+   "quote": "And some data we retain for longer periods of time when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping.",
+   "optOut": "Translate app > History > Clear all history; myactivity.google.com to delete saved activity."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Google's policy says it uses publicly available information to train its AI models. It doesn't say whether your Authenticator data is used."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Activity controls",
+    "url": "https://myactivity.google.com/activitycontrols"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "ignored": [
+   {
+    "id": "ca:google:05/06/2016",
+    "why": "Google employees' data at a benefits vendor, not users."
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "packageName": "com.kalshi.mobile",
+ "name": "Kalshi",
+ "developer": "KalshiEX LLC",
+ "group": "Banking and finance",
+ "color": "#00D991",
+ "domain": "kalshi.com",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "Kalshi Privacy Policy (no date stated)",
+   "url": "https://kalshi.com/docs/kalshi-privacy-policy.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.kalshi.mobile&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs and email address for advertising. Collects name, address, phone, payment info and app activity.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell or rent personal information, but lets ad networks collect data through cookies. The label lists device IDs and email as shared for advertising.",
+   "quote": "We do not sell or rent your personal information to third parties"
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shows targeted ads based on your browsing on other sites.",
+   "quote": "serve you targeted advertisements based on your online browsing history",
+   "optOut": "Industry opt-outs: optout.networkadvertising.org and optout.aboutads.info."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location with your permission, to check you're allowed to trade where you are."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't collect contacts, photos or messages. It may record phone calls with Kalshi."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects your Social Security number and date of birth to verify your identity for trading.",
+   "quote": "Identity Data includes your full name, date of birth, gender, social security number"
+  },
+  "ret": {
+   "level": null,
+   "reason": "The policy states no retention periods."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't mention AI or machine learning."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Kalshi privacy policy",
+    "url": "https://kalshi.com/docs/kalshi-privacy-policy.html"
+   }
+  ],
+  "email": [
+   "legal@kalshi.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "Kalshi",
+   "KalshiEX"
+  ],
+  "list": []
+ }
+}

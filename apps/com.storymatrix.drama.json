@@ -1,0 +1,71 @@
+{
+ "packageName": "com.storymatrix.drama",
+ "name": "DramaBox",
+ "developer": "StoryMatrix Pte. Ltd.",
+ "group": "Entertainment",
+ "color": "#FF3D57",
+ "domain": "dramaboxdb.com",
+ "graded": "2026-12-11",
+ "sources": [
+  {
+   "title": "DramaBox Privacy Policy (last updated November 24, 2026)",
+   "url": "https://support.dramaboxdb.com/privacy.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.storymatrix.drama&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for advertising. Collects search history, installed apps (for advertising), email and user IDs.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell data, but shares device IDs, cookies and browsing data with ad partners for cross-context behavioral ads.",
+   "quote": "We do not sell your personal information."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares technical and usage data with ad partners for cross-context behavioral advertising. The label lists device IDs and installed apps for advertising."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "The label lists no location. The policy describes none beyond your device and network details."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Collects photos and videos only if you send them with feedback."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Says it uses sensitive information only as California law allows. The label lists none."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data only as long as necessary for its purpose, with no fixed periods stated."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "DramaBox privacy policy",
+    "url": "https://support.dramaboxdb.com/privacy.html"
+   }
+  ],
+  "email": [
+   "DPO@dramabox.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "names": [
+   "StoryMatrix",
+   "DramaBox"
+  ],
+  "list": []
+ }
+}
