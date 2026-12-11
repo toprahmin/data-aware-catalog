@@ -1,0 +1,66 @@
+name: Publish approved news
+
+# Runs when the repository owner ticks a box in the "News stories to review" issue
+# or comments a command on it (see tools/review_news.py). Anyone else is ignored.
+on:
+  issues:
+    types: [edited]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'news-review') &&
+      github.event.sender.login == github.repository_owner &&
+      github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply the approvals
+        id: apply
+        env:
+          # Passed through the environment, never pasted into the script, so issue text can't run as code.
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "issues" ]; then
+            printf '%s' "$ISSUE_BODY" > /tmp/input.md
+            python3 tools/review_news.py approve /tmp/input.md > /tmp/report.md
+          else
+            printf '%s' "$COMMENT_BODY" > /tmp/input.md
+            python3 tools/review_news.py command /tmp/input.md > /tmp/report.md
+          fi
+          cat /tmp/report.md
+          python3 tools/build_news.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A news news.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Publish reviewed news" -q
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Refresh the list and reply
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          python3 tools/review_news.py render > /tmp/body.md
+          gh issue edit "$NUMBER" --body-file /tmp/body.md
+          if [ -s /tmp/report.md ]; then
+            printf '%s\n\nPhones pick up published stories on their next daily news download.\n' "$(cat /tmp/report.md)" > /tmp/reply.md
+            gh issue comment "$NUMBER" --body-file /tmp/reply.md
+          fi
