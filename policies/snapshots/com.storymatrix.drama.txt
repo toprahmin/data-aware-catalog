@@ -1,0 +1,303 @@
+=== https://support.dramaboxdb.com/privacy.html
+Last Updated: [November 24, 2026]
+This Privacy Policy applies to the DramaBox services, including the DramaBox application, website, software and related services ("DramaBox" or "Platform"). DramaBox is provided by StoryMatrix Pte. Ltd., a company operating under the laws of Singapore, with its registered address at 250 NORTH BRIDGE ROAD, #29-03, RAFFLES CITY TOWER, SINGAPORE 179101 ("we" or "us").
+We recognize that your privacy is very important, and we are committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, share, process and store your personal information in connection with our services, and describes your choices regarding the use, access, and correction of your personal data. This Privacy Policy applies globally, with jurisdiction-specific provisions detailed in the Supplemental Terms – Jurisdiction-Specific section.
+This Privacy Policy applies only to the data collection and processing activities conducted on this website/application or in connection with our Services, including web checkout, and does not apply to any data collection or processing activities carried out by third-party websites, applications, or service providers when they process personal information independently for their own purposes. Please note that when you interact with such third-party websites or applications, you may provide them with your personal information, and those third parties may have different privacy policies and practices. We encourage you to review their privacy policies to understand how they handle your personal information.
+IF YOU DO NOT AGREE WITH THIS PRIVACY POLICY, PLEASE DO NOT USE DRAMABOX.
+THIS PRIVACY POLICY IS IMPORTANT, AND WE HOPE THAT YOU WILL TAKE THE TIME TO READ IT CAREFULLY BEFORE YOU USE DRAMABOX.
+This Privacy Policy covers the following topics:
+1. What Information We Collect
+2. How We Use Your Information
+3. How We Share Your Information
+4. How We Store and Protect Your Information
+5. What Are Your Rights and Choices
+6. How We Process Minors’ Information
+7. International Transfers
+8. Privacy Policy Updates
+9. How to Contact Us
+10. Language
+11. Governing Law and Dispute Resolution
+12. Supplemental Terms – Jurisdiction-Specific
+1. What Information We Collect
+We may collect the following information about you:
+1.1 Information You Provide
+Account Registration and Login Information. Where you choose to register for or log in to DramaBox using your mobile phone number in supported regions, we may collect your mobile phone number and related verification information for the purposes of account registration, identity verification, login authentication, account security, and compliance with applicable laws and regulations.
+Information you provide when contacting us. To access customer service on DramaBox, you may provide us with your [contact (email address), text/picture/video information relating to your request, and other necessary information that you voluntarily provide]. Your user ID and relevant problem description are needed to better resolve your problem. We may also collect information in correspondence you send to us, including when you contact us for complaints, support, or feedback.
+Payment Subscription Information. If you purchase or subscribe to our Services, we will collect information related to the Services you have purchased, obtained, or considered, as well as information related to your payment and subscription. Such information may include your [account name, payment time, order records and your account login details, Google Pay account, debit card, or credit card number, together with any security code, expiry date, password, or other credentials required to access your account.]
+Comments Information. If you post comments through the Platform, such as posting on a message board, or reviewing a Work, we will collect [account name, text information relating to your comments.]
+Reporting and blocking. When you report content or block another user, we process information needed to handle your request, such as information identifying the accounts involved. When you submit a report, we may also process the reported content and any details you provide. We use this information to apply blocks, review reports, and prevent abuse.
+Clipboard Usage. Our App may access text-based information from your device’s clipboard only in limited circumstances, where such content matches specific formats (such as referral codes or campaign links), solely for advertisement attribution purposes. We do not access or collect images, videos, or other unrelated clipboard content. Clipboard access is subject to your device’s operating system permissions (iOS or Android), and you may manage or revoke such access at any time through your device settings.
+1.2 Automatically Collected Information
+When you access and use DramaBox, we will automatically collect your information:
+Usage Information. We will collect information regarding your interaction with DramaBox, including [your records on clicking, following, searching, the content you save to “My List”, browsing, and transactions]. We collect such information to analyze your appetite and infer your interests for the purpose of personalizing content recommendations.
+For example, we may collect [your "Check-in" history, following records, records of push notification activation, and the length of time you watch a video, to calculate the rewards you earn during the coin reward activity. We may also display the information on transaction and consumption history, and rewarded coin records] we collected on related product pages in the Platform.
+Device information. We may collect certain information about the device you use to access DramaBox, such as the device ID or other unique identifiers; device and software characteristics (such as type and configuration), system language, referring URL, IP address, browser information, and standard web server log data; Identifier for Advertising (“IDFA”, iOS devices only), so as to identify your device, safeguard the security of services and optimize your browsing experience.
+Payment fraud prevention. When you launch the DramaBox app or make a purchase in the app, we use the Forter Mobile SDK to collect device and network information to detect and prevent payment fraud.
+Advertising-related information. We will access your list of applications installed on your device and use such information only with your consent to better provide advertisements.
+Local storage. We may collect and store information, including your personal information locally on your device using mechanisms such as application data caches.
+Cookies. Cookies are text files placed on your device to collect standard Internet log information and visitor behavior information. We may automatically collect information from you, through cookies or similar technologies, including (e.g., Web beacons, flash cookies, etc.) ("Cookies"), to automatically collect information, measure and analyze how you use the Platform, including which pages you view most often and how you interact with content, enhance your experience using the Platform, improve the Platform, provide you with advertising, and measure the effectiveness of advertisements and other content. We and our partners also use Cookies to promote the Platform on other platforms and websites. Cookies enable the Platform to provide certain features and functionality. Web beacons are very small images or small pieces of data embedded in images, also known as "pixel tags" or "clear GIFs," that can recognize Cookies, the time and date a page is viewed, a description of the page where the pixel tag is placed, and similar information from your computer or device. To learn more about our use of cookies, please refer to our Cookie Policy. Where required by law, we will obtain your consent before using cookies.
+1.3 Information from Other Sources
+We may receive the information described in this Privacy Policy from other sources such as:
+Third-party Account information. You can register to use DramaBox with third-party social network account details (Facebook or Google) and an Apple account. If you log in to DramaBox with a third-party account, we will obtain your account information from such platform, including your [nickname, Apple ID (iOS devices only), profile picture and email address], so as to create or log in DramaBox account, provide services enjoyed by log-in users, protect your account and prevent security risks.
+Information obtained from public sources. We may collect information about you from other publicly available sources, such as government published information and public information on social media platforms.
+Information received from others. We may receive information about you from others, including where you are included or mentioned in direct messages, a complaint, appeal, request or feedback submitted to us, or if your contact information is provided to us.
+2. How We Use Your Information
+We use the information we collect for the following purposes:
+2.1 Service Provision
+To conclude and enforce the agreement with you.
+To deliver, provide, process, and maintain our services provided to you.
+To create your account and profile.
+To process payments, billing, refunds and related transactional activities for your purchases.
+2.2 Communications
+To communicate with you about your use of DramaBox, product announcements, and software updates, as well as respond to your requests for assistance.
+2.3 Marketing and Advertising
+To send you marketing information and special offers about our products and services through inbox messages. Where required by law, we will obtain your separate, explicit consent prior to sending such marketing messages. You may withdraw your consent or opt out of receiving marketing messages at any time, free of charge, by updating your marketing preferences in your account settings or using the unsubscribe option included within each marketing inbox message. Withdrawal or opt-out will not affect the validity of prior processing or essential service notifications.
+To deliver advertising, including targeted advertising, to you on DramaBox.
+To measure the effectiveness of advertising and promotion.
+To facilitate sales and purchases within DramaBox.
+2.4 Improvement of Your Experience
+To personalize the content you see when you use DramaBox. For example, show you content that we think will interest you.
+To ensure content is presented in the most effective manner for you and your device.
+2.5 Safety, Security and Integrity
+To detect and combat abuse, harmful activity, fraud, misuse, spam, and illegal activity on DramaBox.
+To monitor and prevent security risks or technical issues damaging DramaBox, protect your account and system security and improve the security and reliability of DramaBox Services.
+2.6 Legal Compliance
+To comply with legal or regulatory obligations, including but not limited to responding to lawsuits, damages or investigations, within or outside of your jurisdiction or in any instance of mergers, acquisitions, sales and asset transfers, insolvency proceedings, corporate restructuring, winding up or liquidation.
+2.7 Technology Development and Research
+To train and improve our technology, such as our algorithms.
+To develop and analyze statistics on the use of DramaBox for the purpose of improving our products and services.
+2.8 Automated Decision-Making and Personalization
+To provide you with content that better matches your preferences and interests, we may use automated decision-making technologies (including algorithmic analysis and user profiling) to analyze your activities on DramaBox — such as viewing history, saved content, search behavior, and interactions — to recommend content or services that may interest you.
+Such automated processing is carried out solely for personalization purposes and does not produce legal effects concerning you or similarly significantly affect you.
+You can manage or disable this feature at any time through the in-app "Personalized Recommendations" switch. Once disabled, we will no longer provide personalized content recommendations based on your activity. You may also contact us using the details provided in this Privacy Policy to request human review or obtain more information.
+For payment fraud prevention, we use an automated assessment of fraud risk. Based on that assessment, our systems may require additional verification or automatically block a transaction without prior human review. If your transaction is blocked, you may be able to make the purchase through another available channel, such as the Apple App Store or Google Play. For questions about a blocked transaction or to exercise any rights available to you under applicable law, please contact us as described in Section 9.
+2.9 Permissions of Operating Systems
+To ensure the realization of the functions and safe and stable operation of the DramaBox Platform, we may apply for or use the relevant permissions of the operating system. Your operating system will require your consent before DramaBox applies and uses any of the permissions, and you can manage the relevant permissions according to your actual needs. As our products are upgraded, the types and purposes of the application and use of permissions may change, and we will adjust the list according to these changes to ensure that you are promptly informed of the application and use of permissions.
+3. How We Share Your Information
+We do not share your personal information except as explicitly provided in this Privacy Policy. We share your personal information in one or multiple of the following circumstances:
+3.1 Sharing with Your Consent
+We may share information with third parties with your consent or at your direction. For example, when you choose to share content through a social media platform, we will disclose the necessary information to that platform in accordance with your settings.
+3.2 Sharing with Business Partners
+You understand and agree that some of our services will be provided by our business partners or jointly therewith, and that you agree that we can share your necessary personal information with the following partners for the sake of this Privacy Policy:
+Social network. Where you choose to register to use the Platform using your social network account details, we share certain information, including [nick name, avatar], with the relevant social network.
+Service providers. We engage other companies to perform services for the purposes described in this Privacy Policy. These services include [analyzing data, IT and related services, sending emails and providing customer support, providing SMS-based verification and authentication services, and security fraud-detection services]. Where you choose to register for or log in to the Platform using SMS verification, we may share your mobile phone number with third-party SMS service providers acting on our behalf, solely for the purpose of delivering verification codes.
+These service providers may have access to your personal information in connection with the performance of services for us. We require them to use the data only for purposes consistent with this Policy.
+Payment and fraud prevention providers. When you use our web checkout, we share information needed to process your payment with the applicable payment service provider. We also send relevant account, order and payment information to Forter to assess and help prevent payment fraud.
+Advertisement partners. For example, we share [list of applications installed on your device] with AdMob for the purpose of advertisement marketing.
+Third-party SDK providers. To ensure the implementation of DramaBox-related features and the secure and stable operation of the Platform, we may integrate SDKs provided by our partners to achieve relevant purposes (by such ways as insert code or widget). The collection and processing of information by such providers are subject to their respective privacy policies, as well as applicable limitations and instructions under our contractual arrangements with the providers. However, we will also do our best to examine the access qualification of such third party and impose lawful, compliant and secure requirements thereon. To protect your information security to the maximum, we strongly recommend you first read its privacy provisions before using any third-party SDK. To ensure your lawful rights and interests, if you discover the risks of any such SDK or similar application, we suggest you immediately cancel relevant operations and contact us in time. The following is the information of our main third party SDK provider:
+1. Sensors Data SDK
+Link:https://www.sensorsdata.cn/compliance/privacy.html
+Usage:Used for application log collection and analysis
+2. ApsaraVideo Player
+Link:https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud202107091605_49213.html?spm=a2c4g.2705226.0.0.36cd7553MhB4sV
+Usage: used for video streaming decoding and playback
+3. Facebook SDK
+Link:https://www.facebook.com/privacy/policy/?entry_point=data_policy_redirect&entry=0
+Usage:Used for user login
+4. Firebase SDK
+Link:https://firebase.google.com/support/privacy
+Usage:Used for push messages \collect and analyze application crashes\ User collected and analyzed application logs Google login used to log in users
+5. Sobot SDK
+Link:https://www.zhichi.com/clause.html
+Usage:Used for collect user feedback
+6. Applovin Max SDK
+Link:https://www.applovin.com/privacy/
+Usage:Used for commercial monetization
+7. AppsFlyer SDK
+Link:https://www.appsflyer.com/legal/privacy-policy/
+Usage:Used for analyze the effectiveness of product placements
+8. Forter Mobile SDK
+Link:https://www.forter.com/services-privacy-policy/
+Usage:Used to detect and prevent payment fraud using the device and network information described in Section 1.2.
+3.3 Sharing in the Event of Merger, Sale or Other Business Transactions
+We may transfer your personal information to another entity in the context of a transaction including a merger, financing, acquisition, restructuring, division, bankruptcy, transfer of assets or similar transaction.
+We will notify you in this regard and demand the new holder of the information abide by and perform any and all contents of this Privacy Policy.
+3.4 Sharing for Legal Reasons
+We may share your personal information with law enforcement agencies, government regulators, courts and other public authorities as required by law or regulators, to fulfill our legal obligations.
+We may also share your personal information with such an authority if it is reasonably necessary to:
+comply with a legal obligation, process or request;
+enforce our Terms of Service and other agreements, policies, and standards, including investigation of any potential violation thereof;
+exercise, establish or defend legal rights;
+detect, prevent or otherwise address security, fraud or technical issues;
+protect the rights, property or safety of us, our users, a third party or the public as required or permitted by law.
+4. How We Store and Protect Your Information
+4.1 How We Store Your Information
+4.1.1 Location.
+Presently, our server for storing your personal information related to DramaBox is located in Singapore. You understand and agree that, under the conditions and terms of this Privacy Policy, we may transmit and store your personal information to/in such server upon compliance with applicable laws and regulations. Though the standard for the protection of personal information may vary in the location of our server and the judicial jurisdiction area of your place, we will do our best to protect your personal information with stricter standards and make the biggest effort possible to prevent the disclosure of your information.
+As stated in this Privacy Policy, we may share your personal information with third parties, who may be located outside Singapore. We will not transmit your personal information until we have complied with the applicable laws and regulations regarding cross-border transmission.
+4.1.2 Retention Period.
+We adhere to retention policies for the personal information we collect to ensure that it is not retained longer than necessary for the intended purpose.
+The length of time for which we retain personal data depends on several factors, including:
+the purposes for which we process the data (for example, whether we need to retain the data to provide the Services);
+the nature, volume, and sensitivity of the personal information;
+the duration of your use of the Services;
+the potential risk of harm from unauthorized use or disclosure of the data;
+the legal requirements we are obligated to comply with.
+After the retention period, we either delete or anonymize your personal information, unless otherwise required by applicable laws and regulations.
+If you wish to cancel your account or request that we no longer use your information to provide services to you, please contact us using the contact details provided in this Privacy Policy.
+4.2 How We Protect Your Information
+We will take appropriate technical and management measures to help protect and secure your personal information, such as [encryption and desensitization]. We maintain these technical and organizational measures and will amend them from time to time to improve the overall security of our systems. Although we are committed to protecting your personal information, no electronic data transmission or storage of information can be completely secure. Therefore, we cannot guarantee and you should not expect that your personal information will always remain secure. If you do not agree to these risks and conditions, you must discontinue your use of DramaBox.
+Although we will implement all reasonable measures to protect your personal information, we cannot guarantee the security of your information transmitted to us using the internet. In the event of a security breach that results in the accidental or unlawful destruction, loss, alteration, unauthorized disclosure, or access to your data, we will notify you in accordance with applicable law.
+4.2.1 Technical Measures
+We adopt encryption technology such as security agreement on the transmission layer to prevent the transmission from being sniffed, bugged or intercepted; adopt security storage measures such as classified and layered disposal of data; adopt strict data access control system, adopt multiple identity certification technology, monitor data processing to avoid illegal access and unauthorized use of data; monitor and audit the entire lifetime of data to prevent unauthorized access, disclosure, use, alteration, man-made or accidental damage or loss of personal information.
+4.2.2 Management Measures
+We establish special department for personal information protection and formulated relevant internal control management system to minimize employee authorization; organize employees to participate in relevant security protection training on a regular basis and take other practicable security organization and management measures, such as locking the storage area of personal information and restricting employees’ access to the storage area.
+5. What Are Your Rights and Choices
+You have all the rights under applicable laws and regulations concerning your personal information, including but not limited to the following:
+the right to access your personal information;
+the right to rectify/alter your personal information;
+the right to delete your personal information;
+the right to withdraw your consent;
+the right to unsubscribe/cancel notifications;
+the right to select personalized content;
+the right to download a copy of your information;
+the right to limit or refuse processing of personal information.
+To submit a request to exercise the above rights or solve your trouble in exercising such rights, you may contact us via the contact information provided herein. To protect your personal information from unauthorized access, alteration, or deletion, we may require you to verify your identity before we process requests to access, correct, or delete your data. If you do not have an account with us, or if we suspect fraudulent or malicious activity, we may require you to provide additional personal information for identity verification. If we are unable to verify your identity, we will not be able to fulfill your request.
+We will provide you with updates regarding the status of your request and will complete the processing within the time limits required by applicable law. Applicable law may allow or require us to refuse your request. If we cannot fulfill your request, we will inform you of the specific reasons, subject to any legal or regulatory limitations. You may appeal any decision we have made about your request by following the instructions in the communication you receive from us notifying you of our decision. As further provided in the Supplemental Terms – Jurisdiction Specific, you may also be aﬀorded other rights in your jurisdiction under applicable laws and regulations.
+You can exercise part of your rights on relevant product pages in DramaBox:
+The right to access your personal information.
+Access profile information. You may access your personal information including [your user ID, nickname, profile photo] by clicking “Profile” in the application.
+Usage information. You may access part of your usage information at any time through the related product page, including [the content you save to “My List” (by clicking “My List”), watch history (by clicking “Profile” - “Watch history”), transaction history, rewarded coin records and consumption records (by clicking “Profile” - “My Wallet”)].
+The right to copy your personal information. On the Profile page, you may also copy your [user ID].
+The right to delete your personal information.
+Delete usage information. You may delete part of your usage information at any time through the related product page. For example, [you may delete your browsing records by clicking “Profile” - “Watch history”. You may also delete the content you save to “My List” by clicking “My List”].
+Delete account. You may remove any content from your account by deleting your account through the built-in online account deletion function. [You may delete your account by clicking “Profile” - “Settings” – “Account Deletion”.]
+Clear Cache. [You may delete information stored in the cache by clicking “Profile” - “Settings” – “Clear Cache”.]
+The right to withdraw your consent. You may revoke any permissions you have granted to us, such as permission to access the camera, by changing the settings on your device.
+6. How We Process Minors' Information
+DramaBox is not directed to any minors under 18 years of age. We do not knowingly collect or solicit personal information from children under the age of 13 years old or users below the minimum age otherwise defined in Supplemental Terms – Jurisdiction Specific under the applicable laws or regulations of your jurisdiction ("Minimum Age"). Therefore, we do not knowingly collect personal information of anyone under the Minimum Age. If you are under the Minimum Age, please do not use DramaBox and do not send your personal information to us. If you believe we may have any information about children under the Minimum Age, you may contact us via the contact information provided in this Privacy Policy. If we learn that we have collected personal information from children under the Minimum Age, we will promptly take steps to delete such information and terminate the associated account.
+If you have reached the Minimum Age but are under the age of majority as defined under the applicable laws and regulations, you may only use DramaBox through your parent or legal guardian's representation. You shall read this Privacy Policy under the guardianship and guidance of your parent or legal guardians, and submit relevant personal information after the consent of your parent or legal guardian to this Privacy Policy. You and your parent or legal guardian hereby accept this Privacy Policy.
+If you are a parent or legal guardian of a minor, please review this Privacy Policy before allowing your minor child to create an account and use DramaBox. You are responsible for supervising your child’s use of our service and ensuring your child only accesses age-appropriate content and uses features such as in-app purchases responsibly. We strongly recommend that parents and guardians instruct minors not to disclose personal information without parental permission while using our services. If you have any questions about how we process minors’ personal information, please contact us via the details in the “How to contact us” section.
+7. International Transfers
+To provide services to you, we will comply with applicable protection laws and regulations in your jurisdiction to process your personal information. Information sharing as referred to in this Privacy Policy may involve a transfer of your personal information to our affiliated entities or other third parties outside your jurisdiction, in connection with the purposes described herein. These jurisdictions may have privacy and data protection laws that are different from (and, in some cases, less protective than) the laws where you reside. Regardless of where your information is processed, we will apply the same safeguards described in this Policy. We are committed to strictly complying with all applicable laws and implementing security measures that meet local regulatory requirements to ensure that all such transfers are carried out in accordance with applicable data protection laws.
+8. Privacy Policy Updates
+In response to changing legal, technical or business development, we may update or revise this Privacy Policy from time to time. When we update this Privacy Policy, we will post the updated version and change the “Last Updated” date at the top of this Privacy Policy. We also will take appropriate measures to inform you in advance of significant changes that we believe affect your privacy rights in one or more manners, [such as announcements, push notifications, pop-ups and email]. Where your consent is required by applicable privacy laws, we will obtain your consent to changes before the revised Privacy Policy applies to you. We advise you to check this Privacy Policy every time you use our services to ensure you are aware of the updated version.
+9. How to Contact Us
+If you have any question, comment, complaint, request or advice regarding this Privacy Policy or any other privacy-related matters, you may:
+submit online feedback via [“Profile” - “Help & feedback”] in the application;
+contact us at email address: [feedback@dramabox.com] or address: [250 NORTH BRIDGE ROAD, #29-03, RAFFLES CITY TOWER, SINGAPORE 179101].
+contact our Data Protection Officer Du Yanchao at email address: [DPO@dramabox.com ].
+Please also see the “Supplemental Terms – Jurisdiction-Specific” section below on whether a local representative or local contact is available for your country.
+Upon receiving your query or request, we will, upon verification of your identity, reply to you within the period prescribed by the applicable law. We will endeavor to deal with your request as soon as possible. This is without prejudice to your right to make a complaint with a relevant data protection authority, where applicable.
+10. Language
+This Privacy Policy is written in English and may be translated into other languages. In the event of any inconsistency, conflict or ambiguity between the English version and translated versions of this Privacy Policy, the English version shall prevail.
+11. Governing Law and Dispute Resolution
+This Privacy Policy is established, comes into force, and will be enforced and interpreted under the laws of Singapore, without regard to its conflict of law provisions. Any disputes arising hereunder will also be resolved in accordance with the Terms of Service.
+12. Supplemental Terms – Jurisdiction-Specific
+In the event of a conflict between the provisions of the Supplemental Terms – Jurisdiction-Specific applicable to your jurisdiction from which you access or use the services, and the rest of the Privacy Policy, the relevant jurisdictions’ Supplemental Terms – Jurisdiction-Specific shall prevail.
+12.1 Additional Notice for California Residents
+This section applies to California residents covered by the California Consumer Privacy Act of 2018 (“CCPA”).
+12.1.1 How we collect and disclose your personal information
+Over the past 12 months, we have collected and disclosed your personal information as mentioned in the "What Information We Collect" and "How We Share Your Information" sections, for purposes set out in the "How We Use Your Information" section.
+The category of the above information is reiterated with terms specified in CCPA as follows:
+Category Defined in CCPA
+Source
+Identifiers, including your email address and account name.
+Information from other sources and information you provide.
+Commercial information, including your transaction history, reward coins history and consumption records.
+Automatically collected information.
+Internet or other electronic network activity information, including your clicking and following records, collection, searching and browsing history, and information regarding your interaction with us.
+Automatically collected information.
+Audio, electronic, visual, thermal, olfactory, or similar information. This may be contained in the information you provide when contacting us.
+Information you provide.
+Sensitive personal information. Account log-in, in combination with any required security or access code, password, or credentials allowing access to an account.
+Information from other sources.
+Inferences drawn from any of the information identified above to create a profile about you reflecting your preferences, characteristics and other attributes.
+We may make inferences from information obtained directly from you or automatically collected during your use.
+We do not knowingly collect any information about anyone under the age of 16.
+12.1.2 Do we sell or share your personal information
+Under the CCPA and CPRA, "sell" means disclosing personal information to a third party for monetary or other valuable consideration, and "share" means disclosing personal information to a third party for cross-context behavioral advertising.
+We do not sell your personal information. However, we may share certain technical or usage information (such as device identifiers, cookies, or browsing data) with our advertising or analytics partners to deliver, measure, and improve cross-context behavioral advertising. Depending on the applicable law, such sharing may be considered "sharing" or "targeted advertising."
+You have the right to opt out of our sale or sharing of your personal information, as well as to refuse the use of your data for targeted advertising. You may exercise this right at any time by clicking the "Do Not Sell or Share My Personal Information" link available on our website or within the App settings.
+We do not sell or share the personal information of consumers we know to be under 16 years of age. If you have any questions or wish to learn more about how we handle such data disclosures, please contact us using the contact details provided in this Privacy Policy.
+12.1.3 Limit the Use of Sensitive Personal Information
+We collect the following category of “sensitive personal information”, as defined under the CCPA: Account log-in, in combination with any required security or access code, password, or credentials allowing access to an account.
+Currently, we disclose such information to third-party service providers only for purposes necessary to provide our Services to you and ensure account and business security. We do not use sensitive personal information for purposes other than those permitted under the CCPA. Please refer to these sections to see details. We do not sell or share your sensitive personal information. You have the right to request limitation of use and disclosure of your sensitive personal information, subject to statutory exceptions. To submit your request, please follow the instructions in the “How to Contact Us” section of this Privacy Policy. We will process your request promptly and within 15 business days.
+12.1.4 Your California rights
+Depending on your residency, you have the following rights with respect to your personal information:
+The right to know. You have the right to request to know what personal information about you we have collected, including the categories of personal information, the categories of sources from which the personal information is collected, the business or commercial purpose for collecting, selling, or sharing personal information, the categories of third parties to whom we disclose personal information, and the specific pieces of personal information we have collected.
+The right to delete. You have the right to request us to delete your personal information, subject to certain exceptions.
+The right to correct. You have the right to request us to correct inaccurate personal information that we maintain about you. Note that correction requests are subject to certain limitations, and we may choose to delete rather than correct your personal information in some circumstances.
+The right to opt-out. You have the right to opt-out of the sale or sharing of your information under CCPA. Certain web browsers support a Global Privacy Control (“GPC”) setting, which transmits a signal requesting that we opt out of sale and sharing of your personal information. If you have an account with us and you visit our site with an opt-out preference signal, we will associate that GPC preference with your account and honor the opt-out for that account.
+The right to limit. Under the CCPA, you have the right to limit our use and disclosure of your sensitive personal information. However, since we currently use sensitive personal information only for the necessary purposes permitted under the CCPA, such as providing the services you request, we do not have any use cases beyond this scope at this time. If you have any questions, please feel free to contact us.
+The right to appeal. You may appeal our refusal to take action on a request by contacting us using the contact details provided in the “How to Contact Us” section of this Privacy Policy. If your appeal is denied and you are a California resident, you may contact the California Attorney General about the results of the appeal by submitting a complaint by clicking here: https://oag.ca.gov/contact/consumer-complaint-against-business-or-company.
+The right to non-discrimination. We will not discriminate against you for your exercise of privacy rights conferred by the CCPA.
+Other California Privacy Rights
+Shine the Light Law Disclosure. California “Shine the Light” law (California Civil Code Section 1798.83) permits California residents to request information regarding the disclosure of personal information to third parties for their direct marketing purposes. To submit such a request, please refer to the “How to Contact Us” section of this Privacy Policy.
+“Do Not Track” Disclosure. We do not currently respond to browser-based “Do Not Track” signals. This does not affect our treatment of legally recognized opt-out preference signals, such as Global Privacy Control, as described above.
+12.1.5 How you exercise your rights
+Method. You may exercise your rights by using methods described in the “What Are Your Rights and Choices” section. You may only make a verifiable consumer request for your “right to know” twice within a 12-month period.
+Verifying your request. We only respond to your requests when we can verify your request. In order to verify your request, we may need additional information. If we cannot verify your identity, we will let you know.
+Range of our response. Any disclosures we provide will only cover the 12-month period preceding the verifiable consumer request’s receipt. If we cannot comply with any portion of a request, the response we provide will also explain the reason, if applicable.
+Authorized agent. If you choose to use an authorized agent to submit your request, we may require your agent to provide proof that you have given signed permission to submit the request. We may also require that you: (1) provide the authorized agent written permission to do so; and (2) verify your own identity directly with us. We will not require these steps if we have received proof that you have provided the authorized agent with a power of attorney pursuant to California Probate Code sections 4121 to 4130. We may deny a request from an agent that does not submit proof that they have been authorized by you to act on your behalf or from an agent that does not meet the requirements for authorized agents under the CCPA.
+Fees and charges. We do not ordinarily charge a fee for our response to your requests. However, where a request is excessive, repetitive, or manifestly unfounded, we may determine to charge a reasonable fee to comply with your request.
+Response timing. Within 10 business days after we receive your verifiable consumer request, we will send you an acknowledgment of receipt. We will respond in substance to your verifiable consumer request within 45 calendar days of receipt of such a request. Where an extension (up to a total of 90 days) is necessary, we will notify you in writing of the reason for the extension and the extended period to the expiry of the initial 45‑day period. We will honor your request to limit the use and disclosure of your sensitive personal information within 15 business days from the date we receive your request.
+12.1.6 Financial Incentive Program
+We may offer you a Financial Incentive Program related to the collection, retention, or use of your personal information. These incentives are designed to reward user participation or engagement, such as when you complete certain tasks, participate in activities, or use our services. We may grant you virtual currency, points, coupons, discounts, or other similar benefits (collectively, “Rewards”).
+Participation in the Financial Incentive Program is optional for California consumers. Material terms of any applicable incentive program will be made available to you at the point of opt‑in. You may opt into a financial incentive by following the provided sign‑up or participation instructions. You may opt out of the Financial Incentive Program, or our subsequent use of your personal information in connection with such program, at any time. You may exercise your opt‑out right by contacting us per the “How to Contact Us” section of this Privacy Policy, following procedures set forth in applicable program terms, or submitting a deletion request.
+The categories of personal information that may be involved in these financial incentives include identifiers (such as email address, user ID); commercial information (such as transaction history, points history); and information related to your interactions (such as task completion, usage frequency, or preferences).
+The personal information we collect is used solely to provide, operate, and improve the program and will not be used beyond the scope described in this Privacy Policy.
+Generally, we do not assign monetary or other value to personal information. However, California law requires that we assign such value in the context of financial incentives. In such context, the value of the personal information relates to the estimated cost of providing the relevant financial incentive(s) for which the information was collected.
+12.2 Additional Notice for Residents of European Economic Area ("EEA"), the United Kingdom and Switzerland
+This section applies to residents of the European Economic Area ("EEA"), the United Kingdom ("UK") and Switzerland and supplements our general Privacy Policy. In the event of any conflict between this section and other parts of this Privacy Policy, the provisions of this section shall prevail.
+12.2.1 Data Controller and Representative
+Identity and contact details of the controller. The controller with respect to the processing in this Privacy Policy is StoryMatrix Pte. Ltd. The contact details of the controller are:
+[Address: 250 NORTH BRIDGE ROAD, #29-03, RAFFLES CITY TOWER, SINGAPORE 179101 Email Address: feedback@dramabox.com]
+Identity and contact details of the controller's representatives. In accordance with applicable data protection laws (including the GDPR, UK GDPR and the Swiss FADP), we have appointed a representative for the EEA/UK/Switzerland region: Du Yanchao. The contact details of our representative are
+[Address:250 NORTH BRIDGE ROAD, #29-03, RAFFLES CITY TOWER, SINGAPORE 179101. Email Address:DPO@dramabox.com ]
+12.2.2 Legal Bases for Processing
+We may only use your personal information when we have a lawful basis to do so under applicable data protection laws, including the GDPR (and UK GDPR) and Swiss FADP. These lawful bases include:
+Your consent. We ask for your consent to access or use your personal information for specific purposes, in particular: (1) to send you marketing information, advertising and promotions about our products and services, (2) place cookies and use similar technologies in accordance with the “Cookies” section of the Privacy Policy and the information provided to you when those technologies are used; and (3) on other occasions where we ask you for consent, we will use the data for the purpose which we explain at that time.
+Contractual necessity. We may process your personal information, to perform the contract we are about to enter into or have entered into with you.
+Legitimate interests. We may process your personal information, where it is necessary to pursue legitimate interests of us or third parties, provided that your interests and fundamental rights and freedoms do not override those interests. The legitimate interests we rely on include: (1) to improve your experience, (2) to develop, test and improve our products and services, and (3) to promote the safety, security and integrity of DramaBox.
+Legal compliance. We may process your personal information, where it is necessary to comply with a legal obligation. This includes situations where we are legally required to do so or we have obligations to comply with a valid legal request such as an order or disclosure request from law enforcement agencies, government regulators, courts and other public authorities.
+Public interests. We may process your personal information, where it is necessary to perform a task in the public interest, including undertaking research, preventing and detecting crime, safeguarding children and promoting public safety, security, and integrity as laid down by applicable laws and regulations.
+Vital interests. We may process your personal information, where it is necessary to protect your or someone else's life, physical integrity, or safety. This could include providing law enforcement agencies or emergency services with information in urgent situations to protect health or life.
+12.2.3 Your Rights under the GDPR/UK GDPR/Swiss FADP
+Your rights regarding your personal information in accordance with GDPR, UK GDPR and Swiss FADP, specifically include the following:
+The right of access. You have the right to request access to your personal information, which enables you to receive a copy of information undergoing processing.
+The right to rectification. You may request correction of inaccurate personal information without undue delay. You may also supplement any incomplete personal information, taking into account the purposes of the processing.
+The right to withdraw consent. Where your personal information is processed based on consent, you have the right to withdraw your consent at any time. The withdrawal of your consent does not affect the legitimacy of the processing that occurred based on your consent until the withdrawal.
+The right to erasure (right to be forgotten). You have the right to request erasure of your personal information under the following circumstances: (1) the personal information is no longer necessary for the purposes of processing, (2) you withdraw your consent if the processing is solely based on consent, (3) you object to the processing and we have no overriding legitimate grounds or you object to the processing for direct marketing purposes, (4) your personal information has been unlawfully processed or (5) there is a legal obligation imposed on us to erase your personal information. However, where your personal information is necessary for specific purposes set forth in Article 17(3) of GDPR, the right to erasure (right to be forgotten) shall not apply.
+The right to restriction. You have the right to restrict the processing of your personal information if (1) the accuracy of your personal information is contested by you, for the period in which we have to verify the accuracy of the personal information, (2) the processing is unlawful, and you oppose the deletion of your personal information and request restriction, (3) we no longer need your personal information for the purposes of processing, but your personal information is required by you for legal claims, (4) you have objected to the processing for the period in which we have to verify overriding legitimate grounds.
+The right to portability. You have the right to portability, where (1) the processing of your personal information is based on a legal basis of contractual necessity or consent, and (2) the processing is carried out by automated means. This means that you have the right to receive your personal information you have provided to us, in a structured, commonly used and machine-readable format and have the right to transmit that information to another controller without hindrance from us.
+The right to object. You have the right to object to the processing of your personal information at any time. We will comply with your request, unless we have an overriding legitimate ground or we need to continue processing your personal information to establish, exercise, or defend a legal claim. Where you object to the processing of your personal information for direct marketing purposes, which includes profiling to the extent that it is related to such direct marketing, we will no longer process your personal information for these purposes.
+The right to lodge a complaint with a supervisory authority. You have the right to lodge a complaint about our processing of your personal information with your national data protection authority. If you are a resident of the EEA, You can click here to find contact details for data protection authorities in the EEA.
+You may contact us via the contact information provided herein, if you wish to exercise all the above-mentioned rights or if you have any problems related to those rights. You will not usually have to pay a fee to exercise your rights. However, where your requests are manifestly unfounded, repetitive, or excessive, we may charge a reasonable fee. We may need to request specific information from you to help us confirm your identity and ensure your rights. Where a third party submits a request on your behalf, we may need to take reasonable measures to verify the authenticity of the request. In order to speed up our response, we may ask for further information in relation to your request.
+12.2.4 International Transfer
+We may transfer your personal information outside the European Economic Area (EEA), the United Kingdom, and Switzerland for the purposes described in this Privacy Policy. For example, we may transfer your personal information to our headquarters in Singapore or to other countries or regions where our service providers or partners are located. When transferring personal information from the EEA, the United Kingdom, or Switzerland to jurisdictions outside these regions, we implement appropriate safeguards to ensure that your personal information receives a level of protection equivalent to that provided within the EEA, the United Kingdom, or Switzerland. Specifically, we rely on one or more of the following mechanisms:
+Adequacy decisions. These are decisions from the European Commission under Article 45 GDPR (or equivalent decisions under other laws) where they recognize that a jurisdiction offers an adequate level of data protection. The list of jurisdictions with adequacy decisions is available here.
+Other Safeguards: If we transfer your personal information to jurisdictions without an adequacy decision, we will implement one or more of the following appropriate safeguards to ensure the lawfulness of the transfer and the security of the data:
+Standard Contractual Clauses (SCCs): Relying on the standard contractual clauses approved and published by the European Commission under Article 46 of the GDPR, which serve as binding contractual safeguards with the data importer.
+Binding Corporate Rules (BCRs): For transfers within our group, we may rely on binding corporate rules approved by the relevant supervisory authority.
+Other safeguards permitted under applicable law: Relying on other tools approved by supervisory authorities, such as approved codes of conduct or certification mechanisms.
+We will provide you with key information about the appropriate safeguards we rely on, in accordance with applicable data protection laws and our internal policies. You may request this information by contacting us through the contact details provided in the "How to Contact Us" section of this Privacy Policy.
+12.3 Supplementary Notice for Residents of the Republic of Korea
+This section applies to users residing in the Republic of Korea ("Korea") and provides additional details about our specific practices regarding the processing of personal information of Korean users. In case of any inconsistency between this section and other parts of this Privacy Policy, this section shall prevail.
+12.3.1 Minimum Age and Children's Personal Information
+For users in Korea, the Minimum Age referred to in Section 6 of this Privacy Policy is fourteen (14) years. Our Services are not intended for, and may not be used by, children under 14 in Korea, even with the consent of a parent or legal guardian. We do not knowingly collect personal information from children under 14 in Korea.
+If we become aware that we have collected personal information from a child under 14 in Korea, we will promptly take steps to delete that information and terminate the associated account, except to the extent that applicable law requires its retention. If you believe that a child under 14 has provided personal information to us, please contact us using the details in the “How to Contact Us” section.
+Users who are at least 14 but have not reached the applicable age of majority remain subject to the parental or legal guardian involvement requirements described in Section 6. Permission to use our Services does not, by itself, permit access to age-restricted content.
+12.3.2 Age Verification and Data Processing for Adult (19+) Content
+If you attempt to access adult content within our Services (content restricted to users aged 19 or older), we are required under applicable Korean laws and regulations to verify your age. This verification process involves the collection and processing of the following personal information:
+Verification Method: We may verify your age using a third-party identity verification service provided by a licensed telecommunications operator in Korea.
+Information Collected: Mobile phone number, name, date of birth, gender, telecommunications carrier, and verification result (adult/non-adult).
+Purpose of Use: The sole purpose is to verify your eligibility to access adult content in accordance with Korean laws and regulations.
+Retention Period: The verification result will be retained for up to one (1) year, allowing users to reuse the verification result during this period without re-verification. After one year, the verification record will be permanently and irreversibly deleted, and users will be required to complete age verification again.
+Third-Party Recipient: Your identity information will be transferred to an authentication service provider solely for the purpose of identity verification. This provider will process your information strictly in accordance with applicable laws and its own privacy policy.
+We are committed to taking appropriate technical and organizational measures to protect your data security in accordance with the Korean Personal Information Protection Act and other applicable laws.
+12.3.3 Contact Information
+If you reside in Korea and have any questions or complaints about this Privacy Policy or the processing of your personal information, you may contact our Data Protection Officer (DPO):
+Name: Du Yanchao
+Email: DPO@dramabox.com
+Address: 250 NORTH BRIDGE ROAD, #29-03, RAFFLES CITY TOWER, SINGAPORE 179101
+12.4 Additional Notice for Indonesia Residents
+This section applies to users residing in Indonesia, and provides additional details about our specific practices regarding the processing of personal information of Indonesian users. In case of any inconsistency between this section and other parts of this Privacy Policy, this section shall prevail.
+12.4.1 Minimum age
+The minimum age to use the Services in Indonesia is sixteen (16) years. Any higher age requirement applicable to particular content or features will be clearly stated before access. Parental or guardian consent does not permit access below an applicable minimum age.
+Where a user meets the applicable minimum age but is under 18, we obtain the consent of their parent or legal guardian for the processing of the child’s personal information and for access to the Services in accordance with Indonesian law. We provide clear information about the relevant processing before requesting consent and take appropriate steps to verify the consent and the authority of the person giving it. A child’s acceptance of this Privacy Policy alone does not constitute parental or guardian consent.
+12.4.2 SMS-based verification
+If you are a user located in Indonesia, in compliance with applicable Indonesian laws, we may collect and process your mobile phone number for SMS-based verification when registering or logging in.
+SMS verification occurs only for account registration, identity verification, login authentication, and account security. We do not use your mobile phone number for marketing or promotional purposes without your separate and explicit consent.
+On iOS, access is subject to system permission prompts. On Android, access is governed by system permission settings. You may manage or revoke this access at any time through your device’s privacy settings.
+We may share your mobile phone number with third-party SMS service providers solely to deliver SMS verification codes. Such providers are required to process your data according to applicable laws and our instructions.

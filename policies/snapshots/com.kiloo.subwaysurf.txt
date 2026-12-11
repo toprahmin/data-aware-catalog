@@ -1,0 +1,144 @@
+=== https://sybogames.com/privacy-policy/
+Learn more about Data Privacy
+with Jake and the Crew!
+If you are one of our younger players click the button below to learn more
+Go!
+Last updated December 8, 2026
+SYBO ApS Privacy Policy
+(Published at https://sybogames.com/privacy-policy/)
+Summary
+This Privacy Policy tells you what you need to know about the information we collect about you, as well as how and why we collect it. This information is known as personal data.
+Mainly, we collect a little bit of personal data about you and your device in order to make our games and services available to you. If we didn’t collect some information, then all of your progress in our games would be lost every time you exit!
+We may show you targeted advertising depending on your age, location, and applicable privacy laws. In countries where opt-in consent is required by law, we will ask for your consent before showing you targeted advertising. In other countries, where permitted by law, we may show you targeted advertising unless you choose to opt out. No matter where you live, you can manage your advertising preferences through the settings in our games.
+We do not show targeted advertising to children under the age of 13 or to users who are below a higher age threshold established by applicable local laws. You can continue to enjoy our games regardless of your age or advertising preferences.
+If you have any questions about how we use your personal data or if you wish to exercise your rights, please get in touch: privacy@sybogames.com
+Introduction:
+At SYBO ApS (“SYBO” or "we" / “our”) data protection and confidentiality is a high priority.
+This Privacy Policy explains how your personal data is collected, shared and used by SYBO and how you can exercise your data protection rights. This Privacy Policy applies to personal data (also referred to as personal information) that we collect when you use our mobile game applications, forums, websites and other online products and services (collectively, the “Services”) or when you otherwise interact with us.
+SYBO is the controller of your personal data. This is a legal term and means that SYBO is responsible for determining the means and purposes of processing your personal data.
+This Privacy Policy governs all our Services.
+We may amend and/or update this Privacy Policy from time to time by posting a new version in response to changing legal, technical or business reasons and developments. If we make material changes, we will notify you by revising the date at the top of the notice and, depending on the specific amendments, we may provide you with additional notice. We encourage you to review the Privacy Policy whenever you access our Services to stay informed about our information practices and the ways you can help protect your privacy. Your continued use of the Services shall mean your acceptance of the changes to this Privacy Policy.
+Information we collect
+We collect information you provide to us, such as when you participate in a contest and promotion, communicate with us via third-party social media sites, request customer support, send us an email or otherwise interact with us. The types of information we may collect about you include your name, social networking screen names or IDs, email address and any other information you choose to provide.
+We also collect the following information:
+• Age: when you download our game, your age (as indicated by you) is stored on your device.
+• Log Information: about your use of our Services, including the type of browser you use, access times, pages viewed, your IP address, and the page you visited before navigating to our Services.
+• Device information: about the device you use to access our Services, including information about the device’s type, software and hardware, Media Access Control (“MAC”) address, and other unique device identifiers (such as Device ID and Advertising ID), device token, mobile network information, and time zone.
+• Location information: We collect location information in order to comply with legislation and policies that apply to your area. However, neither we nor our partners collect location information more granular than city level without your explicit consent.
+• Usage information: relating to your use of our Services, including which applications you use and your interactions with other users.
+• Consumption information: about your consumption habits relating to your use of our Services, including which purchases you make with both virtual and real currencies.
+• Other Information: collected by cookies and other tracking technologies: we use various technologies to collect information, and this may include sending cookies to your computer or mobile device. Cookies are small data files stored on your computer’s hard drive or in device memory that help us to improve our Services and your experience and see which areas and features of our Services are popular. We may also collect information using web beacons (also known as “tracking pixels”). Web beacons are electronic images that may be used in our Services or emails and help deliver cookies, count visits, and understand usage and campaign effectiveness.
+• Information from third parties: We may also obtain information from other sources and combine that with information we collect through our Services. For example, if you log into our Services by using a third-party site or platform such as Facebook and any other social media, we may access information about you from that site or platform, such as your screen name, profile information, including picture, and friend lists, in accordance with the authorisation procedures determined by such third party site or platform. We may also collect information from app stores when you download or update one of our applications. We may also receive personal information about you from other third-party service providers and advertising partners.
+• Information from third-party surveys: We may invite you to participate in surveys facilitated by third-party survey partners. From these services, we may collect the information you provide as well as your userID in order to be able to match it with your in-game information. You will always be made aware that you are being transferred to the third-party service before the collection starts and thus have the opportunity to opt-out. The partners’ policies will be made available to you and we encourage you to review them before participating in the survey.
+However, we do not request or intend to collect any “special categories information” such as information on health, race, religion, political opinions, sexual preferences or orientation. Please refrain from sharing this information about yourselves (or others) in our Services.
+How we use your information
+We may use information about you for various purposes described below. We have also indicated our lawful basis for such processing.
+• Provide, maintain, and improve our current Services (necessary for the performance of the contract we have with you);
+• Develop new Services (our legitimate interests so that we can continue to make great games and Services);
+• Provide and deliver the products and services you request and send you related information (necessary for the performance of the contract we have with you);
+• Respond to your comments, questions, and requests and provide customer service and support (our legitimate interests so that we can respond to queries);
+• Send you technical notices, updates, security alerts, and support and administrative messages that are required for the operation of our Services (necessary for the performance of our contract with you);
+• Communicate with you about products, services, offers, promotions, and events offered by SYBO and others, and provide news and information we think will be of interest to you (consent);
+• Provide targeted advertisements, content or features (consent where required by local regulations for targeted advertising, legitimate interest as it relates to contextual advertising);
+• Process and deliver contest entries and rewards (necessary for the performance of our contract with you);
+• Monitor and analyze trends, usage, and activities in connection with our Services (our legitimate interests so that we can understand how our Services are being used and improve them);
+We may also process your personal data for other purposes consistent with those set out above. If we carry out any new processing we will update this Privacy Policy.
+Ad Networks
+We may display advertisements in our Services through third-party advertising networks, as well as advertise our own Services through third parties.
+We may display targeted advertising to eligible users in accordance with applicable laws and regulations. Where applicable law requires us to obtain your consent for targeted advertising or related processing of your personal information, we will request your consent before engaging in such activities. In countries or regions where targeted advertising is permitted without prior consent, we may provide targeted advertising unless you have chosen to opt out.
+We do not engage in targeted advertising for users below the applicable age threshold in their country or region, which will never be lower than 13 years of age.
+Information Shared with Advertising Networks
+SYBO may share certain personal information with advertising networks to facilitate the delivery of advertisements within our Services. This processing is carried out on the basis of our legitimate interests in accordance with GDPR Article 6(1)(f), where applicable.
+For users who are eligible to receive targeted advertising, we may share additional information, including IP addresses and advertising identifiers, to enable our advertising partners to deliver advertisements based on users' interests. "Advertising ID" means the Apple Identifier for Advertisers (“IDFA”) on Apple devices and the Google Advertising ID (“GAID”) on Android devices. These are unique identifiers for mobile devices that SYBO and our advertising network partners may use for interest-based (targeted) advertising. Advertising identifiers can enable tracking across different applications and may also be used by advertising networks for other purposes. We therefore encourage you to review the privacy policies of our advertising partners.
+If you have not provided consent in a region where opt-in consent is required, or if you have opted out of targeted advertising, you will only receive contextual advertising that is not based on your personal interests or behavior. In these circumstances, we will not share your advertising identifier or other personal information for targeted advertising purposes.
+You can also opt out of all third-party targeted advertisements, for all apps, using the device-level opt-out settings on your device. If you use an Apple device, a guide for opting out can be found here. If you use an Android device, navigate to the Google Settings page, select Ads, and then choose to reset your Android Ad ID or opt-out of targeted ads.
+Your Advertising Choices
+Regardless of your country or region, you can manage your advertising preferences through the privacy settings available in our games. Where we rely on your consent, you may withdraw it at any time. Where targeted advertising is provided on an opt-out basis, you may opt out at any time. You may also manage certain advertising preferences through the settings on your device.
+Advertising Partners and Third-Party Technologies
+You can find a list of SYBO's advertising network partners and other third-party service providers here.
+Our advertising partners may be located in countries outside the EU/EEA that have different data protection laws. Where we transfer personal information internationally, we do so in accordance with applicable data protection laws and appropriate transfer mechanisms.
+We may allow third parties to provide advertising and analytics services in connection with our Services. These parties may use technologies such as cookies, web beacons, APIs, and SDKs to collect information about your device and your use of our Services. This information may be used to analyze usage, measure advertising effectiveness, understand user activity, and, where permitted by applicable law and your advertising preferences, deliver targeted advertising.
+Advertising networks may also use information about eligible users to identify individuals who may be interested in our Services or to exclude existing users from certain advertising campaigns.
+Social media, links to websites, other platforms
+If you are above 13 years or older, (or 16 years or older in certain jurisdictions in the European Union), we may offer the option to connect with Facebook. In this situation please refer to Facebook's privacy policy.
+Our Services may offer social sharing features and other integrated tools (such as the Facebook “Like” button), which let you share actions you take on our Services with other media, and vice versa. The use of such features enables the sharing of information with your friends or the public, depending on the settings you establish with the entity that provides the social sharing feature and information about your game status and progress, etc. may be shown on these media. For more information about the purpose and scope of data collection and processing in connection with social sharing features, please visit the privacy policies of the entities that provide these features.
+Our Services may contain links to websites, social media, platforms etc. We are not responsible for the contents of the websites, social media, platforms etc. of other companies or for the practices of such companies regarding the collection of personal information.
+If you use Facebook Login for authentication, Facebook may use your personal information for their own purposes. In this situation please refer to Facebook’s privacy- and other relevant policies.
+User Accounts and Display Names
+Some of our Services may allow you to create a personalized nickname (a “Display Name”) that is associated with your user account and visible to other players.
+Creating a personalized Display Name is optional and not required to access or enjoy our games. If you are a child, as determined by the applicable age threshold in your jurisdiction (which will never be lower than 13 years of age), you will automatically be assigned a Display Name that you cannot change. This measure is intended to protect children's privacy and safety online.
+SYBO may process Display Names, whether personalized or automatically assigned, for the following purposes:
+• To help monitor and address behavior that violates our community standards or Terms of Service (e.g., inappropriate or offensive names).
+• To respond to any allegations of the use of cheat tools or abusive behavior.
+• To enable social features, including showing your Display Name in friend lists and leaderboards.
+• To support gameplay invitations and other in-game social interactions with friends.
+Please refer to our Terms of Service for additional rules and expectations regarding Display Names.
+How we may disclose your information
+We may share information about you as follows or as otherwise described in this Privacy Policy:
+• With other users of our Services;
+• In response to a request for information if we believe disclosure is in accordance with any applicable legal requirement;
+• If we believe your actions are inconsistent with the spirit or language of our user agreements or policies, or to protect the rights, property, and safety of SYBO or others;
+• In connection with, or during negotiations of, any merger, sale of company assets, financing or acquisition of all or a portion of our business to another company; and
+• With your consent or at your direction.
+We also may share aggregated information or otherwise anonymized information, which cannot reasonably be used to identify you.
+International Data Transfers
+SYBO operates globally and our Services are global by nature. Your personal information collected via and/or by SYBO may be stored anywhere in the world and may be transferred to, and processed in, countries other than the country of which you are a resident. These countries may have data protection laws that are different from the laws of your country.
+When we transfer your personal information internationally, SYBO takes steps to ensure that adequate safeguards are in place to protect your personal information and it is treated securely, lawfully, and in accordance with this Privacy Policy.
+Data retention
+We retain your personal information collected as described in this Privacy Policy for as long as needed to provide you the Services or we have a legitimate business reason to do so.
+When we no longer have ongoing legitimate business reason to process your personal information, we will delete your data.
+Security
+We have implemented security measures to ensure that our internal procedures meet our high-security policy standards. Accordingly, we strive to protect the quality and integrity of your personal information. This includes encryption of data and use of pseudonymization, whenever applicable.
+Your data protection rights
+You are at any time entitled to be informed and/or access the personal information about you that we process but with certain legislative exceptions. You have the right to:
+i) object to the collection and further processing of your personal information;
+ii) have your personal data updated, rectified, erased or blocked;
+iii) receive information about you that you have provided to us;
+iv) opt out of certain uses and disclosures of your personal information; and
+v) have your personal information transmitted to another data controller (data portability). In order for you to exercise your data protection rights we are obliged to verify your identity.
+We can only verify your identity if you are logged in on one of our Services. You will therefore only be able to exercise your rights if you log in and follow the steps as explained.
+If you want us to update, amend or delete the personal information that we have collected about you, wish to get access to the data being processed about you, or if you have any questions concerning this Privacy Policy, you may contact us by email at privacy@sybogames.com
+Withdrawal of consent
+Where we rely on your consent to process your personal information, you may withdraw that consent at any time.
+Regardless of your country or region, you may choose not to receive targeted advertising or be subject to profiling for targeted advertising purposes. You can withdraw your consent or opt out of this processing at any time through the privacy settings available in the game's settings menu.
+Withdrawing your consent or opting out of targeted advertising will not affect your ability to access or enjoy our games. You may still receive contextual advertising that is not based on your personal interests or behavior.
+You may also contact us using the contact information below if you have questions about your privacy choices.
+Children's Privacy and Age-Based Protections
+SYBO is committed to protecting children's privacy. We use an age-gate in our games to determine which privacy protections apply to users based on their age and the laws of their country or region.
+For the purposes of our Services, we treat all users under the age of 13 as children. Where local laws establish a higher age threshold, we apply that higher threshold. This means that the age at which a user becomes eligible for certain features and data processing activities may vary depending on their country or region, but will never be lower than 13.
+Information We Collect from Children
+SYBO and its service providers may collect limited personal information from children when they use our Services. Neither SYBO nor its service providers will use this information to contact children for marketing purposes, build behavioral advertising profiles or serve targeted advertising.
+Children will only receive contextual advertising that is not based on their personal interests or behavior. We limit the collection and processing of children's personal information to what is necessary to provide our Services and ensure that children are protected in accordance with applicable privacy laws.
+Children are provided with an automatically generated Display Name that cannot be changed.
+Service Providers We Use in Relation to Children in Our Subway Surfers App
+We use third-party service providers to support the operation of our Services. We use advertising mediation services to ensure that only contextual advertisements are served to children. A list of SYBO's advertising network partners and other third-party service providers is available here.
+If you have any questions about our use of service providers, please contact us at privacy@sybogames.com.
+Parental Rights
+If you are a parent or legal guardian of a child who uses our Services, you may request access to, review or deletion of your child's personal information, or refuse further collection or use of your child's personal information. You may contact us at privacy@sybogames.com if you wish to exercise these rights or if you have any questions or concerns about your child's personal information.
+Kids Privacy Assured by PRIVO: COPPA Safe Harbor Certification
+SYBO ApS is a member of the PRIVO Kids Privacy Assured COPPA safe harbor certification Program (“the Program”). The Program certification applies to the digital properties listed on the certification page that is viewable by clicking on the PRIVO Seal. PRIVO is an independent, third-party organization committed to supporting online services to safeguard children’s personal information collected online. The PRIVO COPPA safe harbor certification Seal posted on this page indicates SYBO ApS has established COPPA compliant privacy practices and has agreed to submit to PRIVO’s oversight and consumer dispute resolution process. If you have questions or concerns about our privacy practices, please contact us at +45 50 20 74 75 or privacy@sybogames.com. If you have further concerns after you have contacted us, you can contact PRIVO directly at privacy@privo.com.
+How to contact us
+If you have any questions about this Privacy Policy, please contact us:
+Name of the Data controller:
+SYBO ApS
+CVR: 33858183
+Holmens Kanal 7, 3.
+1060 Copenhagen K
+Phone number: +45 50 20 74 75
+privacy@sybogames.com
+Complaints
+If you wish to appeal against the processing of your personal information, please contact us as indicated above. You may also contact the Data Protection Agency (Datatilsynet), Borgergade 28, 5., 1300 Copenhagen K.
+Contact Us
+If you have any questions whatsoever, feel free to reach out to us.
+Contact
+SupportPrivacy PolicyTerms Of ServicePrivacy Policy Blades of Brim
+© Copyright · 2012 - 2026
+Home
+Subway Surfers City
+Subway Surfers
+Subway Surfers Tag
+Blades of Brim
+About Us
+Careers
+Contact
+Support
