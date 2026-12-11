@@ -25,6 +25,7 @@ class Matching(unittest.TestCase):
     def test_parent_company_alone_tags_no_app(self):
         self.assertEqual(match("Critical Microsoft IIS flaw now widely exploited in attacks"), [])
         self.assertEqual(match("Settlement over hazardous waste; Amazon was not involved"), [])
+        self.assertEqual(match("Bonta pushes back on cuts to SNAP food benefits"), [])
 
     def test_app_named_in_story_still_matches(self):
         self.assertEqual(match("Italy fines Meta 805 million over Facebook reading phone galleries"), ["com.facebook.katana"])
