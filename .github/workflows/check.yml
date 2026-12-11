@@ -36,12 +36,31 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Add app icons from Google Play" -q
           git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Rebuild catalog.json after a policy-change pull request is merged
+        # Policy-change pull requests change only records and policy snapshots, never catalog.json,
+        # so several can be approved one after another without conflicts. The catalog is rebuilt here.
+        if: github.ref == 'refs/heads/main'
+        run: |
+          python3 tools/build_catalog.py --check && exit 0
+          git log -1 --format=%s | grep -q "policy-change/" || git log -1 --format=%B | grep -qi "privacy policy" || exit 0
+          python3 tools/build_catalog.py
+          git add catalog.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild catalog.json with the new grade" -q
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Check the records on a policy-change branch
+        if: startsWith(github.ref, 'refs/heads/policy-change/')
+        run: python3 tools/build_catalog.py --validate
       - name: Check every record, that every app has an icon, and that catalog.json is up to date
+        if: "!startsWith(github.ref, 'refs/heads/policy-change/')"
         run: python3 tools/build_catalog.py --check
       - name: Check every news story and that news.json is up to date
         run: python3 tools/build_news.py --check
       - name: Test the news collector and the review issue tools
         run: python3 tools/test_news_tools.py
+      - name: Test the weekly policy check
+        run: python3 tools/test_policy_tools.py
       - uses: actions/setup-node@v4
         with:
           node-version: 22

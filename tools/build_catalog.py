@@ -9,6 +9,8 @@ the combined catalog.json that the Data Aware app downloads.
     python3 tools/build_catalog.py           # write the catalog
     python3 tools/build_catalog.py --check   # fail if the committed catalog is out of date
                                              # or a graded app has no icon in icons/
+    python3 tools/build_catalog.py --validate  # check the records only (for policy-change branches,
+                                               # whose catalog.json is rebuilt on main after merging)
 
 No dependencies beyond Python 3.
 """
@@ -25,6 +27,8 @@ RECORDS = os.path.join(ROOT, "apps")
 OUT = os.path.join(ROOT, "catalog.json")
 ICONS = os.path.join(ROOT, "icons")
 ICON_HOST = "https://play-lh.googleusercontent.com/"
+# Written by tools/check_policies.py: the last date each app's policy was read.
+POLICY_STATE = os.path.join(ROOT, "policies", "state.json")
 
 # Highest level per category key. Must match Category in core/.../Model.kt.
 LEVELS = {"sell": 3, "ads": 3, "loc": 3, "content": 2, "sens": 2, "ret": 3, "ai": 3}
@@ -70,7 +74,14 @@ def check_breaches(path, b):
     return out, bool(b.get("checked"))
 
 
-def profile(path):
+def policy_checked():
+    if not os.path.exists(POLICY_STATE):
+        return {}
+    with open(POLICY_STATE, encoding="utf-8") as f:
+        return {k: v["checked"] for k, v in json.load(f).items() if v.get("checked")}
+
+
+def profile(path, checked_dates=None):
     with open(path, encoding="utf-8") as f:
         r = json.load(f)
     for k in REQUIRED:
@@ -113,7 +124,7 @@ def profile(path):
             fail(icon_path, "not a WebP image")
         icon = base64.b64encode(data).decode("ascii")
     o = r["optOut"]
-    return {
+    out = {
         "packageName": r["packageName"],
         "name": r["name"],
         "developer": r["developer"],
@@ -138,13 +149,19 @@ def profile(path):
         "breachesChecked": checked,
         "breaches": breaches,
     }
+    policy_date = (checked_dates or {}).get(r["packageName"])
+    if policy_date:
+        # When the weekly check last read the policy; the app can show it later.
+        out["policyChecked"] = pretty_date(policy_date)
+    return out
 
 
 def build():
     paths = sorted(glob.glob(os.path.join(RECORDS, "*.json")))
     if not paths:
         raise SystemExit("no records in apps")
-    apps = sorted((profile(p) for p in paths), key=lambda a: a["name"].lower())
+    dates = policy_checked()
+    apps = sorted((profile(p, dates) for p in paths), key=lambda a: a["name"].lower())
     newest = max(json.load(open(p, encoding="utf-8"))["graded"] for p in paths)
     catalog = {
         "version": 2,
@@ -168,6 +185,11 @@ def main():
     if missing:
         print(f"{len(missing)} apps have no icon: {', '.join(missing)}")
         print("Run python3 tools/fetch_icons.py, or push and let the Check catalog action fetch them.")
+    if "--validate" in sys.argv:
+        if missing:
+            raise SystemExit("every graded app needs an icon in icons/")
+        print("every record is valid")
+        return
     if "--check" in sys.argv:
         if missing:
             raise SystemExit("every graded app needs an icon in icons/")

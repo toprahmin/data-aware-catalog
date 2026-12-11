@@ -143,7 +143,24 @@ The app turns each record's levels into a public A–F policy grade, the same fo
 
 Breaches don't count until breach history is checked. The app's "What the policy says" page shows each step for every app.
 
+## Weekly policy check
+
+The **Check privacy policies for changes** GitHub Action runs `python3 tools/check_policies.py` every Monday at 10:23 UTC. It uses no AI and costs nothing. For every graded app it reads the policy pages in the record's `sources` (everything except the Play data safety label), turns each into plain text with one paragraph per line, and compares it with the copy saved last time in `policies/snapshots/<package name>.txt`.
+
+- **Unchanged:** the snapshot gets a new date and nothing else happens. Changes to short lines only (menus, footers, counters, under five words) count as unchanged.
+- **Changed:** whole sentences were added or removed. The Action opens a pull request for that app on a `policy-change/<package name>` branch, labelled `policy-change` and `needs-regrade`. It shows the current letter grade and the changed policy lines, and its Files tab has the full before and after text. If the policy changes again before the pull request is closed, the same pull request is updated.
+- **Couldn't check:** the site blocked the request, timed out, shows its policy only in a browser (built by JavaScript), or links a PDF. The app keeps its snapshot and grade, and it's listed as couldn't check. Reddit, Amazon and Prime Video are expected here.
+
+`policies/state.json` keeps each app's last check: `checked` (the last date the policy was read), `status` (`first`, `unchanged`, `changed` or `couldn't check`), and for apps that couldn't be checked, `why` and `failingSince`. `build_catalog.py` copies the date into `catalog.json` as `policyChecked` (like `checked`, written "Dec 14, 2026"), so the app can show when a policy was last checked. The latest results are kept in one **Weekly privacy policy check** issue, edited each week, so it sends no notifications.
+
+**Regrading.** A weekly Claude run in the Data Aware project, on Mondays after the Action, looks for open pull requests labelled `needs-regrade`. When there are none, it stops right away. For each one it reads the changed lines and the new policy, updates that app's record in `apps/` (levels, reasons, quotes, the source title with the new "last updated" date, and `graded`), pushes it to the pull request, and replaces the description with `python3 tools/policy_pr.py <package name> --note note.md`, which shows the grade before and after, every level that moved, and a short note on why. Then it removes the `needs-regrade` label.
+
+**Approving.** Merge the pull request to publish the new grade. Policy-change pull requests never touch `catalog.json`, so several can be merged in a row without conflicts; the **Check catalog** Action rebuilds `catalog.json` on `main` right after the merge. Close a pull request without merging to keep the old grade: the **Accept policy wording without regrading** Action then saves the new wording as the snapshot, so the same change isn't reported again.
+
+`python3 tools/test_policy_tools.py` tests the text extraction, the change detection and the letter grade (the same answers as `GraderTest.kt` in the app).
+
+For the Action to open pull requests, **Allow GitHub Actions to create and approve pull requests** must be on in Settings > Actions > General. Without it, the branch is still pushed and the weekly issue says so.
+
 ## Not covered yet
 
-- Scheduled rechecks of policies for changes.
 - Apps whose sites block automated reading: Reddit, Amazon Shopping, Prime Video and Target were skipped in the first batch.

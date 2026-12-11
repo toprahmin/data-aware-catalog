@@ -1,0 +1,124 @@
+name: Check privacy policies for changes
+
+# Free: GitHub Actions minutes are free for public repositories. No AI is used here.
+# Reads every graded app's public privacy policy and compares it with the copy
+# saved last time (policies/snapshots/). Unchanged policies just get a new
+# "checked" date. A changed policy gets its own pull request showing the
+# changed lines and the current grade, labelled needs-regrade; the weekly
+# Claude regrade run then pushes the new grade to it for the owner to approve.
+on:
+  schedule:
+    - cron: "23 10 * * 1"   # every Monday, 10:23 UTC
+  workflow_dispatch:
+  push:  # TEMPORARY: first run on the work branch, to save the first snapshots
+    branches: [claude/project-thread-5i937i]
+    paths: [.github/workflows/policies.yml]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: policies
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Read every policy and compare it with the saved copy
+        run: |
+          python3 tools/check_policies.py --changes /tmp/policy-changes | tee /tmp/policies.log
+      - name: Save the new snapshots and dates
+        run: |
+          python3 tools/build_catalog.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A policies catalog.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Weekly privacy policy check" -q
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+      - name: Open or update a pull request for each changed policy
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create policy-change --color 5319E7 --description "An app's privacy policy changed" --force >/dev/null 2>&1 || true
+          gh label create needs-regrade --color FBCA04 --description "Waiting for Claude to regrade the app" --force >/dev/null 2>&1 || true
+          : > /tmp/prs.md
+          for pkg in $(python3 -c "import json;print(' '.join(c['packageName'] for c in json.load(open('/tmp/policy-changes/changes.json'))))"); do
+            branch="policy-change/${pkg}"
+            snap="policies/snapshots/${pkg}.txt"
+            pr=$(gh pr list --head "$branch" --state open --json number --jq '.[0].number' || true)
+            git checkout -q main
+            if [ -n "$pr" ]; then
+              git checkout -q -B "$branch" "origin/$branch"
+              if cmp -s "/tmp/policy-changes/${pkg}.txt" "$snap"; then
+                echo "- ${pkg}: already waiting in #${pr}" >> /tmp/prs.md
+                continue
+              fi
+              cp "/tmp/policy-changes/${pkg}.txt" "$snap"
+              git add "$snap"
+              git commit -m "Policy changed again: ${pkg}" -q
+              git push -q origin "$branch"
+              python3 tools/policy_pr.py "$pkg" --base origin/main > /tmp/body.md
+              gh pr edit "$pr" --body-file /tmp/body.md --add-label needs-regrade
+              gh pr comment "$pr" --body "The policy changed again since this pull request was opened. Claude will look at the grade again in the next regrade run."
+              echo "- ${pkg}: changed again, updated #${pr}" >> /tmp/prs.md
+            else
+              git push -q origin --delete "$branch" 2>/dev/null || true
+              git checkout -q -B "$branch" origin/main
+              cp "/tmp/policy-changes/${pkg}.txt" "$snap"
+              git add "$snap"
+              git commit -m "Privacy policy changed: ${pkg}" -q
+              git push -q -f origin "$branch"
+              python3 tools/policy_pr.py "$pkg" --base origin/main > /tmp/body.md
+              name=$(python3 -c "import json,sys;print(json.load(open('apps/'+sys.argv[1]+'.json'))['name'])" "$pkg")
+              if url=$(gh pr create --base main --head "$branch" --title "${name} changed its privacy policy" \
+                       --body-file /tmp/body.md --label policy-change --label needs-regrade); then
+                echo "- ${pkg}: opened ${url}" >> /tmp/prs.md
+              else
+                # Happens when "Allow GitHub Actions to create and approve pull requests" is off
+                # in Settings > Actions > General. The branch is pushed either way.
+                echo "- ${pkg}: branch ${branch} pushed, but the pull request couldn't be opened" >> /tmp/prs.md
+              fi
+            fi
+          done
+          git checkout -q main
+      - name: Write the weekly report
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IS_MAIN: ${{ github.ref == 'refs/heads/main' }}
+        run: |
+          {
+            echo "## Weekly privacy policy check"
+            echo
+            echo "$(tail -1 /tmp/policies.log)."
+            echo
+            if [ -s /tmp/prs.md ]; then echo "### Changed policies"; echo; cat /tmp/prs.md; echo; fi
+            if grep -q "^couldn't check" /tmp/policies.log; then
+              echo "### Couldn't check"
+              echo
+              echo "These sites wouldn't let an automated reader in this week (or show their policy only in a browser). Their grades stay as they are; check them by hand now and then."
+              echo
+              grep "^couldn't check" /tmp/policies.log | sed "s/^couldn't check: /- /"
+            fi
+          } > /tmp/report.md
+          cat /tmp/report.md >> "$GITHUB_STEP_SUMMARY"
+          [ "$IS_MAIN" = "true" ] || exit 0
+          # One issue, edited each week (an edit sends no notification), so the latest report is always in one place.
+          gh label create policy-check --color 0E8A16 --force >/dev/null 2>&1 || true
+          existing=$(gh issue list --state open --label policy-check --json number --jq '.[0].number' || true)
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --body-file /tmp/report.md
+          else
+            gh issue create --title "Weekly privacy policy check" --label policy-check --body-file /tmp/report.md
+          fi
