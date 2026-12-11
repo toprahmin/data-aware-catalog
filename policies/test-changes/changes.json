@@ -1,1 +1,65 @@
-[]
+[
+ {
+  "packageName": "com.booking",
+  "name": "Booking.com",
+  "removed": 11,
+  "added": 30,
+  "hash": "883ef39efce3d334"
+ },
+ {
+  "packageName": "com.contextlogic.wish",
+  "name": "Wish",
+  "removed": 1,
+  "added": 0,
+  "hash": "82cfa7627941ccb2"
+ },
+ {
+  "packageName": "com.costco.app.android",
+  "name": "Costco",
+  "removed": 1,
+  "added": 1,
+  "hash": "222a92b15d301fc3"
+ },
+ {
+  "packageName": "com.kroger.mobile",
+  "name": "Kroger",
+  "removed": 0,
+  "added": 1,
+  "hash": "9eb4d91236fce952"
+ },
+ {
+  "packageName": "com.nextdoor",
+  "name": "Nextdoor",
+  "removed": 0,
+  "added": 1,
+  "hash": "1ca615e8a5134c48"
+ },
+ {
+  "packageName": "com.tiktok.lite.go",
+  "name": "TikTok Lite",
+  "removed": 1,
+  "added": 1,
+  "hash": "fab47434a98220f7"
+ },
+ {
+  "packageName": "com.ubercab.eats",
+  "name": "Uber Eats",
+  "removed": 2,
+  "added": 1,
+  "hash": "e39bb62c8da67623"
+ },
+ {
+  "packageName": "com.ubercab",
+  "name": "Uber",
+  "removed": 2,
+  "added": 1,
+  "hash": "e39bb62c8da67623"
+ },
+ {
+  "packageName": "com.zhiliaoapp.musically",
+  "name": "TikTok",
+  "removed": 1,
+  "added": 1,
+  "hash": "fab47434a98220f7"
+ }
+]

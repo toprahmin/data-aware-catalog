@@ -1717,7 +1717,8 @@
    ],
    "dataSafety": "Shares device IDs, financial info, name and app activity for advertising. Collects payment info, purchases, optional credit score, name, email, address, phone, installed apps and optional location.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [],
+   "policyChecked": "Dec 11, 2026"
   },
   {
    "packageName": "com.supercell.clashofclans",
@@ -6383,7 +6384,8 @@
    ],
    "dataSafety": "Shares nothing, per the label. Collects precise location, trips, payment info, purchases, optional photos, name, email and phone number.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [],
+   "policyChecked": "Dec 11, 2026"
   },
   {
    "packageName": "jp.naver.line.android",
@@ -11562,7 +11564,8 @@
    ],
    "dataSafety": "Shares device IDs, name, email, address, phone, app activity and location for advertising and other purposes. Collects the same, plus optional photos, reviews, messages and payment info.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [],
+   "policyChecked": "Dec 11, 2026"
   },
   {
    "packageName": "com.tubitv",
