@@ -66,6 +66,10 @@ def main():
         return
     old_rec = json.loads(at_ref(args.base, rec_rel) or here(rec_rel))
     old_snap, new_snap = at_ref(args.base, snap_rel) or "", here(snap_rel) or ""
+    # Leave out lines known to change on every reading (see check_policies.py).
+    noise = set(json.loads(at_ref(args.base, "policies/ignore.json") or "{}").get(args.package, []))
+    old_snap = "".join(l + "\n" for l in old_snap.splitlines() if l not in noise)
+    new_snap = "".join(l + "\n" for l in new_snap.splitlines() if l not in noise)
 
     ol, os_ = grade(old_rec)
     regraded = new_rec != old_rec

@@ -20,29 +20,50 @@ BLOCK = {
     "h1", "h2", "h3", "h4", "h5", "h6", "br", "hr", "dt", "dd", "dl", "blockquote", "pre", "summary", "details",
     "caption", "figcaption",
 }
+# Cookie and consent pop-ups, which come and go between readings. Matched on an element's id or class.
+POPUP = re.compile(r"onetrust|cookie-?banner|cookie-?consent|cookieconsent|consent-?banner|truste|didomi|usercentrics|osano", re.I)
+# Tracking and session ids printed on some pages (Microsoft's "Trace Id", Tubi's "Device ID").
+IDS = re.compile(r"\b[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\b|\b[0-9a-fA-F]{16,}\b")
 VOID = {"br", "hr", "img", "input", "meta", "link", "area", "base", "col", "embed", "source", "track", "wbr"}
 
 
 class _Text(html.parser.HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.skip = 0
         self.parts = []
+        # While inside a hidden element: [its tag, how many of that tag are open inside it].
+        # Counting only that tag copes with pages that leave <p> or <li> unclosed.
+        self.hide = None
 
     def handle_starttag(self, tag, attrs):
-        if tag in SKIP and tag not in VOID:
-            self.skip += 1
+        if self.hide:
+            if tag == self.hide[0] and tag not in VOID:
+                self.hide[1] += 1
+            return
+        if tag not in VOID:
+            a = dict(attrs)
+            if tag in SKIP or POPUP.search(f"{a.get('id') or ''} {a.get('class') or ''}"):
+                self.hide = [tag, 1]
+                return
         if tag in BLOCK:
             self.parts.append("\x00")
 
+    def handle_startendtag(self, tag, attrs):
+        if not self.hide and tag in BLOCK:
+            self.parts.append("\x00")
+
     def handle_endtag(self, tag):
-        if tag in SKIP and self.skip:
-            self.skip -= 1
+        if self.hide:
+            if tag == self.hide[0]:
+                self.hide[1] -= 1
+                if self.hide[1] == 0:
+                    self.hide = None
+            return
         if tag in BLOCK:
             self.parts.append("\x00")
 
     def handle_data(self, data):
-        if not self.skip:
+        if not self.hide:
             self.parts.append(data)
 
 
@@ -53,7 +74,7 @@ def html_to_text(page):
     p.close()
     lines = []
     for line in "".join(p.parts).split("\x00"):
-        line = re.sub(r"\s+", " ", line).strip()
+        line = IDS.sub("[id]", re.sub(r"\s+", " ", line)).strip()
         if line:
             lines.append(line)
     return "\n".join(lines) + "\n"
@@ -63,10 +84,14 @@ def words(line):
     return len(re.findall(r"\w+", line))
 
 
-def changed_lines(old, new, min_words=5):
-    """Lines removed and added between two snapshots, leaving out short lines such as menu items or counters."""
+def changed_lines(old, new, min_words=5, ignore=()):
+    """Lines removed and added between two snapshots, leaving out short lines such as menu items or
+    counters, and lines in ignore (ones seen to come and go between two readings of the same page)."""
     removed, added = [], []
+    ignore = set(ignore)
     for op in difflib.ndiff(old.splitlines(), new.splitlines()):
+        if op[2:] in ignore:
+            continue
         if op.startswith("- ") and words(op[2:]) >= min_words:
             removed.append(op[2:])
         elif op.startswith("+ ") and words(op[2:]) >= min_words:

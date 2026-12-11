@@ -32,6 +32,17 @@ class TextTest(unittest.TestCase):
         self.assertEqual(text, "Privacy Policy\nWe collect your email address when you sign up.\n"
                                "We share data with service providers.\nWe never sell your data to anyone.\n")
 
+    def test_popups_and_ids_are_left_out(self):
+        page = ('<div id="onetrust-consent-sdk"><div><p>We use cookies to improve your experience on our site.</p></div></div>'
+                '<p>Unclosed paragraph about how we use your data.<p>This is the Trace Id: 87cd47e48248718b348f5a5fb09e5624</p>')
+        self.assertEqual(html_to_text(page), "Unclosed paragraph about how we use your data.\nThis is the Trace Id: [id]\n")
+
+    def test_noise_lines_are_ignored(self):
+        old = "We never sell your data to anyone at all.\nTry Premium free for one whole month today.\n"
+        new = "We never sell your data to anyone at all.\nGet the ad-free plan for three months now.\n"
+        noise = ["Try Premium free for one whole month today.", "Get the ad-free plan for three months now."]
+        self.assertEqual(changed_lines(old, new, ignore=noise), ([], []))
+
     def test_short_lines_and_moves_are_not_changes(self):
         old = "Menu\nWe collect your email address when you sign up.\nWe never sell your data to anyone.\n"
         new = "Menu 2\nWe never sell your data to anyone.\nWe collect your email address when you sign up.\n"

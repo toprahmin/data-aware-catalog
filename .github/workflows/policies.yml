@@ -98,6 +98,15 @@ jobs:
             fi
           done
           git checkout -q main
+          # Close pull requests whose change has gone away again (the page went back to the saved wording).
+          for pr in $(gh pr list --label policy-change --state open --json number,headRefName --jq '.[]|select(.headRefName|startswith("policy-change/"))|.number'); do
+            pkg=$(gh pr view "$pr" --json headRefName --jq '.headRefName|ltrimstr("policy-change/")')
+            status=$(python3 -c "import json,sys;print(json.load(open('policies/state.json')).get(sys.argv[1],{}).get('status',''))" "$pkg")
+            if [ "$status" = "unchanged" ]; then
+              gh pr close "$pr" --delete-branch --comment "This week the policy reads the same as the saved copy again, so the change went away. Closing; the grade stays as it is."
+              echo "- ${pkg}: change went away, closed #${pr}" >> /tmp/prs.md
+            fi
+          done
       - name: Write the weekly report
         if: always()
         env:

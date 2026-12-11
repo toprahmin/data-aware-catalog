@@ -45,6 +45,9 @@ SNAPSHOTS = os.path.join(ROOT, "policies", "snapshots")
 STATE = os.path.join(ROOT, "policies", "state.json")
 # How each page was read last time ("plain" download or "browser"), so it's read the same way next time.
 METHODS = os.path.join(ROOT, "policies", "methods.json")
+# Per app, lines seen to differ between two readings of the same page a minute apart (rotating
+# ads, region notices, pop-ups). They are left out when comparing.
+IGNORE = os.path.join(ROOT, "policies", "ignore.json")
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
@@ -209,6 +212,18 @@ def main():
     if args.changes:
         os.makedirs(args.changes, exist_ok=True)
     methods = json.load(open(METHODS, encoding="utf-8")) if os.path.exists(METHODS) else {}
+    ignore = json.load(open(IGNORE, encoding="utf-8")) if os.path.exists(IGNORE) else {}
+    recheck_cache = {}
+
+    def noise(pkg, record, text):
+        """Reads the policy a second time and remembers the lines that differ as noise."""
+        try:
+            again, _ = read_policy(record, recheck_cache, dict(methods), browser)
+        except CantCheck:
+            return
+        differ = set(text.splitlines()) ^ set(again.splitlines())
+        if differ:
+            ignore[pkg] = sorted(set(ignore.get(pkg, [])) | differ)
     browser = None
     if not args.no_browser:
         browser = Browser()
@@ -243,8 +258,14 @@ def main():
             # A page read a different way looks different without the policy changing: start again from here.
             status = "first"
             open(snap, "w", encoding="utf-8").write(text)
+            ignore.pop(pkg, None)
+            noise(pkg, record, text)
         else:
-            removed, added = changed_lines(old, text)
+            removed, added = changed_lines(old, text, ignore=ignore.get(pkg, ()))
+            if removed or added:
+                # Make sure it isn't something that changes on every reading.
+                noise(pkg, record, text)
+                removed, added = changed_lines(old, text, ignore=ignore.get(pkg, ()))
             if removed or added:
                 status = "changed"
                 changes.append({"packageName": pkg, "name": record["name"],
@@ -261,6 +282,9 @@ def main():
 
     if browser:
         browser.close()
+    with open(IGNORE, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(ignore.items())), f, indent=1, ensure_ascii=False)
+        f.write("\n")
     with open(METHODS, "w", encoding="utf-8") as f:
         json.dump(dict(sorted(methods.items())), f, indent=1)
         f.write("\n")
