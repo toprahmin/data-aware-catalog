@@ -1,33 +1,33 @@
 {
  "ai.character.app": {
-  "status": "couldn't check",
-  "why": "https://character.ai/privacy: the site blocks automated reading (HTTP 403)",
-  "failingSince": "2026-12-11"
+  "status": "first",
+  "checked": "2026-12-11",
+  "hash": "12e7512e7d5661b3"
  },
  "ai.perplexity.app.android": {
-  "status": "couldn't check",
-  "why": "https://www.perplexity.ai/hub/legal/privacy-notice: the site blocks automated reading (HTTP 403)",
-  "failingSince": "2026-12-11"
+  "status": "first",
+  "checked": "2026-12-11",
+  "hash": "b2d8bd5ce7d8bba0"
  },
  "ai.x.grok": {
   "checked": "2026-12-11",
   "hash": "0a9991bb26e4df72",
-  "status": "first"
+  "status": "unchanged"
  },
  "ch.protonvpn.android": {
   "checked": "2026-12-11",
   "hash": "0a7ca6ee10e3b95c",
-  "status": "first"
+  "status": "unchanged"
  },
  "co.hinge.app": {
   "checked": "2026-12-11",
   "hash": "b8bfe59803fd2eab",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.Slack": {
   "checked": "2026-12-11",
   "hash": "bf55de0b1f012602",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.adobe.reader": {
   "status": "couldn't check",
@@ -37,42 +37,42 @@
  "com.airbnb.android": {
   "checked": "2026-12-11",
   "hash": "b126f4d672f67b79",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.alibaba.aliexpresshd": {
   "checked": "2026-12-11",
   "hash": "c330a8727c8d5d12",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.americanexpress.android.acctsvcs.us": {
   "checked": "2026-12-11",
   "hash": "f951e380695e1428",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.android.chrome": {
   "checked": "2026-12-11",
   "hash": "7645a4806470f3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.anthropic.claude": {
   "checked": "2026-12-11",
   "hash": "6c8cc7085c28e52a",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.azure.authenticator": {
   "checked": "2026-12-11",
-  "hash": "20f88869b394c09d",
-  "status": "first"
+  "hash": "d41c0afb1c51d919",
+  "status": "changed"
  },
  "com.babbel.mobile.android.en": {
   "checked": "2026-12-11",
   "hash": "523a5715cc8d7b41",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.bereal.ft": {
   "checked": "2026-12-11",
   "hash": "8ac73ba3896f69af",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.bestbuy.android": {
   "status": "couldn't check",
@@ -82,137 +82,137 @@
  "com.booking": {
   "checked": "2026-12-11",
   "hash": "2cb26ba379bfed81",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.bumble.app": {
   "checked": "2026-12-11",
   "hash": "53a1212cd21692ff",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.calm.android": {
   "checked": "2026-12-11",
   "hash": "abff5da9503e5644",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.canva.editor": {
   "checked": "2026-12-11",
   "hash": "128618ab96b55b3f",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.cbs.app": {
   "checked": "2026-12-11",
   "hash": "ef67cf9ac862589e",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.chase.sig.android": {
   "checked": "2026-12-11",
   "hash": "532745e8e168c37b",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.chickfila.cfaflagship": {
   "checked": "2026-12-11",
   "hash": "b963fb82e28c23ad",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.clearchannel.iheartradio.controller": {
   "checked": "2026-12-11",
   "hash": "e2ede85f440e0822",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.clue.android": {
   "checked": "2026-12-11",
   "hash": "b58760a30840f61f",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.coinbase.android": {
   "checked": "2026-12-11",
   "hash": "fd68cc8cc73920b6",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.contextlogic.wish": {
   "checked": "2026-12-11",
-  "hash": "0dce05e9f27895c3",
-  "status": "first"
+  "hash": "82dfda121d5db555",
+  "status": "changed"
  },
  "com.costco.app.android": {
   "checked": "2026-12-11",
   "hash": "52302e9116a76adf",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.creditkarma.mobile": {
   "checked": "2026-12-11",
   "hash": "ad642001cf96536f",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.cvs.launchers.cvs": {
   "checked": "2026-12-11",
-  "hash": "a0e57a09d987e38a",
-  "status": "first"
+  "hash": "db45a69a2df5a319",
+  "status": "changed"
  },
  "com.dd.doordash": {
   "checked": "2026-12-11",
   "hash": "0816462bd4190f78",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.delta.mobile.android": {
   "checked": "2026-12-11",
   "hash": "c87bf5b9d35c349e",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.discord": {
   "checked": "2026-12-11",
   "hash": "8f57868f0c892a2f",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.disney.disneyplus": {
   "checked": "2026-12-11",
   "hash": "65aaa69b81467b21",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.dominospizza": {
   "checked": "2026-12-11",
   "hash": "880baaec046b2a8a",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.dreamgames.royalmatch": {
   "checked": "2026-12-11",
   "hash": "18d41c166f8ae65b",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.dropbox.android": {
   "checked": "2026-12-11",
   "hash": "d701669a9bd1bdee",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.duckduckgo.mobile.android": {
   "checked": "2026-12-11",
   "hash": "2c23f52874eb0d3d",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.dunkinbrands.otgo": {
   "checked": "2026-12-11",
   "hash": "dd52094c56e69007",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.duolingo": {
   "checked": "2026-12-11",
   "hash": "3c8fcd5ed693e0d4",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.ebates": {
   "checked": "2026-12-11",
   "hash": "3559ac79411e6309",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.ebay.mobile": {
   "checked": "2026-12-11",
   "hash": "f2d8b9c99ce9f988",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.einnovation.temu": {
   "checked": "2026-12-11",
   "hash": "8905228eeaa21a62",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.enflick.android.TextNow": {
   "status": "couldn't check",
@@ -222,7 +222,7 @@
  "com.espn.score_center": {
   "checked": "2026-12-11",
   "hash": "65aaa69b81467b21",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.etsy.android": {
   "status": "couldn't check",
@@ -232,7 +232,7 @@
  "com.evernote": {
   "checked": "2026-12-11",
   "hash": "85b85ac7739d31fe",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.expedia.bookings": {
   "status": "couldn't check",
@@ -241,33 +241,33 @@
  },
  "com.facebook.katana": {
   "checked": "2026-12-11",
-  "hash": "4d7519679869916d",
-  "status": "first"
+  "hash": "d5adf7ea33edf747",
+  "status": "changed"
  },
  "com.facebook.lite": {
   "checked": "2026-12-11",
-  "hash": "f9b32a60b3b631ba",
-  "status": "first"
+  "hash": "c6a6b1d49e9765a0",
+  "status": "changed"
  },
  "com.facebook.orca": {
   "checked": "2026-12-11",
-  "hash": "4d7519679869916d",
-  "status": "first"
+  "hash": "d5adf7ea33edf747",
+  "status": "changed"
  },
  "com.fetchrewards.fetchrewards.hop": {
   "checked": "2026-12-11",
   "hash": "86c890dd283f6e59",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.fitbit.FitbitMobile": {
   "checked": "2026-12-11",
   "hash": "71d1590236963a85",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.getsomeheadspace.android": {
   "checked": "2026-12-11",
   "hash": "9f498cc8ce175856",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.goodrx": {
   "status": "couldn't check",
@@ -277,152 +277,152 @@
  "com.google.android.apps.authenticator2": {
   "checked": "2026-12-11",
   "hash": "71d1590236963a85",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.apps.bard": {
   "checked": "2026-12-11",
-  "hash": "446c8f7321b163b8",
-  "status": "first"
+  "hash": "eaff5f36ae31f96e",
+  "status": "unchanged"
  },
  "com.google.android.apps.chromecast.app": {
   "checked": "2026-12-11",
   "hash": "7645a4806470f3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.apps.docs": {
   "checked": "2026-12-11",
   "hash": "71d1590236963a85",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.apps.maps": {
   "checked": "2026-12-11",
   "hash": "7645a4806470f3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.apps.messaging": {
   "checked": "2026-12-11",
   "hash": "7645a4806470f3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.apps.photos": {
   "checked": "2026-12-11",
   "hash": "7645a4806470f3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.apps.tachyon": {
   "checked": "2026-12-11",
   "hash": "7645a4806470f3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.apps.translate": {
   "checked": "2026-12-11",
   "hash": "71d1590236963a85",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.apps.walletnfcrel": {
   "checked": "2026-12-11",
   "hash": "71d1590236963a85",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.apps.youtube.kids": {
   "checked": "2026-12-11",
   "hash": "3a5ffee3ab095ce9",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.apps.youtube.music": {
   "checked": "2026-12-11",
   "hash": "7645a4806470f3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.calendar": {
   "checked": "2026-12-11",
   "hash": "7645a4806470f3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.gm": {
   "checked": "2026-12-11",
   "hash": "7645a4806470f3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.inputmethod.latin": {
   "checked": "2026-12-11",
   "hash": "7645a4806470f3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.google.android.youtube": {
   "checked": "2026-12-11",
   "hash": "7645a4806470f3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.grammarly.android.keyboard": {
   "checked": "2026-12-11",
   "hash": "4888388693043b60",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.grindrapp.android": {
   "checked": "2026-12-11",
   "hash": "64049924c8a23d0c",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.grubhub.android": {
   "checked": "2026-12-11",
   "hash": "3cbcec240808918e",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.hilton.android.hhonors": {
   "checked": "2026-12-11",
   "hash": "5ff115e111c498a6",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.hopper.mountainview.play": {
   "checked": "2026-12-11",
   "hash": "baa65bf0f74cc480",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.hulu.plus": {
   "checked": "2026-12-11",
   "hash": "d8c84a24cb87dd9a",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.ibotta.android": {
   "checked": "2026-12-11",
   "hash": "dfe3d115827a13d6",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.indeed.android.jobsearch": {
   "checked": "2026-12-11",
   "hash": "7b7cc000c7c20ce9",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.infonow.bofa": {
   "checked": "2026-12-11",
   "hash": "5d002e2a6fbe169a",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.innersloth.spacemafia": {
   "checked": "2026-12-11",
   "hash": "322ce96fbfd560d2",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.instacart.client": {
   "checked": "2026-12-11",
   "hash": "6bad54b5994c69c5",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.instagram.android": {
   "checked": "2026-12-11",
-  "hash": "4d7519679869916d",
-  "status": "first"
+  "hash": "d5adf7ea33edf747",
+  "status": "changed"
  },
  "com.instagram.barcelona": {
   "checked": "2026-12-11",
-  "hash": "4d7519679869916d",
-  "status": "first"
+  "hash": "d5adf7ea33edf747",
+  "status": "changed"
  },
  "com.intsig.camscanner": {
   "checked": "2026-12-11",
   "hash": "932f3a2e9cba9d49",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.kalshi.mobile": {
   "status": "couldn't check",
@@ -432,37 +432,37 @@
  "com.kayak.android": {
   "checked": "2026-12-11",
   "hash": "cae9c652a1f15135",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.kiloo.subwaysurf": {
   "checked": "2026-12-11",
   "hash": "d8dd6639ff2f8fc8",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.king.candycrushsaga": {
   "checked": "2026-12-11",
   "hash": "48482b53776170ef",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.konylabs.capitalone": {
   "checked": "2026-12-11",
   "hash": "5b97556ce3448c43",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.kroger.mobile": {
   "checked": "2026-12-11",
-  "hash": "7a0bb38cb2c6c19b",
-  "status": "first"
+  "hash": "95ed53cd2d5d24ee",
+  "status": "unchanged"
  },
  "com.lemon.lvoverseas": {
   "checked": "2026-12-11",
   "hash": "c56c684f4bc8eec4",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.life360.android.safetymapd": {
   "checked": "2026-12-11",
   "hash": "db59884998a4e3f3",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.limebike": {
   "status": "couldn't check",
@@ -472,7 +472,7 @@
  "com.linkedin.android": {
   "checked": "2026-12-11",
   "hash": "9bc2ab4eea20a7a7",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.lowes.android": {
   "status": "couldn't check",
@@ -492,97 +492,97 @@
  "com.mercariapp.mercari": {
   "checked": "2026-12-11",
   "hash": "921d00f5bd08a1cc",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.microblink.photomath": {
   "checked": "2026-12-11",
   "hash": "de3443cd45fdf249",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.microsoft.emmx": {
   "checked": "2026-12-11",
-  "hash": "20f88869b394c09d",
-  "status": "first"
+  "hash": "d41c0afb1c51d919",
+  "status": "changed"
  },
  "com.microsoft.office.excel": {
   "checked": "2026-12-11",
-  "hash": "20f88869b394c09d",
-  "status": "first"
+  "hash": "d41c0afb1c51d919",
+  "status": "changed"
  },
  "com.microsoft.office.officehubrow": {
   "checked": "2026-12-11",
-  "hash": "20f88869b394c09d",
-  "status": "first"
+  "hash": "d41c0afb1c51d919",
+  "status": "changed"
  },
  "com.microsoft.office.outlook": {
   "checked": "2026-12-11",
-  "hash": "20f88869b394c09d",
-  "status": "first"
+  "hash": "d41c0afb1c51d919",
+  "status": "changed"
  },
  "com.microsoft.office.word": {
   "checked": "2026-12-11",
-  "hash": "20f88869b394c09d",
-  "status": "first"
+  "hash": "d41c0afb1c51d919",
+  "status": "changed"
  },
  "com.microsoft.skydrive": {
   "checked": "2026-12-11",
-  "hash": "20f88869b394c09d",
-  "status": "first"
+  "hash": "d41c0afb1c51d919",
+  "status": "changed"
  },
  "com.microsoft.teams": {
   "checked": "2026-12-11",
-  "hash": "20f88869b394c09d",
-  "status": "first"
+  "hash": "d41c0afb1c51d919",
+  "status": "changed"
  },
  "com.mojang.minecraftpe": {
   "checked": "2026-12-11",
-  "hash": "20f88869b394c09d",
-  "status": "first"
+  "hash": "d41c0afb1c51d919",
+  "status": "changed"
  },
  "com.myfitnesspal.android": {
   "checked": "2026-12-11",
   "hash": "84c3aa44431a2178",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.myklarnamobile": {
   "checked": "2026-12-11",
   "hash": "d91c123054e0bd61",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.naver.linewebtoon": {
   "checked": "2026-12-11",
   "hash": "d69b213abfd4db23",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.netflix.mediaclient": {
   "checked": "2026-12-11",
   "hash": "729ea0cbd33d200d",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.newleaf.app.android.victor": {
   "checked": "2026-12-11",
   "hash": "4058f0a7d7f00b69",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.nextdoor": {
   "checked": "2026-12-11",
   "hash": "1ca615e8a5134c48",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.nianticlabs.pokemongo": {
   "checked": "2026-12-11",
   "hash": "58d8512e86c20850",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.nordvpn.android": {
   "checked": "2026-12-11",
   "hash": "1a38db96cccc398e",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.offerup": {
   "checked": "2026-12-11",
   "hash": "09779c1c91bbd458",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.onedebit.chime": {
   "status": "couldn't check",
@@ -592,27 +592,27 @@
  "com.onepeloton.callisto": {
   "checked": "2026-12-11",
   "hash": "98ffbd6aa908f92a",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.openai.chatgpt": {
   "checked": "2026-12-11",
   "hash": "a32e168fde28d621",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.opera.browser": {
   "checked": "2026-12-11",
   "hash": "8835601848132761",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.overdrive.mobile.android.libby": {
   "checked": "2026-12-11",
   "hash": "6fbe46ae1f593062",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.pandora.android": {
   "checked": "2026-12-11",
   "hash": "f3a7c4b86a155ef2",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.paypal.android.p2pmobile": {
   "status": "couldn't check",
@@ -622,7 +622,7 @@
  "com.peacocktv.peacockandroid": {
   "checked": "2026-12-11",
   "hash": "8eb05e480d5cff78",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.picsart.studio": {
   "status": "couldn't check",
@@ -632,12 +632,12 @@
  "com.pinterest": {
   "checked": "2026-12-11",
   "hash": "0bf68faea5f95cca",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.poshmark.app": {
   "checked": "2026-12-11",
   "hash": "574101f07d6ea17d",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.quizlet.quizletandroid": {
   "status": "couldn't check",
@@ -652,222 +652,222 @@
  "com.ringapp": {
   "checked": "2026-12-11",
   "hash": "6b6e9e5de4295fd2",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.robinhood.android": {
   "checked": "2026-12-11",
   "hash": "60baaafd7ab620c9",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.roblox.client": {
   "checked": "2026-12-11",
   "hash": "369d2ffd28858bca",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.roku.web.trc": {
   "checked": "2026-12-11",
   "hash": "ad34c12425096742",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.scopely.monopolygo": {
   "checked": "2026-12-11",
   "hash": "3744f5251781b166",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.shazam.android": {
   "checked": "2026-12-11",
   "hash": "4e96115a078e8d51",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.shopify.arrive": {
   "checked": "2026-12-11",
   "hash": "4f02042b367b817a",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.snapchat.android": {
   "checked": "2026-12-11",
   "hash": "6c70918e35724b8d",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.sofi.mobile": {
   "checked": "2026-12-11",
   "hash": "022514fbe51b6441",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.soundcloud.android": {
   "checked": "2026-12-11",
-  "hash": "bbeb7c62c506deb8",
-  "status": "first"
+  "hash": "29b1fa16a03361be",
+  "status": "changed"
  },
  "com.spotify.music": {
   "checked": "2026-12-11",
   "hash": "2665e26d52b90d8b",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.squareup.cash": {
   "checked": "2026-12-11",
   "hash": "e80dde4a6ec93113",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.starbucks.mobilecard": {
   "checked": "2026-12-11",
   "hash": "66789e1bef783cb2",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.storymatrix.drama": {
   "checked": "2026-12-11",
   "hash": "601a30dcde3c065d",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.strava": {
   "checked": "2026-12-11",
   "hash": "bc441b73fe363a85",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.supercell.clashofclans": {
   "checked": "2026-12-11",
   "hash": "03b2469e11a2c4d4",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.tacobell.ordering": {
   "checked": "2026-12-11",
   "hash": "a18ad502a1ac5d31",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.target.ui": {
   "checked": "2026-12-11",
   "hash": "31f06148fe6207cc",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.tencent.mm": {
   "checked": "2026-12-11",
   "hash": "66d755c83225de12",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.thehomedepot": {
   "checked": "2026-12-11",
   "hash": "f81eb32bdbf861c3",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.thetileapp.tile": {
   "checked": "2026-12-11",
   "hash": "db59884998a4e3f3",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.tiktok.lite.go": {
   "checked": "2026-12-11",
   "hash": "3239b7371bb71d6d",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.tinder": {
   "checked": "2026-12-11",
   "hash": "878d82404b483f76",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.touchtype.swiftkey": {
   "checked": "2026-12-11",
-  "hash": "20f88869b394c09d",
-  "status": "first"
+  "hash": "d41c0afb1c51d919",
+  "status": "changed"
  },
  "com.tripadvisor.tripadvisor": {
   "checked": "2026-12-11",
   "hash": "4c8173c4163d7445",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.tubitv": {
   "checked": "2026-12-11",
-  "hash": "f905173a15df8b31",
-  "status": "first"
+  "hash": "6196ef42c2e20250",
+  "status": "changed"
  },
  "com.tumblr": {
   "checked": "2026-12-11",
   "hash": "bef27a64e85d2944",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.twitter.android": {
   "checked": "2026-12-11",
   "hash": "e185ced47660d47e",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.ubercab": {
   "checked": "2026-12-11",
   "hash": "399a47cd71aff88c",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.ubercab.eats": {
   "checked": "2026-12-11",
   "hash": "399a47cd71aff88c",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.usablenet.mobile.walgreen": {
   "checked": "2026-12-11",
   "hash": "68dc775ea210cc45",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.venmo": {
   "checked": "2026-12-11",
-  "hash": "18c81f5e163afeff",
-  "status": "first"
+  "hash": "697c396c0c82622c",
+  "status": "unchanged"
  },
  "com.viber.voip": {
   "checked": "2026-12-11",
   "hash": "7e1438f1c8a83391",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.walmart.android": {
   "checked": "2026-12-11",
   "hash": "5620e9fffc79c930",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.waze": {
   "checked": "2026-12-11",
-  "hash": "9c557da565ce6aa4",
-  "status": "first"
+  "hash": "2b6f5ae10b6a23e5",
+  "status": "unchanged"
  },
  "com.wbd.stream": {
   "checked": "2026-12-11",
   "hash": "357eb98713a5d2ff",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.weather.Weather": {
   "checked": "2026-12-11",
   "hash": "fb32cdce666e9a59",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.wf.wellsfargomobile": {
   "checked": "2026-12-11",
   "hash": "a296eaa948ca7d65",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.whatnot_mobile": {
   "checked": "2026-12-11",
   "hash": "46663b8ea4caf8cb",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.whatsapp": {
   "checked": "2026-12-11",
   "hash": "64d700fd55b86895",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.whatsapp.w4b": {
   "checked": "2026-12-11",
   "hash": "64d700fd55b86895",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.wsl.noom": {
   "checked": "2026-12-11",
   "hash": "bf35fc95f3a0c099",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.yelp.android": {
   "checked": "2026-12-11",
   "hash": "513e7c3c8ef18e63",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.zhiliaoapp.musically": {
   "checked": "2026-12-11",
   "hash": "3239b7371bb71d6d",
-  "status": "first"
+  "status": "unchanged"
  },
  "com.zillow.android.zillowmap": {
   "status": "couldn't check",
@@ -877,86 +877,86 @@
  "com.zzkko": {
   "checked": "2026-12-11",
   "hash": "df6446cf0c73c220",
-  "status": "first"
+  "status": "unchanged"
  },
  "epic.mychart.android": {
   "checked": "2026-12-11",
   "hash": "f993b9e7f7287e7b",
-  "status": "first"
+  "status": "unchanged"
  },
  "flipboard.app": {
   "checked": "2026-12-11",
   "hash": "a2cac4f76fb58c37",
-  "status": "first"
+  "status": "unchanged"
  },
  "fr.vinted": {
   "checked": "2026-12-11",
   "hash": "97caac32f9f8ffdd",
-  "status": "first"
+  "status": "unchanged"
  },
  "gbis.gbandroid": {
   "checked": "2026-12-11",
   "hash": "b3f7f1f4cdeaf3b7",
-  "status": "first"
+  "status": "unchanged"
  },
  "jp.gocro.smartnews.android": {
   "checked": "2026-12-11",
   "hash": "a1cd686d36831921",
-  "status": "first"
+  "status": "unchanged"
  },
  "jp.naver.line.android": {
   "checked": "2026-12-11",
   "hash": "30cf0d126c883c80",
-  "status": "first"
+  "status": "unchanged"
  },
  "me.lyft.android": {
   "checked": "2026-12-11",
   "hash": "dc27d414b2fbd164",
-  "status": "first"
+  "status": "unchanged"
  },
  "notion.id": {
   "checked": "2026-12-11",
   "hash": "1ac04f51ae40bcbe",
-  "status": "first"
+  "status": "unchanged"
  },
  "org.iggymedia.periodtracker": {
   "checked": "2026-12-11",
   "hash": "733b954edabe87c8",
-  "status": "first"
+  "status": "unchanged"
  },
  "org.mozilla.firefox": {
   "checked": "2026-12-11",
   "hash": "6c40b3a63d075086",
-  "status": "first"
+  "status": "unchanged"
  },
  "org.telegram.messenger": {
   "checked": "2026-12-11",
   "hash": "78b2273dda65376d",
-  "status": "first"
+  "status": "unchanged"
  },
  "org.thoughtcrime.securesms": {
   "checked": "2026-12-11",
   "hash": "b7966a73bb20d7fa",
-  "status": "first"
+  "status": "unchanged"
  },
  "tv.pluto.android": {
   "checked": "2026-12-11",
   "hash": "ef67cf9ac862589e",
-  "status": "first"
+  "status": "unchanged"
  },
  "tv.twitch.android.app": {
   "checked": "2026-12-11",
   "hash": "6068deb03ba7e240",
-  "status": "first"
+  "status": "unchanged"
  },
  "us.zoom.videomeetings": {
   "checked": "2026-12-11",
   "hash": "9183e4d9a64875e0",
-  "status": "first"
+  "status": "unchanged"
  },
  "xyz.blueskyweb.app": {
   "checked": "2026-12-11",
   "hash": "6260ec969d337ca6",
-  "status": "first"
+  "status": "unchanged"
  }
 }

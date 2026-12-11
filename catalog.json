@@ -1387,7 +1387,8 @@
    ],
    "dataSafety": "Shares no data with other companies, per the label. Collects email, device IDs, app interactions, search history, chats and other content, crash logs and diagnostics.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [],
+   "policyChecked": "Dec 11, 2026"
   },
   {
    "packageName": "com.chase.sig.android",
@@ -8706,7 +8707,8 @@
    ],
    "dataSafety": "Shares installed apps, device IDs and diagnostics for app features and analytics. Collects app activity, device IDs, purchases, optional email and optional location.",
    "breachesChecked": true,
-   "breaches": []
+   "breaches": [],
+   "policyChecked": "Dec 11, 2026"
   },
   {
    "packageName": "com.microblink.photomath",
