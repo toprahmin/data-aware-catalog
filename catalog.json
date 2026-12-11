@@ -5979,6 +5979,73 @@
    "breaches": []
   },
   {
+   "packageName": "com.myklarnamobile",
+   "name": "Klarna",
+   "developer": "Klarna Bank AB (publ)",
+   "group": "Banking and finance",
+   "color": "#FFA8CD",
+   "domain": "klarna.com",
+   "icon": null,
+   "checked": "Dec 11, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 2,
+    "content": 2,
+    "sens": 1,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "ai"
+   ],
+   "quotes": {
+    "sell": "These marketing or advertising partners may allow third party companies to access information about you",
+    "content": "When you connect an account, you authorize Klarna to read and collect information from your emails and calendar",
+    "ret": "We keep information we extract from your accounts, such as your orders, for as long as you use the feature",
+    "ai": "we use your transactional data, account history, and interaction data"
+   },
+   "reasons": {
+    "sell": "Its ad partners may let other companies see information about you to market to you. Klarna treats a Global Privacy Control signal as an opt-out of sale and sharing.",
+    "ads": "Works with ad partners on interest-based ads, and the label lists app interactions as shared for advertising.",
+    "loc": "Collects your device's geolocation.",
+    "content": "If you connect an email account, reads and keeps information from your emails and calendar, such as orders.",
+    "sens": "Uses a face scan matched to your ID to verify you, and gets credit reports from credit bureaus for lending.",
+    "ret": "Keeps data as long as you use a feature or as the law requires, with no fixed periods stated.",
+    "ai": "Uses your transactions, account history and app activity to train machine learning and AI models. No opt-out is described."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or email privacy@klarna.com.",
+    "ads": "Phone: Settings > Google > Ads > Delete advertising ID."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Klarna US privacy policy",
+      "url": "https://cdn.klarna.com/1.0/shared/content/legal/terms/0/en_us/privacy"
+     }
+    ],
+    "email": [
+     "privacy@klarna.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Klarna US Privacy Policy",
+     "url": "https://cdn.klarna.com/1.0/shared/content/legal/terms/0/en_us/privacy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.myklarnamobile&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares app interactions for advertising. Collects device IDs and app activity for advertising, plus optional photos and in-app messages.",
+   "breachesChecked": false,
+   "breaches": []
+  },
+  {
    "packageName": "com.kroger.mobile",
    "name": "Kroger",
    "developer": "The Kroger Co.",
