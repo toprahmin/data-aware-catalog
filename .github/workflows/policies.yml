@@ -39,6 +39,8 @@ jobs:
           python3 tools/check_policies.py --changes /tmp/policy-changes | tee /tmp/policies.log
       - name: Save the new snapshots and dates
         run: |
+          # TEMPORARY: keep changed text on the work branch to look for noise
+          if [ "$GITHUB_REF_NAME" != main ]; then mkdir -p policies/test-changes; cp /tmp/policy-changes/* policies/test-changes/ || true; fi
           python3 tools/build_catalog.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
