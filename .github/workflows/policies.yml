@@ -10,7 +10,7 @@ on:
   schedule:
     - cron: "23 10 * * 1"   # every Monday, 10:23 UTC
   workflow_dispatch:
-  push:  # TEMPORARY: test runs on the work branch, to save the first snapshots
+  push:  # TEMPORARY: test runs (1) on the work branch, to save the first snapshots
     branches: [claude/project-thread-5i937i]
     paths: [.github/workflows/policies.yml]
 
