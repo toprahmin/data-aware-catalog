@@ -1,0 +1,250 @@
+=== https://open.camscanner.com/cs/android/privacy?language=en-us
+Last Updated Date: December 3,2026
+Effective Date: January 2,2027
+CamScanner Privacy Policy
+Welcome to use CamScanner, which is provided by INTSIG Information Co., Ltd.. We are committed to protecting the privacy of your data. This Privacy Policy explains what information CamScanner collects, use, and disclose about you when you access or use our websites and applications (collectively, “Our Services”).
+This Privacy Policy covers the following topics:
+1. What data do we collect?
+2. How we use your data?
+3. Enterprise-Customer-Controlled Data That Enterprise Customers Entrust Us to Process
+4. Security of Your Data
+5. How We Store Your Personal Data
+6. How We Share Your Personal Data
+7. What Are Your Rights and Choices
+8. How We Process Children's Data
+9. How We Serve Advertisements
+10. Cookies and Tracking Technologies
+11. Cross-border Data Transfers
+12. Changes to This Privacy Policy
+13. How to Contact Us
+14. Additional Notice for California Residents (How We Comply with CCPA)
+15. Additional Notice for EU/EEA Residents (How We Comply with GDPR)
+16. Additional Notice for Brazilian Residents (How We Comply with LGPD)
+1. What data do we collect?
+There are three basic categories of data we collect:
+(a)Information that you voluntarily provide to us
+Registration and login information. When you create your account for registering to use Our Services, depending on how you choose to create it, we may collect your password, e-mail address or phone number. In addition, when you log in to your account, we may collect your login information. If you log in with a third-party account, we may collect the third-party account information you choose to associate (Google, Facebook, Apple ID).
+User-uploaded content. When you use Our Services to scan documents or images for recognizing text automatically (OCR) or to use cloud sync, we will collect the files (such as documents or images) which you choose to take or upload when you sync files. When you use Our Services for document format conversion, document editing (including adding watermarks, erasing, and merging) and other document-processing features, we will collect the documents you choose to upload, as well as your file naming, display settings, PDF settings, tag settings, and storage-location information. Please note that we process your uploaded content solely to provide you with storage and technical processing (such as OCR recognition).
+Transaction information. If you purchase the paid services provided by us, we may receive information about your transaction such as when it was made or when a subscription is set to expire, as well as the details of the services you purchased, such as the benefits you are entitled to, including scanning, conversion, editing, and translation.
+Input content. When you use AI-related features, we collect the input information and files you actively provide, in order to provide you with AI-related services, such as answering your questions. When you use CS Agent, Solver AI, or document AI processing services, we share the content you actively provide with third-party AI service providers (such as Gemini and GPT) to generate and return the result you requested. We do not use this information to train AI models, and we require these third-party AI service providers not to use it to train their models.
+Contact information. We may record your e-mail address when you contact us for service support, making a complaint, suggestion or feedback to us by sending emails to help us keep contact with you for updates and support to resolve your queries for use of our Services.
+Help and feedback information. When you submit help and feedback information through the relevant page, we collect the content of your help requests and feedback, including text, images, and contact information, to help resolve your issues and feedback.
+(b) Information that is collected automatically
+Device data. We collect certain information about the device you use to access Our Services, such as your IP address, mobile carrier, time zone settings, model of your device, the device system, network type, Android ID, identifiers for advertising (such as IDFA for iOS, GAID for Android device), to ensure the security and compatibility of your use of the relevant Services.
+Location Information. When you use our Services, we may infer the generic physical location and geographic regions of your device from your Wi-Fi, Bluetooth and other device settings. For example, your IP address may indicate your general geographic region. Upon your permission, we may collect your mobile device’s location. You may choose not to share your location details with us by adjusting your mobile or desktop device’s location services settings. For instructions on changing the relevant settings, please contact your service provider or device manufacturer.
+Information Collected Using Cookies. Like many website owners and operators, we use automated data collection tools such as Cookies to collect certain information.
+(c) Data we get from third parties.
+Social Media and Login Services. If you choose to sign in using third-party social networks or services (Google, Facebook, Apple ID), we may collect information from those services, including your login or registration information for those services.
+Information Received from Our Partners and Other Third Parties. We may link your subscription information with the data information we receive from our partners or other third parties (such as Firebase provided by Google) to help smoothly facilitate Our Services for you, to better understand your needs and to provide you with better Services experience. When you actively connect your Google Account and authorize the relevant features, CS Agent accesses your authorized Google User Data via the Model Context Protocol (MCP), to the extent necessary to enable read and write functionality for documents and email content. Such data includes your authorized Google Workspace documents, Gmail address, your basic profile information (name, photo, gender, preferred language), and other information you choose to make public. We do not use your Google User Data for advertising or training general-purpose AI models. You may revoke authorization in your Google Account or disconnect the MCP connection on this product page to stop this product from accessing your Google data. Use of information received from Google APIs will adhere to Google API Services User Data Policy, including the Limited Use requirements.
+2. How we use your data?
+2.1 Legal Basis
+We will only use your personal data where it is permitted by law. In most cases, our legal basis will be one of the following:
+Contractual necessity: where it is necessary to process personal data in order to perform an agreement with you or to enter into such an agreement (for example, processing data in order to provide the scanning service);
+Legal obligation: where we are under a legal obligation to process your personal data in order to comply with laws and regulations;
+Legitimate interests: where we have a reasonable basis to process your personal data and that basis is reasonable when weighed against your rights and interests;
+Consent: where you have consented to our processing of your data;
+Substantial public interest: where we process sensitive or special categories of data (i.e., data revealing or relating to a person’s health, ethnicity, political opinions, religious beliefs, sexual orientation or other protected characteristics) and the processing is in the substantial public interest (for example, to provide support to vulnerable customers).
+2.2 Purposes for Which We Use Your Data
+We generally use the information we collect:
+To provide, analyze, and maintain our Services;
+To fulfill requests for products, services, functionality, support and information for internal operations, including troubleshooting, data analysis, testing, research, statistical, and survey purposes and to solicit your feedback;
+To improve and develop Our Services and conduct product development;
+To enhance the safety and security of Our Services and to help us detect abuse, fraud, and illegal activity in Our Services;
+To communicate with you, including to notify you about changes in Our Services;
+To comply with our legal obligations.
+We may also use your information for other purposes. We use your information only when we have a valid legal basis. The ways in which we plan to use your personal data and the corresponding legal bases are described below:
+(a) Registration and login
+Data types involved:
+Registration and login data: email, mobile number, password, third-party accounts (Google, Facebook, Apple ID).
+Profile data: account name and nickname, cloud space, top-up/redemption information, mobile number, email.
+Purpose: For user registration, account creation and login; and for profile management.
+Legal basis: Necessary to perform the contract between CamScanner and the user for the purpose of creating a profile and providing products/services (only in relevant jurisdictions).
+Retention period:
+Registration data and login records are retained until the account is deleted, or until the CamScanner account is unbound from the Google, Apple or Facebook account, whichever is earlier.
+Login tokens are retained for 3 months from the date of login.
+Profile data is retained until the account is deleted, or until the account is unbound, whichever is earlier.
+(b) Scanning, uploading, converting, and editing files
+Data types involved: Files you actively choose to scan or upload (such as documents, images, etc.).
+Purpose: To scan, upload, convert, and edit your files.
+Legal basis: Necessary to perform the CamScanner product/service contract entered into with you (only in relevant jurisdictions).
+Retention period: Until you actively delete the files or delete your account, whichever is earlier.
+(c) Cloud sync
+Data types involved: The content you actively choose to sync to the cloud.
+Purpose: To enable you to upload your files to the cloud so that you can manage and access such files.
+Legal basis: Necessary to perform the CamScanner product/service contract entered into with you (only in relevant jurisdictions).
+Retention period: Until you actively delete the files or delete your account, whichever is earlier.
+(d) Sharing CamScanner
+Data types involved: Recipient contact information.
+Purpose: To share and recommend CamScanner products/services to friends.
+Legal basis: Necessary to perform the CamScanner product/service contract entered into with you (only in relevant jurisdictions).
+Retention period: Until you request deletion of the data or delete your account, whichever is earlier.
+(e) Connecting a printer
+Data types involved: The device Bluetooth permission you actively enable.
+Purpose: To connect a printer.
+Legal basis: Necessary to perform the CamScanner product/service contract entered into with you (only in relevant jurisdictions).
+Retention period: Until you actively disable the Bluetooth permission or delete your account, whichever is earlier.
+(f) Solver AI
+Data types involved: The content you input.
+Purpose: To answer user questions and solve problems.
+Legal basis: Necessary to perform the CamScanner product/service contract entered into with you (only in relevant jurisdictions).
+Retention period: Until you request deletion of the data or delete your account, whichever is earlier.
+(g)CS Agent
+Data types involved: The input information and files you actively provide.
+Purpose: To carry out the instructions you give and return the result you requested.
+Legal basis: Necessary to perform the CamScanner product/service contract entered into with you (only in relevant jurisdictions).
+Retention period: Until you request deletion of the data or delete your account, whichever is earlier.
+(h)Problem analysis, traffic statistics, and account security
+Data types involved: IP address, mobile carrier, time zone settings, device model, device system, network type, Android ID, advertising identifiers (such as IDFA for iOS, GAID for Android).
+Purpose: For problem analysis, traffic statistics, identifying potential risks, and more accurately preventing fraud and safeguarding account security.
+Legal basis: Necessary to perform the CamScanner product/service contract entered into with you and for our legitimate interests (only in relevant jurisdictions).
+Retention period: Until you request deletion of the data or delete your account, whichever is earlier.
+(i) Help and feedback
+Data types involved: The content of your help requests and feedback, including text, images, and contact information.
+Purpose: To help resolve your questions and issues.
+Legal basis: Necessary to perform the CamScanner product/service contract entered into with you (only in relevant jurisdictions).
+Retention period: Until you request deletion of the data or delete your account, whichever is earlier.
+(j) Customer-service communication records
+Data types involved: Communication/call records between you and customer service, account information, contact information, and other necessary information required for customer service to handle issues.
+Purpose: For customer-service support, after-sales service, and dispute resolution.
+Legal basis: Necessary to perform the CamScanner product/service contract entered into with you (only in relevant jurisdictions).
+Retention period: Until you request deletion of the data or delete your account, whichever is earlier.
+In particular, when you use the above features as an enterprise customer, all data generated through your use of these features constitutes Enterprise-Customer-Controlled Data, and we process such data solely on the entrustment of the enterprise organization you belong to. For an explanation of data ownership, please refer to “3. Enterprise-Customer-Controlled Data That Enterprise Customers Entrust Us to Process.”
+3. Enterprise-Customer-Controlled Data That Enterprise Customers Entrust Us to Process
+3.1 Ownership of control over data when a personal registered account joins an enterprise organization
+If, as an end user, you register a CamScanner account using your personal mobile number, email, or another third-party account (such as Apple or Google) and join the enterprise you belong to, and use CamScanner as a member of the enterprise customer to scan files, collaborate internally, and centrally manage enterprise-level files, we will, in accordance with the configuration, operations, and instructions of the administrator of your enterprise, record the data you submit or generate in the course of using CamScanner features (hereinafter “Enterprise-Customer-Controlled Data”). Enterprise-Customer-Controlled Data may include:
+Information assigned to you by the enterprise customer, including: position and department;
+The administrator’s mobile number/email required when the enterprise customer creates an administrator account;
+All of your operational activities under the enterprise account collected by the enterprise administrator for human-resources-management purposes, as well as the export of your information;
+Files you upload, edit, or scan through CamScanner (such as documents, images, etc.);
+Other data submitted by the enterprise customer that contains your personal information;
+Data that the end user has expressly authorized and consented to be controlled by the enterprise customer.
+3.2 Ownership of control over data when an individual uses an enterprise account
+All data generated when you log in to and use the enterprise account assigned to you by your enterprise for work constitutes Enterprise-Customer-Controlled Data. You fully understand the work nature of the enterprise account and shall avoid using the enterprise account on your own initiative to upload, enter, publish, transmit, or share personal data; you may not, on the basis of such self-initiated actions, deny the enterprise customer’s ownership of control over the data of that enterprise account.
+3.3 For Enterprise-Organization-Controlled Data, the enterprise-organization user is responsible for informing end users of the purpose, manner, and scope of the collection and use of personal data. If you have questions about the relevant content or wish to assert relevant personal-data rights, you acknowledge and understand that you should contact the enterprise-organization user or administrator. You understand and agree that we are the processor of Enterprise-Organization-Controlled Data and that we process Enterprise-Organization-Controlled Data solely on the entrusted instructions of the administrator.
+Before collecting data, the enterprise customer shall ensure that it collects only the end-user data necessary to achieve enterprise operation and management purposes, has fully informed end users of the purpose, scope, and manner of the relevant data collection, and has obtained the end users’ authorization and consent.
+End users understand and agree that the enterprise customer is entitled to process your personal data where necessary to enter into or perform a contract to which you are a party, or on the basis of legal and regulatory requirements, including entrusting us, within the purpose and scope of opening, managing, and using the CamScanner service under the administrator account to achieve file scanning, internal collaboration, and centralized management of enterprise-level files, to process the end users’ personal data on a reasonably necessary basis.
+4. Security of Your Data
+4.1 We attach great importance to the security of your data and have adopted standard industry practices to protect your data and prevent it from unauthorized access, disclosure, use, modification, damage, or loss. We have obtained ISO/IEC 27001, ISO/IEC 27701, and ISO/IEC 20000 certifications, ensuring that your data is protected to the highest standards. We employ administrative, technical, and physical security controls where appropriate, such as encryption, 2-step verification, and strict contractual confidentiality obligations for employees and contractors.
+4.2 If any data incident occurs, we will notify you, pursuant to relevant legal and regulatory requirements, of the basic data about the security incident and its possible impact, measures that we has taken or will take, suggestions about active defense and risk mitigation, and remedial measures. The notification may take the form of an email, text message, push notification, etc. If it is difficult to notify data subjects one by one, we will take appropriate and effective measures to release a Security Notice. In addition, we will also report the handling status of data security incidents as required by supervisory authorities.
+4.3 We pay high level to attention to your data security and specially have a commission of data security, which leads and coordinates relevant departments in processing data security and inspects the risk level of data security on a periodical basis; in the meanwhile, the head of the commission will be the Data Protection Officer whose duty includes guarantee of our company-wide performance in fulfilling the commitment of data security, etc. You can contact our Data Protection Officer via email at support@camscanner.com. You may visit Security & Protection knowledge-base document “Security Overview” to further understand our data security policy.
+5. How We Store Your Personal Data
+5.1 We will collect, store, and use your personal data in accordance with this Privacy Policy and applicable laws, wherever it is processed.
+5.2 When you use Our Services on your devices, your data may be stored locally on the devices you use to access Our Services. When you sync your Devices with our Service, such data will be replicated on our servers maintained by us for processing and storage.
+CamScanner is a global platform. Depending on the scope of your interaction with the CamScanner service, your personal data may be stored in multiple countries/regions. For example, if you are a user in the European Economic Area(“EEA”), your personal data is stored in Ireland; if you are a user in the United States, your personal data is stored in the United States. In addition, when we transfer personal data to other jurisdictions, we will ensure that the transfer of information complies with this Privacy Policy and applicable data protection laws.
+5.3 We retain your data for no longer than is necessary for the purposes stated in this Privacy Policy. Once the retention period expires, we will delete or anonymize your data, unless otherwise required by applicable laws and regulations.
+6. How We Share Your Personal Data
+Unless otherwise provided below or unless you consent to our doing so, we will not transfer your personal data to third parties. We only share your data with selected recipients where reasonably necessary, and such recipients include:
+(a) Sharing with our affiliates
+We share your personal data within our corporate group in order to provide CamScanner to you and to help us achieve the purposes described in the “How we collect and use personal data?” section above.
+(b) Sharing with third parties
+Our services may contain third-party content and integrations (Third-party Services) to provide you with better service. We will only share your information in the following situations – and then only the minimum information necessary:
+We share your information with service providers who process data on our behalf to perform services related to our Services. For example: Dropbox, Evernote, Google Drive, OneDrive/OneNote, Box, to sync the documents you upload as you need; Apple Pay and Google Pay to complete your payment transactions when you pay for the paid services provided by us. When you request a refund, you authorize us to share your in-app purchase information (including order details, transaction history, and account status) with Apple to help Apple evaluate your case. You may withdraw your authorization at any time.
+We share your information with software development kit (SDK) providers to operate, develop, and improve the features and functionality of Our Services. For example: Firebase (analytics and reporting services provided by Google) to assist us in analyzing how Our Services are used.
+We share Non-Identifying Information (including the advertising identifier currently associated with your device) and other aggregated information that does not include personal information with advertisement providers. If you prefer that we not deliver ads to you, please set the preference on your mobile device to limit ad tracking. Your mobile device includes a feature that lets you opt out of some types of targeted advertising (‘Limit Ad Tracking’ on iOS and ‘Opt Out of Interest-Based Ads’ on Android), you can opt out of Audience-Based and Activity-Based targeting by turning on the ‘Limit Ad Tracking’ setting on your iOS device or the ‘Opt Out of Ads Personalization’ setting on your Android device. To learn more about how these opt-out features work, please review your device settings.
+(c) Business transfer.
+As our business continues to develop, we may sell or acquire other businesses or services. In such transactions, personal data is generally one of the transferred business assets, but remains subject to the commitments made in any pre-existing privacy policy (unless you otherwise agree). In addition, in rare cases, if CamScanner or substantially all of its assets are acquired, your data will of course also be one of the transferred assets.
+(d) Government, public-sector, regulatory, judicial, and law-enforcement bodies or authorities.
+In certain circumstances, we are required by law to disclose your data, including (i) to comply with a legal obligation or requirement, such as a court order, subpoena, or other legal process; (ii) to enforce our terms; (iii) to handle matters relating to security or fraud; or (iv) in an emergency involving a risk of death, serious physical injury, or any risk of harm to children.
+To protect the security of your data, we encourage you to review the privacy policies of every Third-party Service that you visit or use, including those third parties you interact with through our services. You can learn more about Third-party Services in CamScanner by clicking [List of Third Parties].
+We will ensure that the lawfulness of this sharing and sign stringent non-disclosure agreements (NDAs) and/or data processing clauses with the companies, organizations, and individuals with whom the data is shared, requiring them to comply with this Privacy Policy and take appropriate confidentiality and security measures when processing the data.
+7. What Are Your Rights And Choices
+You can control and manage your data, you have the following rights and choices:
+(a) Access, Correction, and Portability. You can access and edit most of your basic account data right in CamScanner. If you would like us to correct personal information that you cannot correct using your own account, please contact us. If we agree to correct your personal information, we will take reasonable steps to inform any third parties to whom we have disclosed the relevant personal data so that they can also correct it.
+You have the right to receive a copy of certain of your data in a structured, commonly used and machine-readable format. If you need to do so, please contact us. You also have the right to request that we transfer this personal data to another party. If you would like us to transfer your personal data to a third party, please make sure you provide the details of that third party. Please note that we can only carry out such a transfer where it is technically feasible. Once the third party has received the personal data, we are no longer responsible for its security or its processing.
+(b) Withdraw your consent. In most cases, if you let us use your data, you can simply revoke your permission by changing the settings in the app or on your device if your device offers those options. Of course, if you do that, certain services may lose full functionality.
+Many CamScanner services include settings that let you control how your data is used. You can choose not to provide certain data, but then you may not be able to use certain CamScanner services.
+Account information: If you want to add, update, or delete data associated with your account, please do so via the “Me” – “Account” pages; if this cannot be done through the relevant page, please contact us using the methods set out in this policy. When you update or delete any data, we usually keep a copy of the previous version for record-keeping purposes.
+Communications: If you do not want to receive our promotional messages, please adjust your communication preferences in CamScanner or by contacting us. If you do not want to receive our in-app notifications, please adjust your notification settings in the app or on your device.
+Advertising: Advertising: If you are located in the United States, you can opt out of personalized advertising by following the guidance on the relevant page. If you are located outside the United States, you can adjust the relevant settings in accordance with the Cookie Notice to opt out of personalized advertising.
+(c) Deletion
+If for some reason you ever want to delete your account, you can contact us.
+You can also delete some information in the app, like photos you’ve uploaded to CamScanner.
+You may request that we delete the data we hold about you where: (i) you believe that it is no longer necessary for us to hold your data; (ii) we obtained your consent to process the data and you withdraw that consent (and we have no other valid legal grounds for processing the data); (iii) you believe we are unlawfully processing your data; or (iv) you are or were under the age of 18 (or such applicable age of majority under relevant local laws) when we collected the data and we can verify this.
+If we have sufficient legal grounds (for example, for the defense of legal claims, freedom of expression, or other legal obligations), we may retain personal data, but if that is the case, we will notify you.
+If you have requested that we delete personal data that you made public and there is a lawful ground for deletion, we will take reasonable steps to inform any third parties to whom we have disclosed the relevant personal data so that they can also delete it.
+(d) Restrict processing
+If you want to restrict the processing of your personal data, please contact us. You have the right to restrict the processing of your data under the following circumstances: (i) your data is unlawfully processed, but you do not want to erase it; (ii) you have a legal claim that you need to establish, exercise, or defend, and you requested us to keep your data when we would not otherwise keep it; your request for objection is pending our verification process; or (iii) you have contested the accuracy of your personal data, and the accuracy of your data is pending our verification process.
+(e) Right to object
+If we use your personal data to pursue our legitimate interests (for example, where we use your personal data to ensure account security), you may object to our use of your personal data. If you object to this processing, please contact us.
+To the extent permitted by applicable laws and regulations, you may withdraw any consent you previously provided to us in accordance with the instructions set out in this Privacy Policy.
+Because your privacy is important to us, we will ask you to verify your identity or provide additional information before allowing you to manage your data. We may also reject your request to your data for a number of reasons, including, for example, if the request risks the privacy of other users or is unlawful.
+8. How We Process Children's Data
+The products under the CamScanner enterprise-account system are commercial products and, in principle, are not offered to minors (we consider a child to be an individual under the age of 18 or the equivalent age specified by the law of your jurisdiction). For the products under the CamScanner personal-account system, where a minor (we consider a child to be an individual under the age of 18 or the equivalent age specified by the law of your jurisdiction) creates an account or uses this Service, we will collect your personal data, but you must first obtain the consent of your parent/legal guardian. If you are a minor, you must first obtain the consent of your parent/legal guardian. Please contact our Data Protection Officer via email at support@camscanner.com if you believe we have any personal information from any Child without such parental/guardian consent and acknowledgment so that we can promptly investigate and remove such personal information.
+9. How We Serve Advertisements
+To help you receive more useful and relevant advertisements on other websites and services and to measure the effectiveness of advertising, CamScanner shares limited personal data with our advertising partners. We do not share your name or other data that can directly identify you. We use identifiers such as cookies or a unique code derived from your contact information (for example, a hashed email address). If you wish to adjust your personalized advertising preferences, please see the “What Are Your Rights And Choices” section above.
+Our advertising partners include Google. If you would like to learn how Google processes your personal information, please refer to https://business.safety.google/privacy/.
+10. Cookies and Tracking Technologies
+Our websites and applications use small files called cookies, as well as similar technologies such as pixel tags and web beacons. Details of the cookies and related technologies we use and their purposes are as follows:
+Our cookies enable you to use logged-in features, such as document management and format conversion. Disabling certain types of cookies may affect your experience on the website. Information automatically collected by cookies includes your IP address, device and browser information, and login credentials. Session cookies are automatically deleted when you close your browser; other cookies are retained for up to 365 days from last use.
+11. Cross-border Data Transfers
+To bring you Our Services, we operate globally and we will comply with the applicable data protection laws and regulations in your country/territory to collect, use and process your personal data. For example, if you are a user in the EEA your personal data is stored in Ireland; if you are a user in the United States, your personal data is stored in the United States. In connection with the purposes described herein, where necessary to provide our services, we may transfer your personal data to countries/territories outside your countries/territories, we will take appropriate safeguards to ensure that your personal information will remain protected in accordance with this Privacy Policy.
+When transferring data from the EEA, the United Kingdom, or Switzerland to non-EEA countries, we rely on one or more of the following legal mechanisms: Standard Contractual Clauses, and the European Commission's adequacy decisionsabout certain countries, as applicable.
+12. Change to This Privacy Policy
+We may change this Privacy Policy from time to time. Under certain circumstances (for example with certain material changes or where it is required by applicable privacy laws) we will provide notice to you of these changes and, where required by applicable law, we will obtain your consent. If we change this Privacy Policy, we will change the “last updated” date at the top of this Privacy Policy and the revised policy will be posted to this page so that you can review it. Sometimes, we’ll let you know by revising the date at the top of the Privacy Policy that’s available in CamScanner. Other times, we may provide you with additional notice (such as providing you with an in-app notification).
+13. How to Contact Us
+If you have any questions or complaints regarding this Privacy Policy or the use of your data, please contact our Data Protection Officer via email at support@camscanner.com.
+14. Additional Notice for California Residents (How We Comply with CCPA)
+The California Consumer Privacy Act (CCPA) enhances privacy rights and consumer protection for individuals who reside in California. We are committed to full CCPA compliance.
+What are your rights under the CCPA?
+If you are a resident of California, the CCPA grants you the following rights:
+The right to request disclosure of our data collection and sales practices in connection with your personal information, including the categories of personal information we have collected, the source of the information, our use of the information and, if the information was disclosed or sold to third parties, the categories of personal information disclosed or sold to third parties and the categories of third parties to whom such information was disclosed or sold;
+The right to request a copy of the specific personal information collected about you during the 12 months before your request (together with right listed above, a “personal information request”);
+The right to have such information deleted (excepting where such information is required to: i. provide you with goods or services you requested; ii. detect or resolve security or functionality-related issues; iii. comply with the law; iv. conduct research in the public interest; v. safeguard the right to free speech; and vi. carry out any actions for internal purposes that you might reasonably expect);
+The right to request that your personal information not be sold to third parties, if applicable;
+The right not to be discriminated against because you exercised any of the new rights.
+You are entitled to make two information requests within a 12-month period. If you make an information request, we will need to collect certain information from you in order to verify your identity. You will receive a response to your request within 45 days.
+Opt-Out Options
+If you don’t want us to collect and/or process your information any more please contact us at support@camscanner.com. Note that if you decide to opt out of data collection and processing this can affect some functions and you may not be able to use all features of Our Services to the fullest extent possible.
+How can You submit a personal information request?
+You can submit a personal information request via email at support@camscanner.com.
+Only you, or a person registered with the California Secretary of State that you authorize to act on your behalf, may make a verifiable request related to your personal information. For all requests, we will need to collect certain information from you in order to verify your identity.
+15. Additional Notice for EU/EEA Residents (How We Comply with GDPR)
+The General Data Protection Regulation (GDPR) regulates the processing of personal data about individuals in the European Union. We are committed to full GDPR compliance.
+What are your rights under the GDPR?
+You have many rights relating to your personal information. Additional information on your rights can be requested directly from the data protection regulator within your country. Your rights include:
+The right to object to processing. You have the right to object to certain types of processing, including processing for direct marketing.
+The right to be informed. You have the right to be provided with clear, transparent, and easily understandable information about how we use your information and your rights (such as the information provided in this policy).
+The right of access. You have the right to request access to your information and certain other information relevant to how your information is attained and used.
+The right to rectification. You are entitled to have your information corrected or amended if it is inaccurate or incomplete.
+The right to erasure. This right, also known as “the right to be forgotten,” allows you to request that your information be permanently deleted or removed if you feel that you no longer want us to keep and use it. There can be exceptions to this dependent upon the situation.
+The right to restrict processing. You have the right to block or suppress the further use of your information. When processing is restricted, we can still store your information, but may not use it further. We keep lists of people who have asked for further use of their information to be blocked to make sure the restriction is respected in future.
+The right to data portability. You have the right to obtain and reuse your personal information for your own purposes across different services. For example, if you decide to switch to a new provider, this enables you to move, copy or transfer your information easily between our information technology systems and theirs safely and securely, without affecting its usability.
+The right to lodge a complaint. You have the right to lodge a complaint about the way we handle or process your personal information with your national data protection regulator.
+The right to withdraw consent. If you have given your consent to anything we do with your personal information, you have the right to withdraw your consent at any time (although if you do so, it does not mean that anything we have done with your personal information with your consent up to that point is unlawful). This includes your right to withdraw consent to us to use your personal information for marketing purposes.
+The right to refuse automated decision-making. We do not make decisions based solely on automated processing that produce legal effects concerning you or similarly significantly affect you. For personalized advertising recommendations, we perform automated matching based on your browsing behavior and interest tags, but this process does not affect any of your legal rights or material interests. You can turn off personalized advertising on the relevant page in accordance with the applicable guidance.
+If you make a request regarding your rights, we have one month to respond to you. If you would like to exercise any of the above rights, you can contact us via email at support@camscanner.com.
+What information do we retain after account closure?
+After your account is closed, we may need to retain certain information for a period of time for legal and legitimate business purposes. For example, we may retain your personal data for tax and accounting purposes, such as your contact details (for example, your email address) and any invoices CamScanner has sent you (for example, purchase records). Where necessary, CamScanner may also retain records of our communications with you and related logs (for example, your account-closure log) for dispute resolution. In addition, we may retain records to prevent fraud and ensure security, for example in the event of abuse of our Services or violation of our terms.
+How do we comply with data transfer rules?
+When transferring data from the EEA, the United Kingdom, or Switzerland to non-EEA countries, we rely on one or more of the following legal mechanisms: Standard Contractual Clauses, and the European Commission's adequacy decisions about certain countries, as applicable.
+How to contact us?
+If you have any questions about this privacy policy or if you would like to exercise any of your rights, you may contact our Data Protection Officer via email at support@camscanner.com.
+16. Additional Notice for Brazilian Residents (How We Comply with LGPD)
+The Brazilian Privacy statute, Lei Geral de Proteção de Dados (LGPD), enhances privacy rights and consumer protection for individuals who reside in Brazil. We are committed to full LGPD compliance.
+Your Brazilian privacy rights
+You have the right to:
+obtain confirmation of the existence of processing activities on your personal information;
+access your personal information;
+have incomplete, inaccurate or outdated personal information rectified;
+obtain the anonymization, blocking or elimination of your unnecessary or excessive personal information including information that is not being processed in compliance with the LGPD;
+obtain information on the options to provide or deny your consent and the consequences thereof;
+obtain information about the third parties with whom we share your personal information;
+obtain, upon your express request, the portability of your personal information (except for anonymized information) to another service or product provider, provided that our commercial and industrial secrets are safeguarded;
+obtain the deletion of your personal information being processed if the processing was based upon your consent, unless one or more exceptions provided for in Article 16 of the LGPD apply;
+revoke your consent at any time;
+file a complaint related to your personal information with the Brazilian National Data Protection Authority (Autoridade Nacional de Proteção de Dados or “ANPD”);
+oppose a processing activity in cases where the processing is not carried out in compliance with the law;
+request clear and adequate information regarding the criteria and procedures used for an automated decision; and
+request the review of decisions made solely on the basis of the automated processing of your personal information, which affect your interests, if applicable.
+You will never be discriminated against, or otherwise suffer any sort of detriment, if you exercise your rights.
+How to file your request
+You can file your express request to exercise your rights free from any charge, at any time, by using the contact details provided in this Privacy Policy, or via your legal representative.
+Transfer of personal information outside of Brazil permitted by the law
+We are allowed to transfer your personal information outside of the Brazilian territory in the following cases:
+when the transfer is necessary for international legal cooperation between public intelligence, investigation and prosecution bodies, according to the legal means provided by the international law;
+when the transfer is necessary to protect your life or physical security or those of a third party;
+when the transfer is authorized by the Brazilian National Data Protection Authority (Autoridade Nacional de Proteção de Dados or “ANPD”);
+when the transfer results from a commitment undertaken in an international cooperation agreement;
+when the transfer is necessary for the execution of a public policy or legal attribution of public service;
+when the transfer is necessary for compliance with a legal or regulatory obligation, the carrying out of a contract or preliminary procedures related to a contract, or the regular exercise of rights in judicial, administrative or arbitration procedures.
+Click to view previous versions

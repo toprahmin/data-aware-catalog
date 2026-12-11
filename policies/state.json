@@ -1,0 +1,962 @@
+{
+ "ai.character.app": {
+  "status": "couldn't check",
+  "why": "https://character.ai/privacy: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "ai.perplexity.app.android": {
+  "status": "couldn't check",
+  "why": "https://www.perplexity.ai/hub/legal/privacy-notice: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "ai.x.grok": {
+  "checked": "2026-12-11",
+  "hash": "0a9991bb26e4df72",
+  "status": "first"
+ },
+ "ch.protonvpn.android": {
+  "checked": "2026-12-11",
+  "hash": "0a7ca6ee10e3b95c",
+  "status": "first"
+ },
+ "co.hinge.app": {
+  "checked": "2026-12-11",
+  "hash": "b8bfe59803fd2eab",
+  "status": "first"
+ },
+ "com.Slack": {
+  "checked": "2026-12-11",
+  "hash": "bf55de0b1f012602",
+  "status": "first"
+ },
+ "com.adobe.reader": {
+  "status": "couldn't check",
+  "why": "https://www.adobe.com/privacy/policy.html: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.airbnb.android": {
+  "checked": "2026-12-11",
+  "hash": "b126f4d672f67b79",
+  "status": "first"
+ },
+ "com.alibaba.aliexpresshd": {
+  "checked": "2026-12-11",
+  "hash": "c330a8727c8d5d12",
+  "status": "first"
+ },
+ "com.americanexpress.android.acctsvcs.us": {
+  "checked": "2026-12-11",
+  "hash": "f951e380695e1428",
+  "status": "first"
+ },
+ "com.android.chrome": {
+  "checked": "2026-12-11",
+  "hash": "7645a4806470f3b7",
+  "status": "first"
+ },
+ "com.anthropic.claude": {
+  "checked": "2026-12-11",
+  "hash": "6c8cc7085c28e52a",
+  "status": "first"
+ },
+ "com.azure.authenticator": {
+  "checked": "2026-12-11",
+  "hash": "fa6c2fb8f92c407c",
+  "status": "first"
+ },
+ "com.babbel.mobile.android.en": {
+  "checked": "2026-12-11",
+  "hash": "523a5715cc8d7b41",
+  "status": "first"
+ },
+ "com.bereal.ft": {
+  "checked": "2026-12-11",
+  "hash": "8ac73ba3896f69af",
+  "status": "first"
+ },
+ "com.bestbuy.android": {
+  "status": "couldn't check",
+  "why": "https://www.bestbuy.com/privacy: the site couldn't be reached (The read operation timed out)",
+  "failingSince": "2026-12-11"
+ },
+ "com.booking": {
+  "checked": "2026-12-11",
+  "hash": "2cb26ba379bfed81",
+  "status": "first"
+ },
+ "com.bumble.app": {
+  "checked": "2026-12-11",
+  "hash": "53a1212cd21692ff",
+  "status": "first"
+ },
+ "com.calm.android": {
+  "checked": "2026-12-11",
+  "hash": "abff5da9503e5644",
+  "status": "first"
+ },
+ "com.canva.editor": {
+  "checked": "2026-12-11",
+  "hash": "128618ab96b55b3f",
+  "status": "first"
+ },
+ "com.cbs.app": {
+  "checked": "2026-12-11",
+  "hash": "ef67cf9ac862589e",
+  "status": "first"
+ },
+ "com.chase.sig.android": {
+  "checked": "2026-12-11",
+  "hash": "532745e8e168c37b",
+  "status": "first"
+ },
+ "com.chickfila.cfaflagship": {
+  "status": "couldn't check",
+  "why": "https://www.chick-fil-a.com/legal/privacy/chick-fil-a-privacy-policy: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "com.clearchannel.iheartradio.controller": {
+  "checked": "2026-12-11",
+  "hash": "e2ede85f440e0822",
+  "status": "first"
+ },
+ "com.clue.android": {
+  "checked": "2026-12-11",
+  "hash": "b58760a30840f61f",
+  "status": "first"
+ },
+ "com.coinbase.android": {
+  "checked": "2026-12-11",
+  "hash": "fd68cc8cc73920b6",
+  "status": "first"
+ },
+ "com.contextlogic.wish": {
+  "status": "couldn't check",
+  "why": "https://www.wish.com/privacy_policy: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "com.costco.app.android": {
+  "status": "couldn't check",
+  "why": "https://www.costco.com/f/-/privacy-policy: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "com.creditkarma.mobile": {
+  "checked": "2026-12-11",
+  "hash": "ad642001cf96536f",
+  "status": "first"
+ },
+ "com.cvs.launchers.cvs": {
+  "status": "couldn't check",
+  "why": "https://www.cvs.com/retail/help/privacy_policy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.dd.doordash": {
+  "checked": "2026-12-11",
+  "hash": "0816462bd4190f78",
+  "status": "first"
+ },
+ "com.delta.mobile.android": {
+  "checked": "2026-12-11",
+  "hash": "c87bf5b9d35c349e",
+  "status": "first"
+ },
+ "com.discord": {
+  "checked": "2026-12-11",
+  "hash": "8f57868f0c892a2f",
+  "status": "first"
+ },
+ "com.disney.disneyplus": {
+  "checked": "2026-12-11",
+  "hash": "65aaa69b81467b21",
+  "status": "first"
+ },
+ "com.dominospizza": {
+  "checked": "2026-12-11",
+  "hash": "880baaec046b2a8a",
+  "status": "first"
+ },
+ "com.dreamgames.royalmatch": {
+  "checked": "2026-12-11",
+  "hash": "18d41c166f8ae65b",
+  "status": "first"
+ },
+ "com.dropbox.android": {
+  "checked": "2026-12-11",
+  "hash": "d701669a9bd1bdee",
+  "status": "first"
+ },
+ "com.duckduckgo.mobile.android": {
+  "checked": "2026-12-11",
+  "hash": "2c23f52874eb0d3d",
+  "status": "first"
+ },
+ "com.dunkinbrands.otgo": {
+  "checked": "2026-12-11",
+  "hash": "dd52094c56e69007",
+  "status": "first"
+ },
+ "com.duolingo": {
+  "status": "couldn't check",
+  "why": "https://www.duolingo.com/privacy: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "com.ebates": {
+  "checked": "2026-12-11",
+  "hash": "3559ac79411e6309",
+  "status": "first"
+ },
+ "com.ebay.mobile": {
+  "checked": "2026-12-11",
+  "hash": "f2d8b9c99ce9f988",
+  "status": "first"
+ },
+ "com.einnovation.temu": {
+  "checked": "2026-12-11",
+  "hash": "8905228eeaa21a62",
+  "status": "first"
+ },
+ "com.enflick.android.TextNow": {
+  "status": "couldn't check",
+  "why": "https://www.textnow.com/privacy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.espn.score_center": {
+  "checked": "2026-12-11",
+  "hash": "65aaa69b81467b21",
+  "status": "first"
+ },
+ "com.etsy.android": {
+  "status": "couldn't check",
+  "why": "https://www.etsy.com/legal/privacy/: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.evernote": {
+  "checked": "2026-12-11",
+  "hash": "85b85ac7739d31fe",
+  "status": "first"
+ },
+ "com.expedia.bookings": {
+  "status": "couldn't check",
+  "why": "https://www.expedia.com/p/info-other/privacy-policy.htm: the site blocks automated reading (HTTP 429)",
+  "failingSince": "2026-12-11"
+ },
+ "com.facebook.katana": {
+  "status": "couldn't check",
+  "why": "https://www.facebook.com/privacy/policy/: the page returned HTTP 400",
+  "failingSince": "2026-12-11"
+ },
+ "com.facebook.lite": {
+  "status": "couldn't check",
+  "why": "https://www.facebook.com/privacy/policy/: the page returned HTTP 400",
+  "failingSince": "2026-12-11"
+ },
+ "com.facebook.orca": {
+  "status": "couldn't check",
+  "why": "https://www.facebook.com/privacy/policy/: the page returned HTTP 400",
+  "failingSince": "2026-12-11"
+ },
+ "com.fetchrewards.fetchrewards.hop": {
+  "checked": "2026-12-11",
+  "hash": "86c890dd283f6e59",
+  "status": "first"
+ },
+ "com.fitbit.FitbitMobile": {
+  "checked": "2026-12-11",
+  "hash": "71d1590236963a85",
+  "status": "first"
+ },
+ "com.getsomeheadspace.android": {
+  "checked": "2026-12-11",
+  "hash": "9f498cc8ce175856",
+  "status": "first"
+ },
+ "com.goodrx": {
+  "status": "couldn't check",
+  "why": "https://www.goodrx.com/about/privacy-policy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.google.android.apps.authenticator2": {
+  "checked": "2026-12-11",
+  "hash": "71d1590236963a85",
+  "status": "first"
+ },
+ "com.google.android.apps.bard": {
+  "checked": "2026-12-11",
+  "hash": "c659c9488729c457",
+  "status": "first"
+ },
+ "com.google.android.apps.chromecast.app": {
+  "checked": "2026-12-11",
+  "hash": "7645a4806470f3b7",
+  "status": "first"
+ },
+ "com.google.android.apps.docs": {
+  "checked": "2026-12-11",
+  "hash": "71d1590236963a85",
+  "status": "first"
+ },
+ "com.google.android.apps.maps": {
+  "checked": "2026-12-11",
+  "hash": "7645a4806470f3b7",
+  "status": "first"
+ },
+ "com.google.android.apps.messaging": {
+  "checked": "2026-12-11",
+  "hash": "7645a4806470f3b7",
+  "status": "first"
+ },
+ "com.google.android.apps.photos": {
+  "checked": "2026-12-11",
+  "hash": "7645a4806470f3b7",
+  "status": "first"
+ },
+ "com.google.android.apps.tachyon": {
+  "checked": "2026-12-11",
+  "hash": "7645a4806470f3b7",
+  "status": "first"
+ },
+ "com.google.android.apps.translate": {
+  "checked": "2026-12-11",
+  "hash": "71d1590236963a85",
+  "status": "first"
+ },
+ "com.google.android.apps.walletnfcrel": {
+  "checked": "2026-12-11",
+  "hash": "71d1590236963a85",
+  "status": "first"
+ },
+ "com.google.android.apps.youtube.kids": {
+  "checked": "2026-12-11",
+  "hash": "3a5ffee3ab095ce9",
+  "status": "first"
+ },
+ "com.google.android.apps.youtube.music": {
+  "checked": "2026-12-11",
+  "hash": "7645a4806470f3b7",
+  "status": "first"
+ },
+ "com.google.android.calendar": {
+  "checked": "2026-12-11",
+  "hash": "7645a4806470f3b7",
+  "status": "first"
+ },
+ "com.google.android.gm": {
+  "checked": "2026-12-11",
+  "hash": "7645a4806470f3b7",
+  "status": "first"
+ },
+ "com.google.android.inputmethod.latin": {
+  "checked": "2026-12-11",
+  "hash": "7645a4806470f3b7",
+  "status": "first"
+ },
+ "com.google.android.youtube": {
+  "checked": "2026-12-11",
+  "hash": "7645a4806470f3b7",
+  "status": "first"
+ },
+ "com.grammarly.android.keyboard": {
+  "checked": "2026-12-11",
+  "hash": "4888388693043b60",
+  "status": "first"
+ },
+ "com.grindrapp.android": {
+  "checked": "2026-12-11",
+  "hash": "64049924c8a23d0c",
+  "status": "first"
+ },
+ "com.grubhub.android": {
+  "checked": "2026-12-11",
+  "hash": "3cbcec240808918e",
+  "status": "first"
+ },
+ "com.hilton.android.hhonors": {
+  "checked": "2026-12-11",
+  "hash": "5ff115e111c498a6",
+  "status": "first"
+ },
+ "com.hopper.mountainview.play": {
+  "checked": "2026-12-11",
+  "hash": "baa65bf0f74cc480",
+  "status": "first"
+ },
+ "com.hulu.plus": {
+  "checked": "2026-12-11",
+  "hash": "d8c84a24cb87dd9a",
+  "status": "first"
+ },
+ "com.ibotta.android": {
+  "status": "couldn't check",
+  "why": "https://legal.ibotta.com/policies?name=ibotta-privacy-policy: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "com.indeed.android.jobsearch": {
+  "checked": "2026-12-11",
+  "hash": "7b7cc000c7c20ce9",
+  "status": "first"
+ },
+ "com.infonow.bofa": {
+  "checked": "2026-12-11",
+  "hash": "5d002e2a6fbe169a",
+  "status": "first"
+ },
+ "com.innersloth.spacemafia": {
+  "checked": "2026-12-11",
+  "hash": "322ce96fbfd560d2",
+  "status": "first"
+ },
+ "com.instacart.client": {
+  "checked": "2026-12-11",
+  "hash": "6bad54b5994c69c5",
+  "status": "first"
+ },
+ "com.instagram.android": {
+  "status": "couldn't check",
+  "why": "https://www.facebook.com/privacy/policy/: the page returned HTTP 400",
+  "failingSince": "2026-12-11"
+ },
+ "com.instagram.barcelona": {
+  "status": "couldn't check",
+  "why": "https://www.facebook.com/privacy/policy/: the page returned HTTP 400",
+  "failingSince": "2026-12-11"
+ },
+ "com.intsig.camscanner": {
+  "checked": "2026-12-11",
+  "hash": "932f3a2e9cba9d49",
+  "status": "first"
+ },
+ "com.kalshi.mobile": {
+  "status": "couldn't check",
+  "why": "https://kalshi.com/docs/kalshi-privacy-policy.html: the site blocks automated reading (HTTP 429)",
+  "failingSince": "2026-12-11"
+ },
+ "com.kayak.android": {
+  "checked": "2026-12-11",
+  "hash": "cae9c652a1f15135",
+  "status": "first"
+ },
+ "com.kiloo.subwaysurf": {
+  "checked": "2026-12-11",
+  "hash": "d8dd6639ff2f8fc8",
+  "status": "first"
+ },
+ "com.king.candycrushsaga": {
+  "status": "couldn't check",
+  "why": "https://king.com/privacyPolicy: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "com.konylabs.capitalone": {
+  "checked": "2026-12-11",
+  "hash": "5b97556ce3448c43",
+  "status": "first"
+ },
+ "com.kroger.mobile": {
+  "checked": "2026-12-11",
+  "hash": "7a0bb38cb2c6c19b",
+  "status": "first"
+ },
+ "com.lemon.lvoverseas": {
+  "checked": "2026-12-11",
+  "hash": "c56c684f4bc8eec4",
+  "status": "first"
+ },
+ "com.life360.android.safetymapd": {
+  "status": "couldn't check",
+  "why": "https://legal.corp.life360.com/hc/en-us/articles/16038777217175-Life360-Privacy-Policy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.limebike": {
+  "status": "couldn't check",
+  "why": "https://www.li.me/legal/privacy-policy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.linkedin.android": {
+  "checked": "2026-12-11",
+  "hash": "9bc2ab4eea20a7a7",
+  "status": "first"
+ },
+ "com.lowes.android": {
+  "status": "couldn't check",
+  "why": "https://www.lowes.com/l/about/privacy-and-security-statement: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.marriott.mrt": {
+  "status": "couldn't check",
+  "why": "https://www.marriott.com/about/privacy.mi: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.mcdonalds.app": {
+  "status": "couldn't check",
+  "why": "https://www.mcdonalds.com/us/en-us/privacy.html: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.mercariapp.mercari": {
+  "checked": "2026-12-11",
+  "hash": "921d00f5bd08a1cc",
+  "status": "first"
+ },
+ "com.microblink.photomath": {
+  "checked": "2026-12-11",
+  "hash": "de3443cd45fdf249",
+  "status": "first"
+ },
+ "com.microsoft.emmx": {
+  "checked": "2026-12-11",
+  "hash": "fa6c2fb8f92c407c",
+  "status": "first"
+ },
+ "com.microsoft.office.excel": {
+  "checked": "2026-12-11",
+  "hash": "fa6c2fb8f92c407c",
+  "status": "first"
+ },
+ "com.microsoft.office.officehubrow": {
+  "checked": "2026-12-11",
+  "hash": "fa6c2fb8f92c407c",
+  "status": "first"
+ },
+ "com.microsoft.office.outlook": {
+  "checked": "2026-12-11",
+  "hash": "fa6c2fb8f92c407c",
+  "status": "first"
+ },
+ "com.microsoft.office.word": {
+  "checked": "2026-12-11",
+  "hash": "fa6c2fb8f92c407c",
+  "status": "first"
+ },
+ "com.microsoft.skydrive": {
+  "checked": "2026-12-11",
+  "hash": "fa6c2fb8f92c407c",
+  "status": "first"
+ },
+ "com.microsoft.teams": {
+  "checked": "2026-12-11",
+  "hash": "fa6c2fb8f92c407c",
+  "status": "first"
+ },
+ "com.mojang.minecraftpe": {
+  "checked": "2026-12-11",
+  "hash": "fa6c2fb8f92c407c",
+  "status": "first"
+ },
+ "com.myfitnesspal.android": {
+  "checked": "2026-12-11",
+  "hash": "84c3aa44431a2178",
+  "status": "first"
+ },
+ "com.myklarnamobile": {
+  "checked": "2026-12-11",
+  "hash": "d91c123054e0bd61",
+  "status": "first"
+ },
+ "com.naver.linewebtoon": {
+  "checked": "2026-12-11",
+  "hash": "d69b213abfd4db23",
+  "status": "first"
+ },
+ "com.netflix.mediaclient": {
+  "checked": "2026-12-11",
+  "hash": "729ea0cbd33d200d",
+  "status": "first"
+ },
+ "com.newleaf.app.android.victor": {
+  "checked": "2026-12-11",
+  "hash": "4058f0a7d7f00b69",
+  "status": "first"
+ },
+ "com.nextdoor": {
+  "status": "couldn't check",
+  "why": "https://help.nextdoor.com/s/article/Privacy-Policy-2026?language=en_US: the site couldn't be reached ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081))",
+  "failingSince": "2026-12-11"
+ },
+ "com.nianticlabs.pokemongo": {
+  "checked": "2026-12-11",
+  "hash": "58d8512e86c20850",
+  "status": "first"
+ },
+ "com.nordvpn.android": {
+  "status": "couldn't check",
+  "why": "https://my.nordaccount.com/legal/privacy-policy/: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "com.offerup": {
+  "checked": "2026-12-11",
+  "hash": "09779c1c91bbd458",
+  "status": "first"
+ },
+ "com.onedebit.chime": {
+  "status": "couldn't check",
+  "why": "https://www.chime.com/privacy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.onepeloton.callisto": {
+  "checked": "2026-12-11",
+  "hash": "98ffbd6aa908f92a",
+  "status": "first"
+ },
+ "com.openai.chatgpt": {
+  "checked": "2026-12-11",
+  "hash": "a32e168fde28d621",
+  "status": "first"
+ },
+ "com.opera.browser": {
+  "checked": "2026-12-11",
+  "hash": "8835601848132761",
+  "status": "first"
+ },
+ "com.overdrive.mobile.android.libby": {
+  "status": "couldn't check",
+  "why": "https://www.overdrive.com/policies/privacy-policy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.pandora.android": {
+  "checked": "2026-12-11",
+  "hash": "f3a7c4b86a155ef2",
+  "status": "first"
+ },
+ "com.paypal.android.p2pmobile": {
+  "status": "couldn't check",
+  "why": "https://www.paypal.com/us/legalhub/paypal/privacy-full: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.peacocktv.peacockandroid": {
+  "checked": "2026-12-11",
+  "hash": "8eb05e480d5cff78",
+  "status": "first"
+ },
+ "com.picsart.studio": {
+  "status": "couldn't check",
+  "why": "https://picsart.com/privacy-policy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.pinterest": {
+  "checked": "2026-12-11",
+  "hash": "0bf68faea5f95cca",
+  "status": "first"
+ },
+ "com.poshmark.app": {
+  "checked": "2026-12-11",
+  "hash": "574101f07d6ea17d",
+  "status": "first"
+ },
+ "com.quizlet.quizletandroid": {
+  "status": "couldn't check",
+  "why": "https://quizlet.com/privacy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.quora.android": {
+  "status": "couldn't check",
+  "why": "https://www.quora.com/about/privacy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.ringapp": {
+  "checked": "2026-12-11",
+  "hash": "6b6e9e5de4295fd2",
+  "status": "first"
+ },
+ "com.robinhood.android": {
+  "checked": "2026-12-11",
+  "hash": "60baaafd7ab620c9",
+  "status": "first"
+ },
+ "com.roblox.client": {
+  "status": "couldn't check",
+  "why": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.roku.web.trc": {
+  "status": "couldn't check",
+  "why": "https://docs.roku.com/published/userprivacypolicy/en/us: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "com.scopely.monopolygo": {
+  "checked": "2026-12-11",
+  "hash": "3744f5251781b166",
+  "status": "first"
+ },
+ "com.shazam.android": {
+  "checked": "2026-12-11",
+  "hash": "4e96115a078e8d51",
+  "status": "first"
+ },
+ "com.shopify.arrive": {
+  "checked": "2026-12-11",
+  "hash": "4f02042b367b817a",
+  "status": "first"
+ },
+ "com.snapchat.android": {
+  "checked": "2026-12-11",
+  "hash": "6c70918e35724b8d",
+  "status": "first"
+ },
+ "com.sofi.mobile": {
+  "checked": "2026-12-11",
+  "hash": "022514fbe51b6441",
+  "status": "first"
+ },
+ "com.soundcloud.android": {
+  "status": "couldn't check",
+  "why": "https://soundcloud.com/pages/privacy: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "com.spotify.music": {
+  "checked": "2026-12-11",
+  "hash": "2665e26d52b90d8b",
+  "status": "first"
+ },
+ "com.squareup.cash": {
+  "checked": "2026-12-11",
+  "hash": "e80dde4a6ec93113",
+  "status": "first"
+ },
+ "com.starbucks.mobilecard": {
+  "checked": "2026-12-11",
+  "hash": "66789e1bef783cb2",
+  "status": "first"
+ },
+ "com.storymatrix.drama": {
+  "checked": "2026-12-11",
+  "hash": "601a30dcde3c065d",
+  "status": "first"
+ },
+ "com.strava": {
+  "checked": "2026-12-11",
+  "hash": "bc441b73fe363a85",
+  "status": "first"
+ },
+ "com.supercell.clashofclans": {
+  "checked": "2026-12-11",
+  "hash": "03b2469e11a2c4d4",
+  "status": "first"
+ },
+ "com.tacobell.ordering": {
+  "status": "couldn't check",
+  "why": "https://privacy.tacobell.com/policies: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "com.target.ui": {
+  "checked": "2026-12-11",
+  "hash": "31f06148fe6207cc",
+  "status": "first"
+ },
+ "com.tencent.mm": {
+  "checked": "2026-12-11",
+  "hash": "66d755c83225de12",
+  "status": "first"
+ },
+ "com.thehomedepot": {
+  "checked": "2026-12-11",
+  "hash": "f81eb32bdbf861c3",
+  "status": "first"
+ },
+ "com.thetileapp.tile": {
+  "status": "couldn't check",
+  "why": "https://legal.corp.life360.com/hc/en-us/articles/16038777217175-Life360-Privacy-Policy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.tiktok.lite.go": {
+  "checked": "2026-12-11",
+  "hash": "fab47434a98220f7",
+  "status": "first"
+ },
+ "com.tinder": {
+  "checked": "2026-12-11",
+  "hash": "878d82404b483f76",
+  "status": "first"
+ },
+ "com.touchtype.swiftkey": {
+  "checked": "2026-12-11",
+  "hash": "fa6c2fb8f92c407c",
+  "status": "first"
+ },
+ "com.tripadvisor.tripadvisor": {
+  "status": "couldn't check",
+  "why": "https://tripadvisor.mediaroom.com/us-privacy-policy: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.tubitv": {
+  "checked": "2026-12-11",
+  "hash": "a32fd77fea531303",
+  "status": "first"
+ },
+ "com.tumblr": {
+  "checked": "2026-12-11",
+  "hash": "bef27a64e85d2944",
+  "status": "first"
+ },
+ "com.twitter.android": {
+  "checked": "2026-12-11",
+  "hash": "e185ced47660d47e",
+  "status": "first"
+ },
+ "com.ubercab": {
+  "checked": "2026-12-11",
+  "hash": "399a47cd71aff88c",
+  "status": "first"
+ },
+ "com.ubercab.eats": {
+  "checked": "2026-12-11",
+  "hash": "399a47cd71aff88c",
+  "status": "first"
+ },
+ "com.usablenet.mobile.walgreen": {
+  "checked": "2026-12-11",
+  "hash": "68dc775ea210cc45",
+  "status": "first"
+ },
+ "com.venmo": {
+  "checked": "2026-12-11",
+  "hash": "18c81f5e163afeff",
+  "status": "first"
+ },
+ "com.viber.voip": {
+  "checked": "2026-12-11",
+  "hash": "7e1438f1c8a83391",
+  "status": "first"
+ },
+ "com.walmart.android": {
+  "checked": "2026-12-11",
+  "hash": "5620e9fffc79c930",
+  "status": "first"
+ },
+ "com.waze": {
+  "checked": "2026-12-11",
+  "hash": "8fadb3972791dc17",
+  "status": "first"
+ },
+ "com.wbd.stream": {
+  "status": "couldn't check",
+  "why": "https://www.wbdprivacy.com/policycenter/b2c/en-us/: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "com.weather.Weather": {
+  "checked": "2026-12-11",
+  "hash": "fb32cdce666e9a59",
+  "status": "first"
+ },
+ "com.wf.wellsfargomobile": {
+  "checked": "2026-12-11",
+  "hash": "a296eaa948ca7d65",
+  "status": "first"
+ },
+ "com.whatnot_mobile": {
+  "checked": "2026-12-11",
+  "hash": "46663b8ea4caf8cb",
+  "status": "first"
+ },
+ "com.whatsapp": {
+  "status": "couldn't check",
+  "why": "https://www.whatsapp.com/legal/privacy-policy: the page returned HTTP 400",
+  "failingSince": "2026-12-11"
+ },
+ "com.whatsapp.w4b": {
+  "status": "couldn't check",
+  "why": "https://www.whatsapp.com/legal/privacy-policy: the page returned HTTP 400",
+  "failingSince": "2026-12-11"
+ },
+ "com.wsl.noom": {
+  "checked": "2026-12-11",
+  "hash": "bf35fc95f3a0c099",
+  "status": "first"
+ },
+ "com.yelp.android": {
+  "checked": "2026-12-11",
+  "hash": "513e7c3c8ef18e63",
+  "status": "first"
+ },
+ "com.zhiliaoapp.musically": {
+  "checked": "2026-12-11",
+  "hash": "fab47434a98220f7",
+  "status": "first"
+ },
+ "com.zillow.android.zillowmap": {
+  "status": "couldn't check",
+  "why": "https://www.zillow.com/corporate/zg-privacy-notice/: the site blocks automated reading (HTTP 403)",
+  "failingSince": "2026-12-11"
+ },
+ "com.zzkko": {
+  "status": "couldn't check",
+  "why": "https://us.shein.com/Consumer-Privacy-Notice-s-101.html: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "epic.mychart.android": {
+  "status": "couldn't check",
+  "why": "https://www.epic.com/about/privacypolicies#mobile-policy-patient: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "flipboard.app": {
+  "status": "couldn't check",
+  "why": "https://about.flipboard.com/privacy-policy/: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "fr.vinted": {
+  "status": "couldn't check",
+  "why": "https://www.vinted.com/privacy-policy: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "gbis.gbandroid": {
+  "checked": "2026-12-11",
+  "hash": "b3f7f1f4cdeaf3b7",
+  "status": "first"
+ },
+ "jp.gocro.smartnews.android": {
+  "checked": "2026-12-11",
+  "hash": "a1cd686d36831921",
+  "status": "first"
+ },
+ "jp.naver.line.android": {
+  "checked": "2026-12-11",
+  "hash": "30cf0d126c883c80",
+  "status": "first"
+ },
+ "me.lyft.android": {
+  "checked": "2026-12-11",
+  "hash": "dc27d414b2fbd164",
+  "status": "first"
+ },
+ "notion.id": {
+  "checked": "2026-12-11",
+  "hash": "1ac04f51ae40bcbe",
+  "status": "first"
+ },
+ "org.iggymedia.periodtracker": {
+  "checked": "2026-12-11",
+  "hash": "733b954edabe87c8",
+  "status": "first"
+ },
+ "org.mozilla.firefox": {
+  "checked": "2026-12-11",
+  "hash": "6c40b3a63d075086",
+  "status": "first"
+ },
+ "org.telegram.messenger": {
+  "checked": "2026-12-11",
+  "hash": "78b2273dda65376d",
+  "status": "first"
+ },
+ "org.thoughtcrime.securesms": {
+  "checked": "2026-12-11",
+  "hash": "b7966a73bb20d7fa",
+  "status": "first"
+ },
+ "tv.pluto.android": {
+  "checked": "2026-12-11",
+  "hash": "ef67cf9ac862589e",
+  "status": "first"
+ },
+ "tv.twitch.android.app": {
+  "status": "couldn't check",
+  "why": "https://legal.twitch.com/legal/privacy-notice/: the page needs a browser to show its text",
+  "failingSince": "2026-12-11"
+ },
+ "us.zoom.videomeetings": {
+  "checked": "2026-12-11",
+  "hash": "9183e4d9a64875e0",
+  "status": "first"
+ },
+ "xyz.blueskyweb.app": {
+  "checked": "2026-12-11",
+  "hash": "6260ec969d337ca6",
+  "status": "first"
+ }
+}
