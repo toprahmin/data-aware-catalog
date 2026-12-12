@@ -2,6 +2,36 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "databreaches:582b6f1e0744",
+   "code": "582b6",
+   "date": "2026-12-11",
+   "title": "Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far",
+   "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/",
+   "source": "DataBreaches.net",
+   "kind": "breach",
+   "summary": "DataBreaches.net reports: Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.delta.mobile.android"
+   ],
+   "excerpt": "On November 18, Delta Air Lines was hit by a data breach by the group known as Inception. Delta did not issue any detailed statement about the incident at the time, but told the Atlanta Journal-Constitution that it was aware of the attack and the lawsuits, that the incident affected limited customer data across a..."
+  },
+  {
+   "id": "bleeping:f905860283a3",
+   "code": "f9058",
+   "date": "2026-12-11",
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "source": "BleepingComputer",
+   "kind": "breach",
+   "summary": "BleepingComputer reports: Hackers reportedly breach US Cyber Command, target Pentagon. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.target.ui"
+   ],
+   "excerpt": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]"
+  },
+  {
    "id": "ca-ag:d6ef5c5e22a8",
    "code": "d6ef5",
    "date": "2026-12-09",
