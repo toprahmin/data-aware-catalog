@@ -26,6 +26,10 @@ class Matching(unittest.TestCase):
         self.assertEqual(match("Critical Microsoft IIS flaw now widely exploited in attacks"), [])
         self.assertEqual(match("Settlement over hazardous waste; Amazon was not involved"), [])
         self.assertEqual(match("Bonta pushes back on cuts to SNAP food benefits"), [])
+        self.assertEqual(match("Hackers reportedly breach US Cyber Command, target Pentagon"), [])
+        self.assertEqual(match("Breach lets attacker link in-game character names to real identities"), [])
+        self.assertEqual(match("Target customers' card data exposed"), ["com.target.ui"])
+        self.assertEqual(match("Character.AI chats exposed in leak"), ["ai.character.app"])
 
     def test_app_named_in_story_still_matches(self):
         self.assertEqual(match("Italy fines Meta 805 million over Facebook reading phone galleries"), ["com.facebook.katana"])

@@ -11,9 +11,7 @@
    "kind": "breach",
    "summary": "DataBreaches.net reports: EVE Online data breach exposes players’ real-world identities. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
    "regions": [],
-   "apps": [
-    "ai.character.app"
-   ],
+   "apps": [],
    "excerpt": "Lawrence Abrams reports: Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. […] The exposed information includes players’ email addresses, account usernames, character names, full names, and dates of birth. While passwords and payment..."
   },
   {

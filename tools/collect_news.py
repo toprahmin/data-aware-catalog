@@ -64,7 +64,7 @@ GENERIC_NAMES = {
     "venmo pay", "weather", "news", "gmail", "phone", "contacts", "camera", "clock", "calendar",
     "wallet", "keep", "home", "life", "duo", "meet", "chrome", "edge", "outlook", "threads", "x",
     "wish", "hinge", "weather", "among", "block", "chick", "fetch", "king", "line", "match", "ring",
-    "shop", "snap", "tile", "lime", "opera", "clue", "flo", "pluto", "libby", "zoom", "discord", "telegram", "temu", "shein", "uber", "lyft",
+    "shop", "snap", "target", "character", "tile", "lime", "opera", "clue", "flo", "pluto", "libby", "zoom", "discord", "telegram", "temu", "shein", "uber", "lyft",
 }
 # Generic names above that are still distinctive enough in a security headline.
 DISTINCT_ANYWAY = {"discord", "telegram", "temu", "shein", "uber", "lyft", "zoom", "hinge", "gmail", "outlook", "chrome", "venmo"}
@@ -73,6 +73,7 @@ EXTRA_ALIASES = {
     "com.instagram.barcelona": ["threads app", "meta threads", "instagram threads"],
     "com.opera.browser": ["opera browser", "opera gx", "opera software"],
     "com.ringapp": ["ring doorbell", "ring doorbells", "ring camera", "ring cameras", "amazon ring", "ring app"],
+    "com.target.ui": ["target stores", "target store", "target app", "target circle", "target customers"],
     "com.thetileapp.tile": ["tile tracker", "tile trackers", "tile bluetooth", "life360 tile"],
     "jp.naver.line.android": ["line messenger", "line app", "line yahoo", "ly corporation", "naver line"],
 }
