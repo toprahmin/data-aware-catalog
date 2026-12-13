@@ -326,10 +326,10 @@
    "summary": "BleepingComputer reports: Hackers reportedly breach US Cyber Command, target Pentagon. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-   "regions": [],
-   "apps": [
-    "com.target.ui"
-   ]
+   "regions": [
+    "US"
+   ],
+   "apps": []
   }
  ]
 }
