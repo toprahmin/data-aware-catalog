@@ -10,6 +10,21 @@ This repository holds only public information about apps: grades, reasons, quote
 
 `app-version.json` holds the build number of the newest Data Aware app, published at `releases/latest/download/data-aware.apk`. The app's own build workflow rewrites it right after uploading a new APK, so don't edit it by hand. The app downloads it with `catalog.json`, the same way and as often, and shows an "Update available" notice when the number is higher than its own. Every phone gets the same file and sends nothing, so nobody can tell which version anyone runs.
 
+## Tracker list
+
+`trackers.json` is the list of advertising and analytics servers that the app's activity monitor labels as tracking. The app downloads it with `catalog.json`, the same way and as often, and matches the server names it saw on the phone itself, so nothing about anyone's activity leaves the phone.
+
+`python3 tools/update_trackers.py` builds it from two files:
+
+| File | What it is |
+| --- | --- |
+| `trackers/own.json` | Data Aware's own list, edited by hand. Its `companies` win over εxodus for the same domains and carry `owners` (package name prefixes of the company's own apps, so Instagram talking to Meta isn't counted). `neverCount` lists domains that must never count, such as shared hosting. `skipExodus` lists εxodus trackers to leave out, by id, with why. |
+| `trackers/exodus.json` | A snapshot of the [εxodus Privacy](https://reports.exodus-privacy.eu.org/trackers/) tracker list, which is built for Android apps. Only network signatures that are plain domain names are used. |
+
+The **Refresh tracker list** GitHub Action runs every Sunday. It downloads the εxodus list, rebuilds `trackers.json`, and opens a "Tracker list update" pull request that lists the domains added and removed. Phones get the new list only after that pull request is merged. It refuses to write a list that shrinks by more than a quarter, so a broken download can't wipe it. It's a plain Python script: no AI or paid service.
+
+**License.** The εxodus list is under the [Open Database License (ODbL 1.0)](https://opendatacommons.org/licenses/odbl/1-0/), so `trackers.json` and the files in `trackers/` are under ODbL 1.0 too, with attribution to εxodus Privacy, and the app credits it where tracker labels are shown. Lists left out on purpose: DuckDuckGo Tracker Radar and its app tracker blocklist, Disconnect, and Ghostery TrackerDB are non-commercial only (CC BY-NC-SA 4.0); AdGuard's companies database is built from TrackerDB material; EasyPrivacy is written for web browsers (mostly page paths, not Android servers) and its share-alike license (GPLv3 or CC BY-SA 3.0) can't be combined with ODbL in one file.
+
 ## Record format
 
 ```json

@@ -1,0 +1,62 @@
+name: Refresh tracker list
+
+# Free: GitHub Actions minutes are free for public repositories. No AI or paid service.
+# Downloads the public εxodus Privacy tracker list, merges it with trackers/own.json into
+# trackers.json, and opens a "Tracker list update" pull request for review. Nothing reaches
+# phones until that pull request is merged. Nothing about Data Aware's users is involved.
+on:
+  schedule:
+    - cron: "23 8 * * 0"   # every Sunday, 08:23 UTC
+  workflow_dispatch:
+  # A dry run when the merge script changes, to check it against the live list.
+  pull_request:
+    paths: ["tools/update_trackers.py", "trackers/own.json", ".github/workflows/trackers.yml"]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: trackers-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test the merge
+        run: python3 tools/test_update_trackers.py
+      - name: Download the εxodus list and rebuild trackers.json
+        run: |
+          python3 tools/update_trackers.py --fetch --summary /tmp/summary.md
+          cat /tmp/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Open or update the review pull request
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: trackers/weekly
+        run: |
+          git add trackers.json trackers/exodus.json
+          if git diff --cached --quiet; then
+            echo "The tracker list hasn't changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh tracker list" -q
+          # The bot owns this branch: each week replaces last week's unmerged update.
+          git push -f origin "HEAD:refs/heads/$BRANCH"
+          existing=$(gh pr list --state open --head "$BRANCH" --json number --jq '.[0].number' || true)
+          if [ -n "$existing" ]; then
+            gh pr edit "$existing" --body-file /tmp/summary.md
+            gh pr comment "$existing" --body "This week's list replaced the earlier one on this branch."
+          elif ! gh pr create --base "$GITHUB_REF_NAME" --head "$BRANCH" --title "Tracker list update" --body-file /tmp/summary.md; then
+            # Needs Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
+            # Without it, open an issue linking to the branch instead.
+            url="https://github.com/$GITHUB_REPOSITORY/compare/$GITHUB_REF_NAME...$BRANCH?expand=1"
+            printf 'GitHub Actions may not open pull requests in this repository yet, so the update is on the `%s` branch. [Open the pull request](%s), or allow it under Settings, Actions, General, "Allow GitHub Actions to create and approve pull requests".\n\n%s' "$BRANCH" "$url" "$(cat /tmp/summary.md)" > /tmp/issue.md
+            gh label create tracker-review --color 5319E7 --force >/dev/null 2>&1 || true
+            gh issue create --title "Tracker list update to review" --label tracker-review --body-file /tmp/issue.md
+          fi
