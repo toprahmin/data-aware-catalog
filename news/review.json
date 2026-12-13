@@ -17,21 +17,6 @@
    "excerpt": "Lawrence Abrams reports: Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. […] The exposed information includes players’ email addresses, account usernames, character names, full names, and dates of birth. While passwords and payment..."
   },
   {
-   "id": "databreaches:582b6f1e0744",
-   "code": "582b6",
-   "date": "2026-12-11",
-   "title": "Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far",
-   "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/",
-   "source": "DataBreaches.net",
-   "kind": "breach",
-   "summary": "DataBreaches.net reports: Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
-   "regions": [],
-   "apps": [
-    "com.delta.mobile.android"
-   ],
-   "excerpt": "On November 18, Delta Air Lines was hit by a data breach by the group known as Inception. Delta did not issue any detailed statement about the incident at the time, but told the Atlanta Journal-Constitution that it was aware of the attack and the lawsuits, that the incident affected limited customer data across a..."
-  },
-  {
    "id": "bleeping:f905860283a3",
    "code": "f9058",
    "date": "2026-12-11",

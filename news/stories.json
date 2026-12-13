@@ -302,6 +302,20 @@
     "US-CA"
    ],
    "apps": []
+  },
+  {
+   "id": "2026-12-delta-airlines-data-breach-examining-the-data",
+   "code": "582b6",
+   "date": "2026-12-11",
+   "kind": "breach",
+   "title": "Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far",
+   "summary": "DataBreaches.net reports: Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/",
+   "regions": [],
+   "apps": [
+    "com.delta.mobile.android"
+   ]
   }
  ]
 }
