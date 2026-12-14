@@ -78,6 +78,30 @@
    "name": "TechCrunch",
    "url": "https://techcrunch.com/category/security/feed/",
    "kind": "security"
+  },
+  {
+   "id": "krebs",
+   "name": "Krebs on Security",
+   "url": "https://krebsonsecurity.com/feed/",
+   "kind": "security"
+  },
+  {
+   "id": "securityweek",
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/feed/",
+   "kind": "security"
+  },
+  {
+   "id": "cyberscoop",
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/feed/",
+   "kind": "security"
+  },
+  {
+   "id": "themarkup",
+   "name": "The Markup",
+   "url": "https://themarkup.org/feeds/rss.xml",
+   "kind": "security"
   }
  ]
 }
