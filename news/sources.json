@@ -78,6 +78,68 @@
    "name": "TechCrunch",
    "url": "https://techcrunch.com/category/security/feed/",
    "kind": "security"
+  },
+  {
+   "id": "eff",
+   "name": "Electronic Frontier Foundation",
+   "url": "https://www.eff.org/rss/updates.xml",
+   "kind": "law",
+   "region": "US",
+   "filter": true
+  },
+  {
+   "id": "krebs",
+   "name": "Krebs on Security",
+   "url": "https://krebsonsecurity.com/feed/",
+   "kind": "security"
+  },
+  {
+   "id": "hackernews",
+   "name": "The Hacker News",
+   "url": "https://feeds.feedburner.com/TheHackersNews",
+   "kind": "security"
+  },
+  {
+   "id": "securityweek",
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/feed/",
+   "kind": "security"
+  },
+  {
+   "id": "darkreading",
+   "name": "Dark Reading",
+   "url": "https://www.darkreading.com/rss.xml",
+   "kind": "security"
+  },
+  {
+   "id": "helpnetsecurity",
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/feed/",
+   "kind": "security"
+  },
+  {
+   "id": "cyberscoop",
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/feed/",
+   "kind": "security"
+  },
+  {
+   "id": "hipaajournal",
+   "name": "The HIPAA Journal",
+   "url": "https://www.hipaajournal.com/feed/",
+   "kind": "security"
+  },
+  {
+   "id": "404media",
+   "name": "404 Media",
+   "url": "https://www.404media.co/rss/",
+   "kind": "security"
+  },
+  {
+   "id": "themarkup",
+   "name": "The Markup",
+   "url": "https://themarkup.org/feeds/rss.xml",
+   "kind": "security"
   }
  ]
 }
