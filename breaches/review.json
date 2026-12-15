@@ -51,6 +51,15 @@
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
   }
  ],
+ "com.google.android.apps.authenticator2": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
  "com.google.android.apps.bard": [
   {
    "id": "ca:google:06/29/2017",
@@ -145,6 +154,15 @@
   }
  ],
  "com.google.android.apps.walletnfcrel": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.apps.youtube.kids": [
   {
    "id": "ca:google:06/29/2017",
    "date": "2016-08",
@@ -260,6 +278,24 @@
    "title": "Google Inc.",
    "source": "California Attorney General",
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.roku.web.trc": [
+  {
+   "id": "ca:roku:03/08/2024",
+   "date": "2023-12",
+   "title": "Roku, Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Roku%2C%20Inc."
+  }
+ ],
+ "com.target.ui": [
+  {
+   "id": "ca:target:12/20/2013",
+   "date": "2013-11",
+   "title": "Target Corporation",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Target%20Corporation"
   }
  ],
  "com.tripadvisor.tripadvisor": [

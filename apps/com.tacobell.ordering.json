@@ -64,7 +64,7 @@
  ],
  "breaches": {
   "list": [],
-  "checked": "2026-12-10",
+  "checked": "2026-12-15",
   "ignored": [
    {
     "id": "ca:yum brands:04/13/2023",

@@ -2559,7 +2559,7 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising. Collects search history, installed apps (for advertising), email and user IDs.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -3345,7 +3345,7 @@
     }
    ],
    "dataSafety": "Shares device IDs for advertising, and your name, email, IDs and phone for fraud prevention. Collects audio, political or religious beliefs and sexual orientation, among others.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": [
     {
      "title": "Facebook Marketplace",
@@ -4075,7 +4075,7 @@
     }
    ],
    "dataSafety": "Shares no data with other companies. Collects account info, device IDs and app activity, and optionally photos (QR codes) and contacts. No advertising purposes listed.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5040,7 +5040,7 @@
     }
    ],
    "dataSafety": "Shares photos for fraud prevention. Collects photos, device IDs, search history and app activity. No advertising purposes listed.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -5921,7 +5921,7 @@
     }
    ],
    "dataSafety": "Shares device IDs and email address for advertising. Collects name, address, phone, payment info and app activity.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -6042,7 +6042,7 @@
     }
    ],
    "dataSafety": "Shares app interactions for advertising. Collects device IDs and app activity for advertising, plus optional photos and in-app messages.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -7016,7 +7016,7 @@
     }
    ],
    "dataSafety": "Shares approximate location and some content for app functionality, not advertising. Collects precise location optionally, for security checks.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -7154,7 +7154,7 @@
     }
    ],
    "dataSafety": "Shares approximate location and device IDs for analytics and advertising. Collects files, photos, app activity and purchase history.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -7492,7 +7492,7 @@
     }
    ],
    "dataSafety": "Shares approximate location and device IDs for analytics and advertising. Collects files, photos, voice recordings, app activity and purchase history.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -9303,7 +9303,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects approximate location and name, both optional.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -9584,7 +9584,7 @@
     }
    ],
    "dataSafety": "Shares device IDs for analytics and advertising. Collects user IDs, search history and app activity.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -10654,7 +10654,7 @@
     }
    ],
    "dataSafety": "Shares name, email, address, phone, purchase history and app activity for advertising. Collects payment info and search history.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -11233,7 +11233,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label, though the policy describes sharing with ad partners. Collects web browsing, purchases, search history and app activity for advertising, plus optional contacts, photos and messages.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -12032,7 +12032,7 @@
     }
    ],
    "dataSafety": "Shares device IDs, user IDs and approximate location for advertising. Collects in-app messages, payment info and purchase history.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -12457,7 +12457,7 @@
     }
    ],
    "dataSafety": "Shares voice recordings for app features. Collects name, address, phone, payment info, photos, videos and app activity. No advertising purposes listed on the label.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -12584,7 +12584,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects device IDs and app activity, some for advertising, plus optional contacts and payment info.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
@@ -12963,7 +12963,7 @@
     }
    ],
    "dataSafety": "Shares nothing with other companies, per the label. Collects app activity, search history, approximate location and device IDs, some listed for advertising.",
-   "breachesChecked": false,
+   "breachesChecked": true,
    "breaches": []
   },
   {
