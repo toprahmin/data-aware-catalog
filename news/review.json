@@ -2,6 +2,66 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "securityweek:fa5dc94dd95b",
+   "code": "fa5dc",
+   "date": "2026-12-15",
+   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+   "source": "SecurityWeek",
+   "kind": "security",
+   "summary": "SecurityWeek reports: Vulnerability Exploited in Chrome Among 347 Fixed by Apple. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.shazam.android"
+   ],
+   "excerpt": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek ."
+  },
+  {
+   "id": "noyb:911e4f27c008",
+   "code": "911e4",
+   "date": "2026-12-15",
+   "title": "noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon",
+   "url": "https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon",
+   "source": "noyb",
+   "kind": "enforcement",
+   "summary": "noyb announced: noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon. Open the full story for the details and who it applies to.",
+   "regions": [
+    "EU"
+   ],
+   "apps": [],
+   "excerpt": "Data Subject Rights Almost 8 years ago (!), noyb filed a relatively simple complaint against Amazon, because it failed to fully answer a user’s access request (Article 15 GDPR). What followed was absurd: Instead of deciding the case, the Luxembourg Data Protection Authority (DPA) repeatedly violated the users’ procedural rights – and ultimately refused to take any action against Amazon. The Austri"
+  },
+  {
+   "id": "edpb:7a0eeac501bf",
+   "code": "7a0ee",
+   "date": "2026-12-15",
+   "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+   "url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+   "source": "European Data Protection Board",
+   "kind": "enforcement",
+   "summary": "European Data Protection Board announced: Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request. Open the full story for the details and who it applies to.",
+   "regions": [
+    "EU"
+   ],
+   "apps": [],
+   "excerpt": "Background information Date of final decision: 20/10/2026 National case Controller: Natural person Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subject), Article 13 (Information to be provided where perso"
+  },
+  {
+   "id": "calprivacy:fdfef0dcbae0",
+   "code": "fdfef",
+   "date": "2026-12-15",
+   "title": "CalPrivacy Continues Trend of Strong Enforcement Against Data Brokers",
+   "url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/",
+   "source": "California Privacy Protection Agency",
+   "kind": "enforcement",
+   "summary": "California Privacy Protection Agency announced: CalPrivacy Continues Trend of Strong Enforcement Against Data Brokers. Open the full story for the details and who it applies to.",
+   "regions": [
+    "US-CA"
+   ],
+   "apps": [],
+   "excerpt": "The California Privacy Protection Agency (CalPrivacy) Board has issued two decisions against data brokers that failed to register on time. One orders New York based data broker AmeriList, Inc. to exit the California market. The second decision requires California based data broker The Data Guru Group LLC, doing business as Spectrum Mailing Lists, to pay a fine, register, and begin processing the r"
+  },
+  {
    "id": "databreaches:c3713fe3655f",
    "code": "c3713",
    "date": "2026-12-13",
@@ -45,6 +105,21 @@
     "com.snapchat.android"
    ],
    "excerpt": "December 10, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov OAKLAND — California Attorney General Rob Bonta today co-led multistate coalitions in submitting two comment letters opposing the Trump Administration’s latest efforts to restrict access to the Supplemental Nutrition Assistance Program (SNAP). The two proposed rules, issued by the U.S. Department of Agriculture (USDA), would elimi"
+  },
+  {
+   "id": "calprivacy:63785a9b4b00",
+   "code": "63785",
+   "date": "2026-12-01",
+   "title": "The Data Guru Group LLC, d/b/a Spectrum Mailing Lists",
+   "url": "https://privacy.ca.gov/2026/12/the-data-guru-group-llc-dba-spectrum-mailing-lists/",
+   "source": "California Privacy Protection Agency",
+   "kind": "new-law",
+   "summary": "California Privacy Protection Agency announced: The Data Guru Group LLC, d/b/a Spectrum Mailing Lists. Open the full story for the details and who it applies to.",
+   "regions": [
+    "US-CA"
+   ],
+   "apps": [],
+   "excerpt": "December 1, 2026 – Delete Act Decision Press release"
   }
  ]
 }
