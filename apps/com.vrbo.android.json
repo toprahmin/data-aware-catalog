@@ -1,0 +1,71 @@
+{
+ "packageName": "com.vrbo.android",
+ "name": "Vrbo",
+ "developer": "Vrbo (Expedia Group)",
+ "group": "Maps and travel",
+ "color": "#1C4695",
+ "domain": "vrbo.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Vrbo Privacy Statement (last updated 11-03-2026)",
+   "url": "https://www.vrbo.com/legal/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.vrbo.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects name, email, messages, emails, purchases and app activity for advertising, plus optional photos, calendar, location and browsing history.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Discloses personal data to targeted advertising partners, which it says may be considered sharing under California law. The label says nothing is shared.",
+   "optOut": "Vrbo Help Center > Privacy > Privacy Request Form > opt out of sharing."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Delivers targeted advertising based on your profile and identifiers, and lets ad platforms build lookalike audiences. The label lists your name, email and emails as used for advertising.",
+   "optOut": "Vrbo Privacy Request Form; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects exact, real-time location with your consent. The label lists location as optional and not shared.",
+   "optOut": "Phone: Settings > Apps > Vrbo > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Collects your emails and in-app messages, and optional photos, videos and calendar events, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Uses sensitive data such as health or accessibility needs only for the purpose it was collected."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data based on your relationship, legal duties and other criteria. No fixed periods.",
+   "optOut": "Vrbo Privacy Request Form > Delete my data."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Uses AI and machine learning for pricing, fraud, chatbots and recommendations, but doesn't say whether your data trains models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Expedia Group privacy rights",
+    "url": "https://legal.expediagroup.com/privacy/privacy-rights"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

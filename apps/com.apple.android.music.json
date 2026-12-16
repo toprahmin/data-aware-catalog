@@ -1,0 +1,89 @@
+{
+ "packageName": "com.apple.android.music",
+ "name": "Apple Music",
+ "developer": "Apple",
+ "group": "Entertainment",
+ "color": "#FA243C",
+ "domain": "apple.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Apple Privacy Policy (updated July 30, 2025)",
+   "url": "https://www.apple.com/legal/privacy/en-ww/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.apple.android.music&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects name, contact details, payment info, purchases, approximate location, device IDs and listening activity, with purchases and device IDs used for Apple's own advertising.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Apple says it does not sell your personal data."
+  },
+  "ads": {
+   "level": 1,
+   "reason": "Apple Music shows no outside ads. Apple uses your purchases and IDs to advertise its own services, which you can turn off.",
+   "optOut": "Apple Account settings > Privacy > Apple Advertising > turn off Personalized Ads."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Collects approximate location only, per the label."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Stores your library and playlists, and optional photos, per the label."
+  },
+  "sens": {
+   "level": 0,
+   "reason": "Says it doesn't use or disclose sensitive data in ways that would need your permission."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data only as long as necessary for its purposes. No fixed periods.",
+   "optOut": "privacy.apple.com > Request to delete your data."
+  },
+  "ai": {
+   "level": 0,
+   "reason": "Says your private personal data isn't used to train its foundational AI models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Apple Data and Privacy",
+    "url": "https://privacy.apple.com/"
+   },
+   {
+    "label": "Apple privacy contact",
+    "url": "https://www.apple.com/legal/privacy/contact/"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16",
+  "ignored": [
+   {
+    "id": "ca:apple american group llc and apple american group ii:08/18/2026",
+    "why": "A different company with a similar name"
+   },
+   {
+    "id": "ca:apple valley unified school district:06/12/2020",
+    "why": "A different company with a similar name"
+   },
+   {
+    "id": "ca:apple america:03/16/2015",
+    "why": "A different company with a similar name"
+   },
+   {
+    "id": "wa:25121",
+    "why": "A different company with a similar name"
+   }
+  ]
+ }
+}

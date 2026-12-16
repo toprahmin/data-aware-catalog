@@ -1,0 +1,78 @@
+{
+ "packageName": "com.google.android.apps.magazines",
+ "name": "Google News",
+ "developer": "Google LLC",
+ "group": "News",
+ "color": "#4285F4",
+ "domain": "google.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Google Privacy Policy (effective November 30, 2026)",
+   "url": "https://policies.google.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.magazines&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects device IDs (used for advertising), name, email, browsing history, app activity, approximate location and messages, plus optional precise location and contacts.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Google says it does not sell your personal information and does not share it as California law defines it.",
+   "quote": "Google does not sell your personal information."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Personalized ads draw on your activity across Google services, and the label lists device IDs as used for advertising.",
+   "optOut": "myadcenter.google.com > Personalized ads > Off."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects approximate location, and precise location if you allow it, for local news. Google says it doesn't share it with other companies.",
+   "optOut": "Phone: Settings > Apps > Google News > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Stores the topics and sources you follow, and optional contacts, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Doesn't use sensitive categories like health or religion for ads.",
+   "quote": "We don’t show you personalized ads based on sensitive categories, such as race, religion, sexual orientation, or health."
+  },
+  "ret": {
+   "level": 0,
+   "reason": "You can delete activity yourself at any time, set it to auto-delete, or delete your whole account.",
+   "optOut": "myactivity.google.com > Web & App Activity > Auto-delete, or Delete activity."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your reading history trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "My Ad Center",
+    "url": "https://myadcenter.google.com/"
+   },
+   {
+    "label": "Activity controls",
+    "url": "https://myactivity.google.com/activitycontrols"
+   },
+   {
+    "label": "Delete your Google data",
+    "url": "https://myaccount.google.com/delete-services-or-account"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

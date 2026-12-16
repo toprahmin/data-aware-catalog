@@ -1,0 +1,70 @@
+{
+ "packageName": "com.chipotle.ordering",
+ "name": "Chipotle",
+ "developer": "Chipotle Mexican Grill",
+ "group": "Shopping",
+ "color": "#A81612",
+ "domain": "chipotle.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Chipotle Privacy Policy (last updated April 8, 2026)",
+   "url": "https://www.chipotle.com/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.chipotle.ordering&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares purchases, user IDs, address and app activity for app features and personalization. Collects device IDs and app activity, plus optional name, contact details, payment info and purchases.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it sold or shared commercial information under California law, with ad companies and data brokers among recipients. Honors Global Privacy Control.",
+   "optOut": "Turn on Global Privacy Control, or use chipotle.com/datarequest or call 833-506-0473."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses Facebook Custom Audiences, Google, Bing and other ad tech to target ads.",
+   "optOut": "chipotle.com > Your Privacy Choices > Reject All; optout.aboutads.info; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says the app collects precise location with permission, but the label lists no location data."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects precise location, which it counts as sensitive, and optional nutrition and accessibility preferences."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as necessary for its purposes. No fixed periods.",
+   "optOut": "chipotle.com/datarequest."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Runs an AI chatbot, Pepper, but doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Chipotle data request",
+    "url": "https://www.chipotle.com/datarequest"
+   }
+  ],
+  "email": [
+   "privacy@chipotle.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

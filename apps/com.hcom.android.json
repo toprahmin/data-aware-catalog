@@ -1,0 +1,71 @@
+{
+ "packageName": "com.hcom.android",
+ "name": "Hotels.com",
+ "developer": "Hotels.com (Expedia Group)",
+ "group": "Maps and travel",
+ "color": "#D32F2F",
+ "domain": "hotels.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Hotels.com Privacy Statement (last updated 11/03/2026)",
+   "url": "https://www.hotels.com/lp/b/privacy?pos=HCOM_US&locale=en_US&siteid=300000001"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.hcom.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares emails, device IDs and search history for advertising. Collects name, contact details, emails, purchases, payment info, installed apps and app activity, plus optional photos, calendar, location and browsing history, much of it for advertising.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Discloses data to marketing partners for targeted advertising, which it says may be considered sharing under California law.",
+   "optOut": "hotels.com > Privacy Request Form > opt out of sharing."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares your emails, device IDs and search history with other companies for advertising, per the label.",
+   "optOut": "hotels.com Privacy Request Form; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects exact, real-time location with your consent. The label lists approximate location as optional and used for advertising.",
+   "optOut": "Phone: Settings > Apps > Hotels.com > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Collects your emails and messages, and optional photos, videos and calendar events, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Uses sensitive data such as health or accessibility needs only for the purpose it was collected."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data based on your relationship, legal duties and other criteria. No fixed periods.",
+   "optOut": "hotels.com Privacy Request Form > Delete my data."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Uses AI and machine learning for pricing, fraud, chatbots and recommendations, but doesn't say whether your data trains models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Expedia Group privacy rights",
+    "url": "https://legal.expediagroup.com/privacy/privacy-rights"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "packageName": "com.kohls.mcommerce.opal",
+ "name": "Kohl's",
+ "developer": "Kohl's",
+ "group": "Shopping",
+ "color": "#7B2C65",
+ "domain": "kohls.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Kohl's Privacy Policy (February 5, 2026)",
+   "url": "https://www.kohls.com/feature/privacy-policy.jsp"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.kohls.mcommerce.opal&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, phone, device IDs, precise location, emails, texts, messages, app activity, searches and purchases for advertising. Collects diagnostics and app performance data.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it has sold and shared personal information in the last 12 months. Honors Global Privacy Control.",
+   "optOut": "Turn on Global Privacy Control, or use kohls.com/privacycenter."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares data with ad networks and social media for interest-based ads. The label lists your contact details, purchases and searches as shared for advertising.",
+   "optOut": "kohls.com/privacycenter; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects precise location, which the label lists as shared with other companies for advertising.",
+   "optOut": "Phone: Settings > Apps > Kohl's > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "The label lists your emails, texts, in-app messages, photos and videos as shared."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects driver's license numbers, pregnancy status for baby registries, and voiceprints from recorded service calls."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information while your account is active and for other unspecified reasons. No fixed periods.",
+   "optOut": "kohls.com/privacycenter or call 855-564-5705."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Uses AI tools to record and monitor calls, but doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Kohl's privacy center",
+    "url": "https://www.kohls.com/privacycenter"
+   }
+  ],
+  "email": [],
+  "gpc": true,
+  "phone": "855-564-5705"
+ },
+ "noOptOut": [
+  "content",
+  "sens"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

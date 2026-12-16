@@ -1,0 +1,70 @@
+{
+ "packageName": "com.hualai",
+ "name": "Wyze",
+ "developer": "Wyze Labs Inc.",
+ "group": "Utilities",
+ "color": "#1DF0BB",
+ "domain": "wyze.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Wyze Privacy Policy (effective May 19, 2026)",
+   "url": "https://www.wyze.com/policies/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.hualai&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects camera videos, voice recordings, contacts, texts, installed apps, email, user IDs and phone number (used for advertising), plus optional precise location, health info and photos.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it sells personal information, including to ad networks. Honors Global Privacy Control. The label says nothing is shared.",
+   "optOut": "Turn on Global Privacy Control, or use Your Privacy Choices on wyze.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares your identifiers and online activity with ad networks. The label lists your user ID and phone number as used for advertising.",
+   "optOut": "wyze.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location with consent. The label lists it as optional, used for personalization.",
+   "optOut": "Phone: Settings > Apps > Wyze > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores video and images from your cameras, and accesses contacts and texts, per the label."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Stores face measurements from camera footage for face recognition, and says it doesn't sell them."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Deletes unnamed faces after 30 days and accounts after three years of inactivity. Video follows your storage settings.",
+   "optOut": "Email privacy@wyze.com to request deletion."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses your camera footage to train its models if you consent to Descriptive Alerts.",
+   "optOut": "Wyze app: leave Descriptive Alerts off."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@wyze.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "content",
+  "sens"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

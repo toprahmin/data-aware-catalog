@@ -1,0 +1,77 @@
+{
+ "packageName": "com.panera.bread",
+ "name": "Panera Bread",
+ "developer": "Panera Bread",
+ "group": "Shopping",
+ "color": "#4D7C30",
+ "domain": "panerabread.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Panera Privacy Policy (last updated September 24, 2026)",
+   "url": "https://www.panerabread.com/en-us/legal/your-privacy.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.panera.bread&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, address, phone number, purchases, device IDs and app activity for advertising, and precise location for app features and analytics. Collects the same plus searches.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it sells or shares some categories of data for marketing and advertising. Honors Global Privacy Control.",
+   "optOut": "Turn on Global Privacy Control, or in the app: Profile & Settings > Security & Privacy."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Works with social networks, ad networks and data brokers. The label lists your name, contact details, purchases and device IDs as shared for advertising.",
+   "optOut": "Panera app > Profile & Settings > Security & Privacy; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects GPS location, which the label lists as shared with other companies for analytics.",
+   "optOut": "Phone: Settings > Apps > Panera > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects precise location and some health-related data, such as dietary needs."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as necessary for its purposes. No fixed periods.",
+   "optOut": "Panera app > Profile & Settings > Security & Privacy."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Records drive-thru and customer care conversations and uses them for AI training. No opt-out is described."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "hibp:PaneraBread",
+    "date": "2026-01",
+    "title": "Panera Bread",
+    "accounts": "5.1 million",
+    "data": "Email addresses, names, phone numbers, physical addresses",
+    "kind": "breach",
+    "source": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/PaneraBread"
+   }
+  ],
+  "checked": "2026-12-16"
+ }
+}

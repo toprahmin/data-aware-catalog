@@ -1,0 +1,67 @@
+{
+ "packageName": "com.planetfitness",
+ "name": "Planet Fitness",
+ "developer": "Planet Fitness",
+ "group": "Health and fitness",
+ "color": "#5C2D91",
+ "domain": "planetfitness.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Planet Fitness Privacy Policy (September 23, 2026)",
+   "url": "https://www.planetfitness.com/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.planetfitness&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects name, email, payment info, purchases, emails, messages, fitness info and app activity, with several used for advertising, plus optional health info and photos.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says some of its data use may count as a sale or share under state law. Honors Global Privacy Control. The label says nothing is shared.",
+   "optOut": "Turn on Global Privacy Control, or use Do Not Sell or Share My Personal Information on planetfitness.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses Google cookies for remarketing and shares data with ad networks. The label lists your purchases, messages and fitness info as used for advertising.",
+   "optOut": "planetfitness.com/#cookie-settings; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 0,
+   "reason": "The label lists no location data."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Collects your emails and in-app messages, and optional photos, per the label."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects health status, height, weight and workout data. The label lists fitness info as used for advertising."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as reasonably necessary. No fixed periods.",
+   "optOut": "Email privacy@planetfitness.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Records chats with its AI tools, but doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@planetfitness.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "sens"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

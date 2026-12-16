@@ -2,8 +2,129 @@
  "version": 2,
  "sample": false,
  "note": "Grades come from each app's own privacy policy and Google Play data safety label. Breach history comes from Have I Been Pwned (CC BY 4.0, haveibeenpwned.com) and the California and Washington attorney general breach lists.",
- "updated": "2026-12-11",
+ "updated": "2026-12-16",
  "apps": [
+  {
+   "packageName": "com.safeway.client.android.acme",
+   "name": "ACME Markets",
+   "developer": "Albertsons Companies",
+   "group": "Shopping",
+   "color": "#E2231A",
+   "domain": "acmemarkets.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": null,
+    "content": 0,
+    "sens": 2,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "sens",
+    "ai"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Albertsons, which runs ACME, says it shares personal data with advertisers, marketing partners and platforms, which California law treats as sharing. It honors Global Privacy Control. The label says nothing is shared.",
+    "ads": "Works with outside brands and ad partners to show you ads based on your shopping data, including through its own retail ad network.",
+    "loc": "The policy says the app collects real-time location when location services are on, and in-store Wi-Fi can track your phone's location. The label lists no location data.",
+    "content": "Doesn't access your contacts, photos or messages, per the label.",
+    "sens": "Handles pharmacy records under health privacy law, collects health data for its wellness program with consent, and says store cameras may use facial recognition in some states.",
+    "ret": "Keeps ID scans for 60 days and other data as long as needed for its purposes. No other fixed periods.",
+    "ai": "Lists developing, training and testing AI and machine learning among the uses of your data. No opt-out is described."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or use the opt-out form under Privacy Choices & Rights on albertsonscompanies.com.",
+    "ads": "albertsonscompanies.com > Privacy Choices & Rights > opt out of targeted advertising; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "ret": "Email privacyoffice@albertsons.com or call (877) 251-6559 to request deletion."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Albertsons privacy policy",
+      "url": "https://www.albertsonscompanies.com/policies-and-disclosures/privacy-policy/default.aspx"
+     }
+    ],
+    "email": [
+     "privacyoffice@albertsons.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Albertsons Companies Privacy Policy (last updated September 16, 2026)",
+     "url": "https://www.albertsonscompanies.com/policies-and-disclosures/privacy-policy/default.aspx"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.safeway.client.android.acme&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing, per the label. Collects only optional crash logs and diagnostics, per the label, though the policy describes collecting purchases, location and loyalty data.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.acorns.android",
+   "name": "Acorns",
+   "developer": "Acorns",
+   "group": "Banking and finance",
+   "color": "#5CB85C",
+   "domain": "acorns.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 2,
+    "loc": 2,
+    "content": 1,
+    "sens": 1,
+    "ret": 1,
+    "ai": 0
+   },
+   "noOptOut": [],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it doesn't sell personal information, but its interest-based advertising may count as sharing, and you can opt out.",
+    "ads": "Works with ad companies that use cookies for interest-based ads, and may give them your contact details to find you on their platforms.",
+    "loc": "Collects precise location if you allow it, and says it goes only to affiliates and service providers.",
+    "content": "Uses optional photos and content you add, per the label.",
+    "sens": "Collects Social Security, driver's license and passport numbers and financial account data, as investment apps must.",
+    "ret": "Keeps data as long as needed for its purposes. No fixed periods.",
+    "ai": "Says your data won't be used to train AI models, except to build models that personalize content for you within Acorns."
+   },
+   "optOutSteps": {
+    "sell": "acorns.com > Your Privacy Choices (link at the bottom of the page).",
+    "ads": "acorns.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "loc": "Phone: Settings > Apps > Acorns > Permissions > Location > Don't allow.",
+    "ret": "Email privacy@acorns.com to request deletion."
+   },
+   "contacts": {
+    "web": [],
+    "email": [
+     "privacy@acorns.com"
+    ],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Acorns Privacy Policy (effective November 17, 2026)",
+     "url": "https://www.acorns.com/privacy/"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.acorns.android&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares in-app messages for analytics. Collects name, contact details, payment, purchase and financial info, device IDs, app activity, and optional photos and location.",
+   "breachesChecked": true,
+   "breaches": []
+  },
   {
    "packageName": "com.adobe.reader",
    "name": "Adobe Acrobat Reader",
@@ -150,6 +271,68 @@
    "breaches": []
   },
   {
+   "packageName": "com.alaskaairlines.android",
+   "name": "Alaska Airlines",
+   "developer": "Alaska Airlines",
+   "group": "Maps and travel",
+   "color": "#01426A",
+   "domain": "alaskaair.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 3,
+    "content": 0,
+    "sens": 2,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [
+    "sens"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says advertising and analytics firms collect identifiers from its sites and apps, which may count as a sale or share under California law. The label lists device IDs as shared for advertising.",
+    "ads": "Lets advertising companies combine data across sites for their own purposes and to target ads. The label lists device IDs as shared for advertising.",
+    "loc": "Collects your phone's location depending on your settings, and says it discloses location to measurement partners.",
+    "content": "Doesn't access your contacts, photos or messages, per the label.",
+    "sens": "Collects health details such as medical needs, and biometrics including face scans for self bag drop and optional fingerprints for lounge access.",
+    "ret": "Keeps data as long as necessary for services, legal obligations and disputes. No fixed periods.",
+    "ai": "The policy doesn't say whether your data trains AI."
+   },
+   "optOutSteps": {
+    "sell": "alaskaair.com > Cookie Policy > Privacy Preference Center.",
+    "ads": "alaskaair.com > Privacy Preference Center; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "loc": "Phone: Settings > Apps > Alaska Airlines > Permissions > Location > Don't allow.",
+    "ret": "alaskaair.com privacy request form."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Alaska Airlines privacy policy",
+      "url": "https://www.alaskaair.com/content/legal/privacy-policy"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Alaska Airlines Privacy Policy",
+     "url": "https://www.alaskaair.com/content/legal/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.alaskaairlines.android&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares device IDs for advertising, and app activity and crash data for analytics. Collects name, contact details, payment info, approximate and precise location, and app activity.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
    "packageName": "com.alibaba.aliexpresshd",
    "name": "AliExpress",
    "developer": "Alibaba",
@@ -213,6 +396,81 @@
    "dataSafety": "Shares your name and email for advertising, and purchase history, address and phone to fulfil orders. Collects web browsing history, app activity, search history and account info for advertising.",
    "breachesChecked": true,
    "breaches": []
+  },
+  {
+   "packageName": "com.aa.android",
+   "name": "American Airlines",
+   "developer": "American Airlines, Inc.",
+   "group": "Maps and travel",
+   "color": "#0078D2",
+   "domain": "aa.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 2,
+    "content": 1,
+    "sens": 2,
+    "ret": 2,
+    "ai": null
+   },
+   "noOptOut": [
+    "sens"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Shares personal information with third parties for their own purposes, and lets you ask it to stop. The label lists your in-app searches as shared for advertising.",
+    "ads": "Lets third parties collect your browsing to show you interest-based ads across sites and devices. The label lists your web browsing and search history as used for advertising.",
+    "loc": "Collects your phone's location if you allow it, to provide services and for advertising. The label lists location as optional and not shared.",
+    "content": "Uses photos and documents you add, such as travel documents, per the label.",
+    "sens": "Collects health information, such as medical conditions and emergencies, and biometrics if you join a face-scan program. It asks for consent where the law requires.",
+    "ret": "Generally keeps travel and AAdvantage data for up to seven years after your trip or membership ends. Biometric data is deleted within three years of your last interaction.",
+    "ai": "The policy doesn't say whether your data trains AI."
+   },
+   "optOutSteps": {
+    "sell": "aa.com/privacy/optOut.",
+    "ads": "aa.com/privacy/optOut; optout.aboutads.info; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "loc": "Phone: Settings > Apps > American Airlines > Permissions > Location > Don't allow.",
+    "ret": "aa.com/privacy/optOut, or email privacy@aa.com to request deletion."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "American Airlines privacy choices",
+      "url": "https://www.aa.com/privacy/optOut"
+     }
+    ],
+    "email": [
+     "privacy@aa.com"
+    ],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "American Airlines Privacy Policy (updated March 12, 2026)",
+     "url": "https://www.aa.com/i18n/customer-service/support/privacy-policy.jsp"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.aa.android&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares in-app search history for advertising and personalization. Collects name, contact details, payment info, health info, photos, files, web browsing and search history (used for advertising), device IDs, and optional location and messages.",
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "American Airlines (AAdvantage account break-ins)",
+     "accounts": "About 10,000 accounts",
+     "data": "AAdvantage account login details",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=American%20Airlines%2C%20Inc.",
+     "year": 2014,
+     "month": 12
+    }
+   ]
   },
   {
    "packageName": "com.americanexpress.android.acctsvcs.us",
@@ -316,6 +574,68 @@
     }
    ],
    "dataSafety": "Shares nothing, per the label. Collects device IDs, purchases, crash logs, user IDs, game actions, optional chat content and email.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.apple.android.music",
+   "name": "Apple Music",
+   "developer": "Apple",
+   "group": "Entertainment",
+   "color": "#FA243C",
+   "domain": "apple.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 1,
+    "ads": 1,
+    "loc": 1,
+    "content": 1,
+    "sens": 0,
+    "ret": 1,
+    "ai": 0
+   },
+   "noOptOut": [],
+   "quotes": {},
+   "reasons": {
+    "sell": "Apple says it does not sell your personal data.",
+    "ads": "Apple Music shows no outside ads. Apple uses your purchases and IDs to advertise its own services, which you can turn off.",
+    "loc": "Collects approximate location only, per the label.",
+    "content": "Stores your library and playlists, and optional photos, per the label.",
+    "sens": "Says it doesn't use or disclose sensitive data in ways that would need your permission.",
+    "ret": "Keeps data only as long as necessary for its purposes. No fixed periods.",
+    "ai": "Says your private personal data isn't used to train its foundational AI models."
+   },
+   "optOutSteps": {
+    "ads": "Apple Account settings > Privacy > Apple Advertising > turn off Personalized Ads.",
+    "ret": "privacy.apple.com > Request to delete your data."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Apple Data and Privacy",
+      "url": "https://privacy.apple.com/"
+     },
+     {
+      "label": "Apple privacy contact",
+      "url": "https://www.apple.com/legal/privacy/contact/"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Apple Privacy Policy (updated July 30, 2025)",
+     "url": "https://www.apple.com/legal/privacy/en-ww/"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.apple.android.music&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing, per the label. Collects name, contact details, payment info, purchases, approximate location, device IDs and listening activity, with purchases and device IDs used for Apple's own advertising.",
    "breachesChecked": true,
    "breaches": []
   },
@@ -609,6 +929,66 @@
      "month": 9
     }
    ]
+  },
+  {
+   "packageName": "com.betterhelp",
+   "name": "BetterHelp",
+   "developer": "BetterHelp",
+   "group": "Health and fitness",
+   "color": "#397A4A",
+   "domain": "betterhelp.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 2,
+    "loc": 1,
+    "content": 2,
+    "sens": 2,
+    "ret": 2,
+    "ai": 0
+   },
+   "noOptOut": [
+    "content",
+    "sens"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it isn't paid for data, but its advertising cookies may count as a sale under California law if you opt in. It says it doesn't give advertisers your name, number or diagnosis.",
+    "ads": "Advertises on other websites and links Google Analytics to Google Ads for app users.",
+    "loc": "Uses only rough location from your IP address, and says it doesn't use GPS.",
+    "content": "Stores your messages, journal entries and worksheets with your therapist.",
+    "sens": "Holds therapy and treatment records, and may ask about sexual orientation or beliefs to match you with a therapist.",
+    "ret": "Keeps data for 3 years after your last login, or 10 years if you started therapy. Non-clinical data is erased within 24 hours of a request, but clinical records stay 10 years.",
+    "ai": "Says it doesn't use therapy sessions, journals, messages or worksheets to train AI unless you agree."
+   },
+   "optOutSteps": {
+    "sell": "betterhelp.com/opt_out.",
+    "ads": "betterhelp.com/opt_out; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "ret": "Email DPO@betterhelp.com to request erasure."
+   },
+   "contacts": {
+    "web": [],
+    "email": [
+     "privacy@betterhelp.com",
+     "DPO@betterhelp.com"
+    ],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "BetterHelp Privacy Policy (effective October 14, 2026)",
+     "url": "https://www.betterhelp.com/privacy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.betterhelp&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing, per the label. Collects therapy messages, contact details, approximate location and app activity, plus optional health info, sexual orientation, beliefs, photos, videos and voice recordings.",
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "xyz.blueskyweb.app",
@@ -1563,6 +1943,62 @@
    "breaches": []
   },
   {
+   "packageName": "com.chewy.android",
+   "name": "Chewy",
+   "developer": "Chewy, Inc.",
+   "group": "Shopping",
+   "color": "#1C49C2",
+   "domain": "chewy.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 1,
+    "content": 1,
+    "sens": 1,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it may sell or share data for cross-context behavioral advertising. Honors Global Privacy Control.",
+    "ads": "Lets ad tech companies tailor ads to your interests, and gives approximate location to ad networks. The label lists your name, email, purchases and searches as shared for advertising.",
+    "loc": "Collects approximate location only, which it shares with ad networks and analytics firms.",
+    "content": "Uses optional pet photos you add, per the label.",
+    "sens": "Collects your pets' health records and prescriptions. Pharmacy data has its own protections.",
+    "ret": "Keeps information as long as reasonably necessary under an internal schedule. No fixed periods.",
+    "ai": "The policy doesn't say whether your data trains AI."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or use Your Privacy Choices on chewy.com.",
+    "ads": "chewy.com > Your Privacy Choices; optout.aboutads.info; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "ret": "chewy.com > Privacy Rights Request."
+   },
+   "contacts": {
+    "web": [],
+    "email": [
+     "service@chewy.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Chewy Privacy Policy (last updated November 30, 2026)",
+     "url": "https://www.chewy.com/app/content/privacy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.chewy.android&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares name, email, user IDs, device IDs, purchases and searches for advertising, and address, phone and payment info for orders. Collects the same plus pet photos and app activity.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
    "packageName": "com.chickfila.cfaflagship",
    "name": "Chick-fil-A",
    "developer": "Chick-fil-A",
@@ -1695,6 +2131,67 @@
     }
    ],
    "dataSafety": "Shares device IDs, financial info, name and app activity for advertising. Collects payment info, purchases, optional credit score, name, email, address, phone, installed apps and optional location.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.chipotle.ordering",
+   "name": "Chipotle",
+   "developer": "Chipotle Mexican Grill",
+   "group": "Shopping",
+   "color": "#A81612",
+   "domain": "chipotle.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 3,
+    "ads": 3,
+    "loc": null,
+    "content": 0,
+    "sens": 1,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it sold or shared commercial information under California law, with ad companies and data brokers among recipients. Honors Global Privacy Control.",
+    "ads": "Uses Facebook Custom Audiences, Google, Bing and other ad tech to target ads.",
+    "loc": "The policy says the app collects precise location with permission, but the label lists no location data.",
+    "content": "Doesn't access your contacts, photos or messages, per the label.",
+    "sens": "Collects precise location, which it counts as sensitive, and optional nutrition and accessibility preferences.",
+    "ret": "Keeps information as long as necessary for its purposes. No fixed periods.",
+    "ai": "Runs an AI chatbot, Pepper, but doesn't say whether your data trains AI."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or use chipotle.com/datarequest or call 833-506-0473.",
+    "ads": "chipotle.com > Your Privacy Choices > Reject All; optout.aboutads.info; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "ret": "chipotle.com/datarequest."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Chipotle data request",
+      "url": "https://www.chipotle.com/datarequest"
+     }
+    ],
+    "email": [
+     "privacy@chipotle.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Chipotle Privacy Policy (last updated April 8, 2026)",
+     "url": "https://www.chipotle.com/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.chipotle.ordering&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares purchases, user IDs, address and app activity for app features and personalization. Collects device IDs and app activity, plus optional name, contact details, payment info and purchases.",
    "breachesChecked": true,
    "breaches": []
   },
@@ -2191,6 +2688,63 @@
    "breaches": []
   },
   {
+   "packageName": "com.deepseek.chat",
+   "name": "DeepSeek",
+   "developer": "DeepSeek",
+   "group": "Work and productivity",
+   "color": "#4D6BFE",
+   "domain": "deepseek.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 1,
+    "ads": 0,
+    "loc": 1,
+    "content": 2,
+    "sens": 1,
+    "ret": 1,
+    "ai": 2
+   },
+   "noOptOut": [
+    "content"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it does not sell personal data or use it for targeted advertising.",
+    "ads": "DeepSeek shows no ads and says it doesn't do targeted advertising.",
+    "loc": "Uses approximate location from your IP address, and says it won't collect precise location without consent.",
+    "content": "Stores your chats and the files and photos you upload, on servers in China.",
+    "sens": "Says it isn't meant to handle sensitive data, though chats can hold sensitive details you choose to share.",
+    "ret": "Keeps data as long as you have an account. No fixed periods.",
+    "ai": "Uses your inputs to train its models. You can opt out by emailing DeepSeek."
+   },
+   "optOutSteps": {
+    "ret": "In DeepSeek: Settings > Delete account, or email privacy@deepseek.com.",
+    "ai": "Email privacy@deepseek.com to opt out of model training."
+   },
+   "contacts": {
+    "web": [],
+    "email": [
+     "privacy@deepseek.com"
+    ],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "DeepSeek Privacy Policy (Feb 10, 2026)",
+     "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.deepseek.chat&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares device IDs for app features, analytics and security. Collects your chats, email, phone number, approximate location, device IDs and app activity, plus optional files, photos and installed apps.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
    "packageName": "com.discord",
    "name": "Discord",
    "developer": "Discord Inc.",
@@ -2331,6 +2885,62 @@
     }
    ],
    "dataSafety": "Shares approximate location, user IDs and device IDs for advertising.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.dollargeneral.android",
+   "name": "Dollar General",
+   "developer": "Dollar General Corporation",
+   "group": "Shopping",
+   "color": "#FFC72C",
+   "domain": "dollargeneral.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 3,
+    "ads": 3,
+    "loc": null,
+    "content": 1,
+    "sens": 1,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {},
+   "reasons": {
+    "sell": "Lists advertising partners as receiving personal information it sells and shares for targeted advertising. Honors Global Privacy Control.",
+    "ads": "Works with outside ad companies and runs its own ad network, DG Media Network. The label lists your app activity and searches as shared for advertising.",
+    "loc": "The policy says it may collect your device's location and in-store location, but the label lists no location data.",
+    "content": "Collects optional emails and texts, per the label.",
+    "sens": "Collects ID numbers and precise location, which it counts as sensitive, and says it doesn't sell them.",
+    "ret": "Keeps data as long as needed or permitted for its purposes. No fixed periods.",
+    "ai": "The policy doesn't say whether your data trains AI."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or use Your Privacy Choices on dollargeneral.com.",
+    "ads": "dollargeneral.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "ret": "Email privacypolicy@dollargeneral.com to request deletion."
+   },
+   "contacts": {
+    "web": [],
+    "email": [
+     "privacypolicy@dollargeneral.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Dollar General Privacy Policy (last modified January 1, 2026)",
+     "url": "https://www.dollargeneral.com/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.dollargeneral.android&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares app activity and searches for advertising, and crash logs for analytics. Collects device IDs, name, email, phone number, purchases and searches, plus optional payment info, address, emails and texts.",
    "breachesChecked": true,
    "breaches": []
   },
@@ -4655,6 +5265,76 @@
    "breaches": []
   },
   {
+   "packageName": "com.google.android.apps.magazines",
+   "name": "Google News",
+   "developer": "Google LLC",
+   "group": "News",
+   "color": "#4285F4",
+   "domain": "google.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 1,
+    "ads": 3,
+    "loc": 2,
+    "content": 1,
+    "sens": 1,
+    "ret": 0,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {
+    "sell": "Google does not sell your personal information.",
+    "sens": "We don’t show you personalized ads based on sensitive categories, such as race, religion, sexual orientation, or health."
+   },
+   "reasons": {
+    "sell": "Google says it does not sell your personal information and does not share it as California law defines it.",
+    "ads": "Personalized ads draw on your activity across Google services, and the label lists device IDs as used for advertising.",
+    "loc": "Collects approximate location, and precise location if you allow it, for local news. Google says it doesn't share it with other companies.",
+    "content": "Stores the topics and sources you follow, and optional contacts, per the label.",
+    "sens": "Doesn't use sensitive categories like health or religion for ads.",
+    "ret": "You can delete activity yourself at any time, set it to auto-delete, or delete your whole account.",
+    "ai": "The policy doesn't say whether your reading history trains AI."
+   },
+   "optOutSteps": {
+    "ads": "myadcenter.google.com > Personalized ads > Off.",
+    "loc": "Phone: Settings > Apps > Google News > Permissions > Location > Don't allow.",
+    "ret": "myactivity.google.com > Web & App Activity > Auto-delete, or Delete activity."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "My Ad Center",
+      "url": "https://myadcenter.google.com/"
+     },
+     {
+      "label": "Activity controls",
+      "url": "https://myactivity.google.com/activitycontrols"
+     },
+     {
+      "label": "Delete your Google data",
+      "url": "https://myaccount.google.com/delete-services-or-account"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Google Privacy Policy (effective November 30, 2026)",
+     "url": "https://policies.google.com/privacy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.google.android.apps.magazines&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing, per the label. Collects device IDs (used for advertising), name, email, browsing history, app activity, approximate location and messages, plus optional precise location and contacts.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
    "packageName": "com.google.android.apps.photos",
    "name": "Google Photos",
    "developer": "Google LLC",
@@ -5437,6 +6117,68 @@
    "breaches": []
   },
   {
+   "packageName": "com.hcom.android",
+   "name": "Hotels.com",
+   "developer": "Hotels.com (Expedia Group)",
+   "group": "Maps and travel",
+   "color": "#D32F2F",
+   "domain": "hotels.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 2,
+    "content": 2,
+    "sens": 1,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [
+    "content"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Discloses data to marketing partners for targeted advertising, which it says may be considered sharing under California law.",
+    "ads": "Shares your emails, device IDs and search history with other companies for advertising, per the label.",
+    "loc": "Collects exact, real-time location with your consent. The label lists approximate location as optional and used for advertising.",
+    "content": "Collects your emails and messages, and optional photos, videos and calendar events, per the label.",
+    "sens": "Uses sensitive data such as health or accessibility needs only for the purpose it was collected.",
+    "ret": "Keeps data based on your relationship, legal duties and other criteria. No fixed periods.",
+    "ai": "Uses AI and machine learning for pricing, fraud, chatbots and recommendations, but doesn't say whether your data trains models."
+   },
+   "optOutSteps": {
+    "sell": "hotels.com > Privacy Request Form > opt out of sharing.",
+    "ads": "hotels.com Privacy Request Form; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "loc": "Phone: Settings > Apps > Hotels.com > Permissions > Location > Don't allow.",
+    "ret": "hotels.com Privacy Request Form > Delete my data."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Expedia Group privacy rights",
+      "url": "https://legal.expediagroup.com/privacy/privacy-rights"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Hotels.com Privacy Statement (last updated 11/03/2026)",
+     "url": "https://www.hotels.com/lp/b/privacy?pos=HCOM_US&locale=en_US&siteid=300000001"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.hcom.android&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares emails, device IDs and search history for advertising. Collects name, contact details, emails, purchases, payment info, installed apps and app activity, plus optional photos, calendar, location and browsing history, much of it for advertising.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
    "packageName": "com.hulu.plus",
    "name": "Hulu",
    "developer": "Disney",
@@ -6046,6 +6788,69 @@
    "breaches": []
   },
   {
+   "packageName": "com.kohls.mcommerce.opal",
+   "name": "Kohl's",
+   "developer": "Kohl's",
+   "group": "Shopping",
+   "color": "#7B2C65",
+   "domain": "kohls.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 3,
+    "ads": 3,
+    "loc": 3,
+    "content": 2,
+    "sens": 2,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [
+    "content",
+    "sens"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it has sold and shared personal information in the last 12 months. Honors Global Privacy Control.",
+    "ads": "Shares data with ad networks and social media for interest-based ads. The label lists your contact details, purchases and searches as shared for advertising.",
+    "loc": "Collects precise location, which the label lists as shared with other companies for advertising.",
+    "content": "The label lists your emails, texts, in-app messages, photos and videos as shared.",
+    "sens": "Collects driver's license numbers, pregnancy status for baby registries, and voiceprints from recorded service calls.",
+    "ret": "Keeps information while your account is active and for other unspecified reasons. No fixed periods.",
+    "ai": "Uses AI tools to record and monitor calls, but doesn't say whether your data trains AI."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or use kohls.com/privacycenter.",
+    "ads": "kohls.com/privacycenter; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "loc": "Phone: Settings > Apps > Kohl's > Permissions > Location > Don't allow.",
+    "ret": "kohls.com/privacycenter or call 855-564-5705."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Kohl's privacy center",
+      "url": "https://www.kohls.com/privacycenter"
+     }
+    ],
+    "email": [],
+    "phone": "855-564-5705",
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Kohl's Privacy Policy (February 5, 2026)",
+     "url": "https://www.kohls.com/feature/privacy-policy.jsp"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.kohls.mcommerce.opal&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares name, email, phone, device IDs, precise location, emails, texts, messages, app activity, searches and purchases for advertising. Collects diagnostics and app performance data.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
    "packageName": "com.kroger.mobile",
    "name": "Kroger",
    "developer": "The Kroger Co.",
@@ -6585,6 +7390,90 @@
    "dataSafety": "Shares approximate and precise location, name, email, phone and device IDs; some for advertising.",
    "breachesChecked": true,
    "breaches": []
+  },
+  {
+   "packageName": "com.macys.android",
+   "name": "Macy's",
+   "developer": "Macy's",
+   "group": "Shopping",
+   "color": "#E21A2C",
+   "domain": "macys.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 3,
+    "ads": 3,
+    "loc": null,
+    "content": 0,
+    "sens": 2,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [
+    "sens"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it may sell personal information, including sensitive and biometric data, and that some sharing counts as a sale. Honors Global Privacy Control.",
+    "ads": "Shares data with ad companies, social networks and data brokers for matched and interest-based ads. The label lists your name, email, address and IDs as shared for advertising.",
+    "loc": "The policy says it collects precise location, but the label lists no location data.",
+    "content": "Doesn't access your contacts, photos or messages, per the label.",
+    "sens": "Collects driver's license numbers, ethnic origin and biometrics such as voice and face data, and says it may sell sensitive and biometric data.",
+    "ret": "Keeps data as long as needed under an internal schedule it doesn't publish.",
+    "ai": "Says it doesn't use personal information to train large language models, but doesn't say about other AI."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or use macysconsumerprivacyportal.com or call 1-800-920-3588.",
+    "ads": "macysconsumerprivacyportal.com > Do Not Sell or Share; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "ret": "macysconsumerprivacyportal.com."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Macy's privacy portal",
+      "url": "https://macysconsumerprivacyportal.com"
+     }
+    ],
+    "email": [
+     "privacy.master@macys.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Macy's Notice of Privacy Practices (August 2026)",
+     "url": "https://www.macys.com/customer-service/articles/macys-and-macyscom-notice-of-privacy-practices-2"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.macys.android&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares name, email, user IDs, address and device IDs for advertising, and app activity for analytics. Collects purchases and searches, plus optional contact details.",
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Macy's (checkout page card skimming)",
+     "accounts": "Not stated",
+     "data": "Names, addresses, phone numbers, email addresses, payment card details",
+     "kind": "breach",
+     "source": "Washington Attorney General",
+     "url": "https://www.atg.wa.gov/data-breach-notifications",
+     "year": 2019,
+     "month": 10
+    },
+    {
+     "title": "Macy's (online account break-ins)",
+     "accounts": "Not stated",
+     "data": "Names, addresses, phone numbers, email addresses, dates of birth, saved payment card details",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Macy%27s%2C%20Inc",
+     "year": 2018,
+     "month": 4
+    }
+   ]
   },
   {
    "packageName": "com.marriott.mrt",
@@ -7621,6 +8510,143 @@
    "breaches": []
   },
   {
+   "packageName": "com.vzw.hss.myverizon",
+   "name": "My Verizon",
+   "developer": "Verizon",
+   "group": "Utilities",
+   "color": "#EE0000",
+   "domain": "verizon.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 2,
+    "content": 1,
+    "sens": 1,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "ai"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says some of its activities since 2024 may be considered selling or sharing under state law. Honors Global Privacy Control. The label says nothing is shared.",
+    "ads": "Enrolls postpaid customers in Custom Experience by default, which uses the websites and apps you visit to personalize marketing. Custom Experience Plus, which is opt-in, also uses location and call records.",
+    "loc": "Collects cell tower location and, with permission, GPS and Wi-Fi location. Uses network location for marketing personalization in its opt-in program.",
+    "content": "Can access optional contacts, texts and calendar events, per the label.",
+    "sens": "Collects government ID numbers and uses voice and opt-in face recognition for account security. Health data is covered by a separate notice.",
+    "ret": "Keeps records as long as needed for legal, tax, audit and security purposes. No fixed periods.",
+    "ai": "Trains machine learning models on information about you to predict interests and deliver marketing. Says it doesn't use personal information to train large language models."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or use verizon.com/privacy/your-privacy-choices.",
+    "ads": "verizon.com/privacy/your-privacy-choices > turn off Custom Experience.",
+    "loc": "Phone: Settings > Apps > My Verizon > Permissions > Location > Don't allow.",
+    "ret": "Verizon Privacy Dashboard at verizon.com/privacy/your-data."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Verizon privacy choices",
+      "url": "https://www.verizon.com/privacy/your-privacy-choices"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Verizon Privacy Policy",
+     "url": "https://www.verizon.com/about/privacy/full-privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.vzw.hss.myverizon&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing, per the label. Collects name, contact details, installed apps, app activity, device IDs, and optional precise location, contacts, texts, call recordings, payment and credit info.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.att.myWireless",
+   "name": "myAT&T",
+   "developer": "AT&T",
+   "group": "Utilities",
+   "color": "#009FDB",
+   "domain": "att.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 2,
+    "content": 0,
+    "sens": 1,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it shares information in ways some state laws may treat as a sale. Honors Global Privacy Control and says it doesn't sell sensitive data.",
+    "ads": "Enrolls you automatically in its Personalized advertising program, which gives identifiers to outside ad companies. Personalized Plus, which is opt-in, adds precise location and call records.",
+    "loc": "Your phone's location comes from cell towers and Wi-Fi. AT&T shares it with mapping apps only with consent, and uses precise location for ads only if you opt in to Personalized Plus.",
+    "content": "Doesn't access your contacts, photos or messages, per the label.",
+    "sens": "Holds records of the services you use, covered by phone privacy rules. Biometrics are covered by a separate notice.",
+    "ret": "Keeps information as long as needed for business, tax or legal purposes. No fixed periods.",
+    "ai": "Uses automated decision-making such as AI for advertising, but doesn't say whether your data trains AI."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or use att.com/PrivacyChoices.",
+    "ads": "att.com/PrivacyChoices > turn off Personalized advertising.",
+    "loc": "Phone: Settings > Apps > myAT&T > Permissions > Location > Don't allow.",
+    "ret": "att.com/PrivacyChoices."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "AT&T privacy choices",
+      "url": "https://www.att.com/PrivacyChoices"
+     },
+     {
+      "label": "AT&T phone records opt-out",
+      "url": "https://www.att.com/cpni/optout"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "AT&T Privacy Notice (last updated October 15, 2026)",
+     "url": "https://about.att.com/privacy/privacy-notice.html"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.att.myWireless&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares device IDs for app features and account management. Collects optional approximate and precise location.",
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "AT&T (customer data set leaked online)",
+     "accounts": "About 73 million current and former customers",
+     "data": "Names, addresses, phone numbers, dates of birth, Social Security numbers, account numbers",
+     "kind": "breach",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=AT%26T%20Inc.",
+     "year": 2024,
+     "month": 4
+    }
+   ]
+  },
+  {
    "packageName": "epic.mychart.android",
    "name": "MyChart",
    "developer": "Epic Systems Corporation",
@@ -8258,6 +9284,74 @@
    "breaches": []
   },
   {
+   "packageName": "com.panera.bread",
+   "name": "Panera Bread",
+   "developer": "Panera Bread",
+   "group": "Shopping",
+   "color": "#4D7C30",
+   "domain": "panerabread.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 3,
+    "content": 0,
+    "sens": 1,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "ai"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it sells or shares some categories of data for marketing and advertising. Honors Global Privacy Control.",
+    "ads": "Works with social networks, ad networks and data brokers. The label lists your name, contact details, purchases and device IDs as shared for advertising.",
+    "loc": "Collects GPS location, which the label lists as shared with other companies for analytics.",
+    "content": "Doesn't access your contacts, photos or messages, per the label.",
+    "sens": "Collects precise location and some health-related data, such as dietary needs.",
+    "ret": "Keeps information as long as necessary for its purposes. No fixed periods.",
+    "ai": "Records drive-thru and customer care conversations and uses them for AI training. No opt-out is described."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or in the app: Profile & Settings > Security & Privacy.",
+    "ads": "Panera app > Profile & Settings > Security & Privacy; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "loc": "Phone: Settings > Apps > Panera > Permissions > Location > Don't allow.",
+    "ret": "Panera app > Profile & Settings > Security & Privacy."
+   },
+   "contacts": {
+    "web": [],
+    "email": [],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Panera Privacy Policy (last updated September 24, 2026)",
+     "url": "https://www.panerabread.com/en-us/legal/your-privacy.html"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.panera.bread&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares name, email, address, phone number, purchases, device IDs and app activity for advertising, and precise location for app features and analytics. Collects the same plus searches.",
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Panera Bread",
+     "accounts": "5.1 million",
+     "data": "Email addresses, names, phone numbers, physical addresses",
+     "kind": "breach",
+     "source": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/PaneraBread",
+     "year": 2026,
+     "month": 1
+    }
+   ]
+  },
+  {
    "packageName": "com.cbs.app",
    "name": "Paramount+",
    "developer": "Paramount",
@@ -8789,6 +9883,64 @@
      "month": 11
     }
    ]
+  },
+  {
+   "packageName": "com.planetfitness",
+   "name": "Planet Fitness",
+   "developer": "Planet Fitness",
+   "group": "Health and fitness",
+   "color": "#5C2D91",
+   "domain": "planetfitness.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 0,
+    "content": 1,
+    "sens": 2,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [
+    "sens"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says some of its data use may count as a sale or share under state law. Honors Global Privacy Control. The label says nothing is shared.",
+    "ads": "Uses Google cookies for remarketing and shares data with ad networks. The label lists your purchases, messages and fitness info as used for advertising.",
+    "loc": "The label lists no location data.",
+    "content": "Collects your emails and in-app messages, and optional photos, per the label.",
+    "sens": "Collects health status, height, weight and workout data. The label lists fitness info as used for advertising.",
+    "ret": "Keeps data as long as reasonably necessary. No fixed periods.",
+    "ai": "Records chats with its AI tools, but doesn't say whether your data trains AI."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or use Do Not Sell or Share My Personal Information on planetfitness.com.",
+    "ads": "planetfitness.com/#cookie-settings; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "ret": "Email privacy@planetfitness.com to request deletion."
+   },
+   "contacts": {
+    "web": [],
+    "email": [
+     "privacy@planetfitness.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Planet Fitness Privacy Policy (September 23, 2026)",
+     "url": "https://www.planetfitness.com/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.planetfitness&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing, per the label. Collects name, email, payment info, purchases, emails, messages, fitness info and app activity, with several used for advertising, plus optional health info and photos.",
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "tv.pluto.android",
@@ -9643,6 +10795,62 @@
    "breaches": []
   },
   {
+   "packageName": "com.sephora",
+   "name": "Sephora",
+   "developer": "Sephora USA, Inc.",
+   "group": "Shopping",
+   "color": "#000000",
+   "domain": "sephora.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": null,
+    "content": 1,
+    "sens": 1,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says some tracking may count as a sale or sharing, with advertisers, analytics firms and social networks. Honors Global Privacy Control.",
+    "ads": "The label lists your name, email and IDs as shared for advertising, and Sephora works with shoppable-ad platforms.",
+    "loc": "The policy says precise location may be shared in ways that count as a sale, but the label lists no location data.",
+    "content": "Uses optional photos you add, per the label.",
+    "sens": "Collects skin tone and type. Says it doesn't store health information.",
+    "ret": "Keeps information as long as needed for its purposes. No fixed periods.",
+    "ai": "Uses AI to provide and improve services, but doesn't say whether your data trains models."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or use Your Privacy Choices on sephora.com.",
+    "ads": "sephora.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "ret": "Email yourprivacyrights@sephora.com or call 1-877-SEPHORA."
+   },
+   "contacts": {
+    "web": [],
+    "email": [
+     "yourprivacyrights@sephora.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Sephora Privacy Policy (last updated August 13, 2026)",
+     "url": "https://www.sephora.com/beauty/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.sephora&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares name, email, user IDs and device IDs for advertising. Collects device IDs, plus optional name, email, searches, purchases, payment info, photos and messages.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
    "packageName": "com.shazam.android",
    "name": "Shazam",
    "developer": "Apple",
@@ -10238,6 +11446,65 @@
      "month": 12
     }
    ]
+  },
+  {
+   "packageName": "com.southwestairlines.mobile",
+   "name": "Southwest Airlines",
+   "developer": "Southwest Airlines",
+   "group": "Maps and travel",
+   "color": "#304CB2",
+   "domain": "southwest.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 3,
+    "ads": 3,
+    "loc": 2,
+    "content": 0,
+    "sens": 1,
+    "ret": 1,
+    "ai": 3
+   },
+   "noOptOut": [
+    "ai"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it sells personal information to third parties for valuable consideration and offers a Do Not Sell or Share link. The label lists your name, email and user IDs as shared for advertising.",
+    "ads": "Has third parties serve and retarget ads to you across the internet. The label lists your name, email and IDs as shared for advertising.",
+    "loc": "Collects precise location to verify where you are and show local content. The label lists precise location as shared for app features and personalization.",
+    "content": "Doesn't access your contacts, photos or messages, per the label.",
+    "sens": "Collects health details such as wheelchair needs and government ID numbers. Face and fingerprint unlock stays on your phone.",
+    "ret": "Keeps data as long as reasonably necessary and as the law requires. No fixed periods.",
+    "ai": "Lists training machine learning and AI systems among the uses of your information. No opt-out is described."
+   },
+   "optOutSteps": {
+    "sell": "southwest.com > Do Not Sell or Share My Personal Information (link at the bottom of the page).",
+    "ads": "optout.aboutads.info; southwest.com cookie opt-out; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "loc": "Phone: Settings > Apps > Southwest > Permissions > Location > Don't allow.",
+    "ret": "Email Southwest.Privacy@wnco.com to request deletion."
+   },
+   "contacts": {
+    "web": [],
+    "email": [
+     "Southwest.Privacy@wnco.com"
+    ],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Southwest Airlines Privacy Policy (March 30, 2026)",
+     "url": "https://www.southwest.com/about-southwest/terms-and-conditions/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.southwestairlines.mobile&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares name, email, user IDs, address, phone number, precise location, health info, payment info and app activity, with name, email and IDs shared for advertising. Collects the same plus purchases and messages.",
+   "breachesChecked": true,
+   "breaches": []
   },
   {
    "packageName": "com.spotify.music",
@@ -11098,6 +12365,74 @@
    ]
   },
   {
+   "packageName": "com.ticketmaster.mobile.android.na",
+   "name": "Ticketmaster",
+   "developer": "Ticketmaster (Live Nation)",
+   "group": "Entertainment",
+   "color": "#026CDF",
+   "domain": "ticketmaster.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 3,
+    "ads": 3,
+    "loc": 2,
+    "content": 0,
+    "sens": 1,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {},
+   "reasons": {
+    "sell": "Marks your name, contact details, purchases and device data as sold, including to data brokers. Honors Global Privacy Control for that browser only.",
+    "ads": "Uses advertising cookies and partner data, such as age range and event interests, to tailor ads. The label lists your purchases, contact details and searches as shared for advertising.",
+    "loc": "Collects GPS and Wi-Fi location for features like nearby events, and says it doesn't sell it.",
+    "content": "Doesn't access your contacts, photos or messages, per the label.",
+    "sens": "Collects health details for accessibility requests with your consent, and biometrics only where needed for services or required by law.",
+    "ret": "Deletes closed accounts within 90 days and accounts inactive for 7 years, but keeps purchase records for tax purposes.",
+    "ai": "The policy doesn't say whether your data trains AI."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, use the Do Not Sell or Share My Information form, or call 855-663-0150.",
+    "ads": "Ticketmaster cookie settings; Do Not Sell or Share form; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "loc": "Phone: Settings > Apps > Ticketmaster > Permissions > Location > Don't allow.",
+    "ret": "Email privacy@ticketmaster.com to delete your account."
+   },
+   "contacts": {
+    "web": [],
+    "email": [
+     "privacy@ticketmaster.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Ticketmaster Privacy Policy (last updated November 30, 2026)",
+     "url": "https://privacy.ticketmaster.com/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.ticketmaster.mobile.android.na&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares purchase history, email, address, phone number and searches for advertising. Collects device IDs and app activity, plus optional name, contact details and payment info.",
+   "breachesChecked": true,
+   "breaches": [
+    {
+     "title": "Ticketmaster (third-party cloud database)",
+     "accounts": "Not stated",
+     "data": "Names, contact details, encrypted payment card details",
+     "kind": "vendor",
+     "source": "California Attorney General",
+     "url": "https://oag.ca.gov/privacy/databreach/list?combine=Ticketmaster%20LLC",
+     "year": 2024,
+     "month": 4
+    }
+   ]
+  },
+  {
    "packageName": "com.zhiliaoapp.musically",
    "name": "TikTok",
    "developer": "TikTok Pte. Ltd.",
@@ -11838,6 +13173,63 @@
    ]
   },
   {
+   "packageName": "com.usaa.mobile.android.usaa",
+   "name": "USAA Mobile",
+   "developer": "USAA",
+   "group": "Banking and finance",
+   "color": "#00365B",
+   "domain": "usaa.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 1,
+    "ads": null,
+    "loc": null,
+    "content": 1,
+    "sens": 1,
+    "ret": null,
+    "ai": null
+   },
+   "noOptOut": [],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it doesn't share your information with outside companies for their marketing. It shares with USAA affiliates, which you can limit.",
+    "ads": "The privacy notice doesn't cover online or in-app advertising.",
+    "loc": "The label lists optional precise location used for personalization and fraud prevention, but the notice doesn't mention location.",
+    "content": "Can access optional contacts, photos, files and voice recordings, per the label.",
+    "sens": "Collects Social Security numbers, income, credit history and insurance claims, as banks and insurers must.",
+    "ret": "The notice doesn't say how long information is kept.",
+    "ai": "The notice doesn't say whether your data trains AI."
+   },
+   "optOutSteps": {
+    "sell": "usaa.com/optout or call 800-531-7154."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "USAA privacy choices",
+      "url": "https://www.usaa.com/optout"
+     }
+    ],
+    "email": [],
+    "phone": "800-531-7154",
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "USAA Privacy Promise (revised 3/2024)",
+     "url": "https://www.usaa.com/privacy/promise"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.usaa.mobile.android.usaa&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing, per the label. Collects app activity, device IDs, and optional location, contacts, name, contact details, payment and credit info, photos, files and voice recordings.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
    "packageName": "com.venmo",
    "name": "Venmo",
    "developer": "PayPal, Inc.",
@@ -12036,6 +13428,68 @@
    "breaches": []
   },
   {
+   "packageName": "com.vrbo.android",
+   "name": "Vrbo",
+   "developer": "Vrbo (Expedia Group)",
+   "group": "Maps and travel",
+   "color": "#1C4695",
+   "domain": "vrbo.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 2,
+    "content": 2,
+    "sens": 1,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [
+    "content"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Discloses personal data to targeted advertising partners, which it says may be considered sharing under California law. The label says nothing is shared.",
+    "ads": "Delivers targeted advertising based on your profile and identifiers, and lets ad platforms build lookalike audiences. The label lists your name, email and emails as used for advertising.",
+    "loc": "Collects exact, real-time location with your consent. The label lists location as optional and not shared.",
+    "content": "Collects your emails and in-app messages, and optional photos, videos and calendar events, per the label.",
+    "sens": "Uses sensitive data such as health or accessibility needs only for the purpose it was collected.",
+    "ret": "Keeps data based on your relationship, legal duties and other criteria. No fixed periods.",
+    "ai": "Uses AI and machine learning for pricing, fraud, chatbots and recommendations, but doesn't say whether your data trains models."
+   },
+   "optOutSteps": {
+    "sell": "Vrbo Help Center > Privacy > Privacy Request Form > opt out of sharing.",
+    "ads": "Vrbo Privacy Request Form; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "loc": "Phone: Settings > Apps > Vrbo > Permissions > Location > Don't allow.",
+    "ret": "Vrbo Privacy Request Form > Delete my data."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "Expedia Group privacy rights",
+      "url": "https://legal.expediagroup.com/privacy/privacy-rights"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "Vrbo Privacy Statement (last updated 11-03-2026)",
+     "url": "https://www.vrbo.com/legal/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.vrbo.android&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing, per the label. Collects name, email, messages, emails, purchases and app activity for advertising, plus optional photos, calendar, location and browsing history.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
    "packageName": "com.usablenet.mobile.walgreen",
    "name": "Walgreens",
    "developer": "Walgreens Co.",
@@ -12227,6 +13681,68 @@
     }
    ],
    "dataSafety": "Shares device IDs for analytics and advertising. Collects precise location, searches and address for advertising.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.webmd.android",
+   "name": "WebMD",
+   "developer": "WebMD, LLC",
+   "group": "Health and fitness",
+   "color": "#00577D",
+   "domain": "webmd.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 2,
+    "ads": 3,
+    "loc": 1,
+    "content": 1,
+    "sens": 2,
+    "ret": 1,
+    "ai": null
+   },
+   "noOptOut": [
+    "sens"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Works with ad networks that show you targeted ads on WebMD and other sites, and with data firms like LiveRamp. The label says nothing is shared.",
+    "ads": "Uses cookie-based targeted advertising on WebMD and on other websites, with partners including Google and Meta.",
+    "loc": "Uses only city, state and zip code from your IP address.",
+    "content": "Uses optional photos, per the label.",
+    "sens": "The symptom checker asks for health information, and logs record what you search and read. The policy doesn't say whether health data reaches advertisers.",
+    "ret": "Keeps information while your account is active or as needed. No fixed periods.",
+    "ai": "Refers to a separate AI privacy supplement, and doesn't say here whether your data trains AI."
+   },
+   "optOutSteps": {
+    "sell": "optout.aboutads.info and liveramp.com/opt_out.",
+    "ads": "WebMD AdChoices; optout.aboutads.info; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "loc": "Phone: Settings > Apps > WebMD > Permissions > Location > Don't allow.",
+    "ret": "customercare.webmd.com > Contact Us."
+   },
+   "contacts": {
+    "web": [
+     {
+      "label": "WebMD privacy policy",
+      "url": "https://www.webmd.com/about-webmd-policies/about-privacy-policy"
+     }
+    ],
+    "email": [],
+    "phone": null,
+    "gpc": false
+   },
+   "sources": [
+    {
+     "title": "WebMD Privacy Policy (effective December 1, 2026)",
+     "url": "https://www.webmd.com/about-webmd-policies/about-privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.webmd.android&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing, per the label. Collects app activity and searches for personalization, plus optional health info, email and photos.",
    "breachesChecked": true,
    "breaches": []
   },
@@ -12651,6 +14167,67 @@
     }
    ],
    "dataSafety": "Shares device IDs, email and phone number for advertising. Collects payment info, purchase history, address, precise location, search history and app activity, partly for advertising.",
+   "breachesChecked": true,
+   "breaches": []
+  },
+  {
+   "packageName": "com.hualai",
+   "name": "Wyze",
+   "developer": "Wyze Labs Inc.",
+   "group": "Utilities",
+   "color": "#1DF0BB",
+   "domain": "wyze.com",
+   "icon": null,
+   "checked": "Dec 16, 2026",
+   "grades": {
+    "sell": 3,
+    "ads": 3,
+    "loc": 2,
+    "content": 2,
+    "sens": 2,
+    "ret": 1,
+    "ai": 2
+   },
+   "noOptOut": [
+    "content",
+    "sens"
+   ],
+   "quotes": {},
+   "reasons": {
+    "sell": "Says it sells personal information, including to ad networks. Honors Global Privacy Control. The label says nothing is shared.",
+    "ads": "Shares your identifiers and online activity with ad networks. The label lists your user ID and phone number as used for advertising.",
+    "loc": "Collects precise location with consent. The label lists it as optional, used for personalization.",
+    "content": "Stores video and images from your cameras, and accesses contacts and texts, per the label.",
+    "sens": "Stores face measurements from camera footage for face recognition, and says it doesn't sell them.",
+    "ret": "Deletes unnamed faces after 30 days and accounts after three years of inactivity. Video follows your storage settings.",
+    "ai": "Uses your camera footage to train its models if you consent to Descriptive Alerts."
+   },
+   "optOutSteps": {
+    "sell": "Turn on Global Privacy Control, or use Your Privacy Choices on wyze.com.",
+    "ads": "wyze.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID.",
+    "loc": "Phone: Settings > Apps > Wyze > Permissions > Location > Don't allow.",
+    "ret": "Email privacy@wyze.com to request deletion.",
+    "ai": "Wyze app: leave Descriptive Alerts off."
+   },
+   "contacts": {
+    "web": [],
+    "email": [
+     "privacy@wyze.com"
+    ],
+    "phone": null,
+    "gpc": true
+   },
+   "sources": [
+    {
+     "title": "Wyze Privacy Policy (effective May 19, 2026)",
+     "url": "https://www.wyze.com/policies/privacy-policy"
+    },
+    {
+     "title": "Google Play data safety label",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.hualai&hl=en_US"
+    }
+   ],
+   "dataSafety": "Shares nothing, per the label. Collects camera videos, voice recordings, contacts, texts, installed apps, email, user IDs and phone number (used for advertising), plus optional precise location, health info and photos.",
    "breachesChecked": true,
    "breaches": []
   },

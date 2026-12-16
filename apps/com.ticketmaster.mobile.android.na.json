@@ -1,0 +1,83 @@
+{
+ "packageName": "com.ticketmaster.mobile.android.na",
+ "name": "Ticketmaster",
+ "developer": "Ticketmaster (Live Nation)",
+ "group": "Entertainment",
+ "color": "#026CDF",
+ "domain": "ticketmaster.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Ticketmaster Privacy Policy (last updated November 30, 2026)",
+   "url": "https://privacy.ticketmaster.com/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.ticketmaster.mobile.android.na&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares purchase history, email, address, phone number and searches for advertising. Collects device IDs and app activity, plus optional name, contact details and payment info.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Marks your name, contact details, purchases and device data as sold, including to data brokers. Honors Global Privacy Control for that browser only.",
+   "optOut": "Turn on Global Privacy Control, use the Do Not Sell or Share My Information form, or call 855-663-0150."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses advertising cookies and partner data, such as age range and event interests, to tailor ads. The label lists your purchases, contact details and searches as shared for advertising.",
+   "optOut": "Ticketmaster cookie settings; Do Not Sell or Share form; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects GPS and Wi-Fi location for features like nearby events, and says it doesn't sell it.",
+   "optOut": "Phone: Settings > Apps > Ticketmaster > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects health details for accessibility requests with your consent, and biometrics only where needed for services or required by law."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Deletes closed accounts within 90 days and accounts inactive for 7 years, but keeps purchase records for tax purposes.",
+   "optOut": "Email privacy@ticketmaster.com to delete your account."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@ticketmaster.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [
+   {
+    "id": "ca:ticketmaster:06/27/2024",
+    "date": "2024-04",
+    "title": "Ticketmaster (third-party cloud database)",
+    "accounts": "Not stated",
+    "data": "Names, contact details, encrypted payment card details",
+    "kind": "vendor",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Ticketmaster%20LLC"
+   }
+  ],
+  "checked": "2026-12-16",
+  "ignored": [
+   {
+    "id": "wa:17223",
+    "why": "Same incident as the California filing"
+   }
+  ]
+ }
+}

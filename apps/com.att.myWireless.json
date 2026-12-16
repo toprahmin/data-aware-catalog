@@ -1,0 +1,90 @@
+{
+ "packageName": "com.att.myWireless",
+ "name": "myAT&T",
+ "developer": "AT&T",
+ "group": "Utilities",
+ "color": "#009FDB",
+ "domain": "att.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "AT&T Privacy Notice (last updated October 15, 2026)",
+   "url": "https://about.att.com/privacy/privacy-notice.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.att.myWireless&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for app features and account management. Collects optional approximate and precise location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it shares information in ways some state laws may treat as a sale. Honors Global Privacy Control and says it doesn't sell sensitive data.",
+   "optOut": "Turn on Global Privacy Control, or use att.com/PrivacyChoices."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Enrolls you automatically in its Personalized advertising program, which gives identifiers to outside ad companies. Personalized Plus, which is opt-in, adds precise location and call records.",
+   "optOut": "att.com/PrivacyChoices > turn off Personalized advertising."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Your phone's location comes from cell towers and Wi-Fi. AT&T shares it with mapping apps only with consent, and uses precise location for ads only if you opt in to Personalized Plus.",
+   "optOut": "Phone: Settings > Apps > myAT&T > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Holds records of the services you use, covered by phone privacy rules. Biometrics are covered by a separate notice."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed for business, tax or legal purposes. No fixed periods.",
+   "optOut": "att.com/PrivacyChoices."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Uses automated decision-making such as AI for advertising, but doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "AT&T privacy choices",
+    "url": "https://www.att.com/PrivacyChoices"
+   },
+   {
+    "label": "AT&T phone records opt-out",
+    "url": "https://www.att.com/cpni/optout"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [
+   {
+    "id": "ca:at and t:04/09/2024",
+    "date": "2024-04",
+    "title": "AT&T (customer data set leaked online)",
+    "accounts": "About 73 million current and former customers",
+    "data": "Names, addresses, phone numbers, dates of birth, Social Security numbers, account numbers",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=AT%26T%20Inc."
+   }
+  ],
+  "checked": "2026-12-16",
+  "ignored": [
+   {
+    "id": "wa:16688",
+    "why": "Same incident as the California filing"
+   }
+  ]
+ }
+}

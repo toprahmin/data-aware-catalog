@@ -1,0 +1,77 @@
+{
+ "packageName": "com.vzw.hss.myverizon",
+ "name": "My Verizon",
+ "developer": "Verizon",
+ "group": "Utilities",
+ "color": "#EE0000",
+ "domain": "verizon.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Verizon Privacy Policy",
+   "url": "https://www.verizon.com/about/privacy/full-privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.vzw.hss.myverizon&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects name, contact details, installed apps, app activity, device IDs, and optional precise location, contacts, texts, call recordings, payment and credit info.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says some of its activities since 2024 may be considered selling or sharing under state law. Honors Global Privacy Control. The label says nothing is shared.",
+   "optOut": "Turn on Global Privacy Control, or use verizon.com/privacy/your-privacy-choices."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Enrolls postpaid customers in Custom Experience by default, which uses the websites and apps you visit to personalize marketing. Custom Experience Plus, which is opt-in, also uses location and call records.",
+   "optOut": "verizon.com/privacy/your-privacy-choices > turn off Custom Experience."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects cell tower location and, with permission, GPS and Wi-Fi location. Uses network location for marketing personalization in its opt-in program.",
+   "optOut": "Phone: Settings > Apps > My Verizon > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Can access optional contacts, texts and calendar events, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects government ID numbers and uses voice and opt-in face recognition for account security. Health data is covered by a separate notice."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps records as long as needed for legal, tax, audit and security purposes. No fixed periods.",
+   "optOut": "Verizon Privacy Dashboard at verizon.com/privacy/your-data."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Trains machine learning models on information about you to predict interests and deliver marketing. Says it doesn't use personal information to train large language models."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Verizon privacy choices",
+    "url": "https://www.verizon.com/privacy/your-privacy-choices"
+   }
+  ],
+  "email": [],
+  "gpc": true
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16",
+  "ignored": [
+   {
+    "id": "ca:verizon communications:02/05/2024",
+    "why": "Employee data accessed by an insider, not customer data"
+   }
+  ]
+ }
+}

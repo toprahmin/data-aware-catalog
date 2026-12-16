@@ -1,0 +1,68 @@
+{
+ "packageName": "com.southwestairlines.mobile",
+ "name": "Southwest Airlines",
+ "developer": "Southwest Airlines",
+ "group": "Maps and travel",
+ "color": "#304CB2",
+ "domain": "southwest.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Southwest Airlines Privacy Policy (March 30, 2026)",
+   "url": "https://www.southwest.com/about-southwest/terms-and-conditions/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.southwestairlines.mobile&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, user IDs, address, phone number, precise location, health info, payment info and app activity, with name, email and IDs shared for advertising. Collects the same plus purchases and messages.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it sells personal information to third parties for valuable consideration and offers a Do Not Sell or Share link. The label lists your name, email and user IDs as shared for advertising.",
+   "optOut": "southwest.com > Do Not Sell or Share My Personal Information (link at the bottom of the page)."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Has third parties serve and retarget ads to you across the internet. The label lists your name, email and IDs as shared for advertising.",
+   "optOut": "optout.aboutads.info; southwest.com cookie opt-out; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location to verify where you are and show local content. The label lists precise location as shared for app features and personalization.",
+   "optOut": "Phone: Settings > Apps > Southwest > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects health details such as wheelchair needs and government ID numbers. Face and fingerprint unlock stays on your phone."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as reasonably necessary and as the law requires. No fixed periods.",
+   "optOut": "Email Southwest.Privacy@wnco.com to request deletion."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Lists training machine learning and AI systems among the uses of your information. No opt-out is described."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "Southwest.Privacy@wnco.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

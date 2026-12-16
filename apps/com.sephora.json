@@ -1,0 +1,65 @@
+{
+ "packageName": "com.sephora",
+ "name": "Sephora",
+ "developer": "Sephora USA, Inc.",
+ "group": "Shopping",
+ "color": "#000000",
+ "domain": "sephora.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Sephora Privacy Policy (last updated August 13, 2026)",
+   "url": "https://www.sephora.com/beauty/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.sephora&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, user IDs and device IDs for advertising. Collects device IDs, plus optional name, email, searches, purchases, payment info, photos and messages.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says some tracking may count as a sale or sharing, with advertisers, analytics firms and social networks. Honors Global Privacy Control.",
+   "optOut": "Turn on Global Privacy Control, or use Your Privacy Choices on sephora.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "The label lists your name, email and IDs as shared for advertising, and Sephora works with shoppable-ad platforms.",
+   "optOut": "sephora.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says precise location may be shared in ways that count as a sale, but the label lists no location data."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses optional photos you add, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects skin tone and type. Says it doesn't store health information."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information as long as needed for its purposes. No fixed periods.",
+   "optOut": "Email yourprivacyrights@sephora.com or call 1-877-SEPHORA."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Uses AI to provide and improve services, but doesn't say whether your data trains models."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "yourprivacyrights@sephora.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

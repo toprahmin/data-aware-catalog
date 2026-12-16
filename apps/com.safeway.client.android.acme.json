@@ -1,0 +1,73 @@
+{
+ "packageName": "com.safeway.client.android.acme",
+ "name": "ACME Markets",
+ "developer": "Albertsons Companies",
+ "group": "Shopping",
+ "color": "#E2231A",
+ "domain": "acmemarkets.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Albertsons Companies Privacy Policy (last updated September 16, 2026)",
+   "url": "https://www.albertsonscompanies.com/policies-and-disclosures/privacy-policy/default.aspx"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.safeway.client.android.acme&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects only optional crash logs and diagnostics, per the label, though the policy describes collecting purchases, location and loyalty data.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Albertsons, which runs ACME, says it shares personal data with advertisers, marketing partners and platforms, which California law treats as sharing. It honors Global Privacy Control. The label says nothing is shared.",
+   "optOut": "Turn on Global Privacy Control, or use the opt-out form under Privacy Choices & Rights on albertsonscompanies.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Works with outside brands and ad partners to show you ads based on your shopping data, including through its own retail ad network.",
+   "optOut": "albertsonscompanies.com > Privacy Choices & Rights > opt out of targeted advertising; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says the app collects real-time location when location services are on, and in-store Wi-Fi can track your phone's location. The label lists no location data."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Handles pharmacy records under health privacy law, collects health data for its wellness program with consent, and says store cameras may use facial recognition in some states."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps ID scans for 60 days and other data as long as needed for its purposes. No other fixed periods.",
+   "optOut": "Email privacyoffice@albertsons.com or call (877) 251-6559 to request deletion."
+  },
+  "ai": {
+   "level": 3,
+   "reason": "Lists developing, training and testing AI and machine learning among the uses of your data. No opt-out is described."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Albertsons privacy policy",
+    "url": "https://www.albertsonscompanies.com/policies-and-disclosures/privacy-policy/default.aspx"
+   }
+  ],
+  "email": [
+   "privacyoffice@albertsons.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "sens",
+  "ai"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}
