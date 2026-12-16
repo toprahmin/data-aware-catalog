@@ -2,6 +2,36 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "edpb:61fecd729555",
+   "code": "61fec",
+   "date": "2026-12-16",
+   "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+   "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+   "source": "European Data Protection Board",
+   "kind": "new-law",
+   "summary": "European Data Protection Board announced: EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal. Open the full story for the details and who it applies to.",
+   "regions": [
+    "EU"
+   ],
+   "apps": [],
+   "excerpt": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general application or producing effects in more than one Member State. The Opinion addresses scenarios in which d"
+  },
+  {
+   "id": "bleeping:795c2344da19",
+   "code": "795c2",
+   "date": "2026-12-16",
+   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+   "source": "BleepingComputer",
+   "kind": "security",
+   "summary": "BleepingComputer reports: Webinar: How browser-based attacks bypass traditional security defenses. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.nordvpn.android"
+   ],
+   "excerpt": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]"
+  },
+  {
    "id": "databreaches:c3713fe3655f",
    "code": "c3713",
    "date": "2026-12-13",
