@@ -31,6 +31,13 @@ class Matching(unittest.TestCase):
         self.assertEqual(match("Target customers' card data exposed"), ["com.target.ui"])
         self.assertEqual(match("Character.AI chats exposed in leak"), ["ai.character.app"])
 
+    def test_missed_stories_now_match(self):
+        self.assertEqual(match("Vulnerability Exploited in Chrome Among 347 Fixed by Apple"), ["com.android.chrome"])
+        self.assertEqual(match("US banks are sharing Social Security numbers with advertising giants Reddit and X"), ["com.twitter.android"])
+        self.assertEqual(match("Google fixes Authenticator bug that locked iPhone users out of their accounts"), ["com.google.android.apps.authenticator2"])
+        self.assertEqual(match("Windows x86 builds get a Microsoft patch for Teams-style apps"), [])
+        self.assertTrue(collect_news.PRIVACY_WORDS.search("banks are sharing Social Security numbers"))
+
     def test_app_named_in_story_still_matches(self):
         self.assertEqual(match("Italy fines Meta 805 million over Facebook reading phone galleries"), ["com.facebook.katana"])
         self.assertIn("com.ringapp", match("Hackers accessed Ring camera feeds"))

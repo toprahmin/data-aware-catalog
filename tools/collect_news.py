@@ -50,7 +50,8 @@ MAX_SEEN = 5000
 PRIVACY_WORDS = re.compile(
     r"\b(privacy|personal (data|information)|data protection|data broker|GDPR|CCPA|COPPA|"
     r"tracking|surveillance|location data|biometric|data breach|breach|consumer data|"
-    r"children'?s (online|data)|targeted advertising|cookies?|facial recognition)\b",
+    r"children'?s (online|data)|targeted advertising|cookies?|facial recognition|social security numbers?|"
+    r"trackers?|tracking pixels?|sells? (your |users'? |customers'? )?data|shar(e|es|ed|ing) (your |users'? |customers'? )?data)\b",
     re.I,
 )
 SECURITY_WORDS = re.compile(
@@ -64,7 +65,7 @@ GENERIC_NAMES = {
     "venmo pay", "weather", "news", "gmail", "phone", "contacts", "camera", "clock", "calendar",
     "wallet", "keep", "home", "life", "duo", "meet", "chrome", "edge", "outlook", "threads", "x",
     "wish", "hinge", "weather", "among", "block", "chick", "fetch", "king", "line", "match", "ring",
-    "shop", "snap", "target", "character", "tile", "lime", "opera", "clue", "flo", "pluto", "libby", "zoom", "discord", "telegram", "temu", "shein", "uber", "lyft",
+    "shop", "snap", "apple", "target", "character", "tile", "lime", "opera", "clue", "flo", "pluto", "libby", "zoom", "discord", "telegram", "temu", "shein", "uber", "lyft",
 }
 # Generic names above that are still distinctive enough in a security headline.
 DISTINCT_ANYWAY = {"discord", "telegram", "temu", "shein", "uber", "lyft", "zoom", "hinge", "gmail", "outlook", "chrome", "venmo"}
@@ -73,6 +74,8 @@ EXTRA_ALIASES = {
     "com.instagram.barcelona": ["threads app", "meta threads", "instagram threads"],
     "com.opera.browser": ["opera browser", "opera gx", "opera software"],
     "com.ringapp": ["ring doorbell", "ring doorbells", "ring camera", "ring cameras", "amazon ring", "ring app"],
+    "com.android.chrome": ["chrome"],
+    "com.twitter.android": ["musk s x", "on x", "x users", "x accounts", "x s", "and x", "x and", "x formerly twitter"],
     "com.target.ui": ["target stores", "target store", "target app", "target circle", "target customers"],
     "com.thetileapp.tile": ["tile tracker", "tile trackers", "tile bluetooth", "life360 tile"],
     "jp.naver.line.android": ["line messenger", "line app", "line yahoo", "ly corporation", "naver line"],
@@ -205,9 +208,36 @@ def app_aliases():
     return {pkg: sorted(n for n in names if len(owners[n]) == 1 or own.get(pkg) == n) for pkg, names in out.items()}
 
 
+def app_pairs():
+    """Apps named "<Company> <Product>" also match when a story names both words apart,
+    as in "Google fixes Authenticator bug". Ordinary-word products (Teams, Maps) don't count."""
+    out = {}
+    for path in sorted(glob.glob(os.path.join(RECORDS, "*.json"))):
+        with open(path, encoding="utf-8") as f:
+            r = json.load(f)
+        app = norm(r["name"].split(":")[0].split("-")[0]).split()
+        company = norm(r["developer"]).split()[:1]
+        if len(app) == 2 and company and app[0] == company[0]:
+            product = app[1]
+            if len(product) >= 4 and product not in GENERIC_NAMES and product not in PAIR_STOP:
+                out[r["packageName"]] = (app[0], product)
+    return out
+
+
+# Second words that are ordinary English or half of a two-word company name (Taco Bell, Home Depot).
+PAIR_STOP = {"word", "health", "translate", "honors", "lite", "business", "workplace", "eats", "depot", "bell",
+             "fargo", "channel", "outlook", "excel", "pay", "plus", "music", "news", "home", "maps"}
+PAIRS = None
+
+
 def related_apps(text, aliases):
+    global PAIRS
+    if PAIRS is None:
+        PAIRS = app_pairs()
     t = " " + norm(text) + " "
-    return sorted(pkg for pkg, names in aliases.items() if any(f" {n} " in t for n in names))
+    found = {pkg for pkg, names in aliases.items() if any(f" {n} " in t for n in names)}
+    found |= {pkg for pkg, (company, product) in PAIRS.items() if f" {company} " in t and f" {product} " in t}
+    return sorted(found)
 
 
 def guess_kind(feed, text):
@@ -289,7 +319,7 @@ def main():
             # company named in passing deep in an article doesn't tag the story.
             apps = related_apps(f"{title}. {desc[:400]}", aliases)
             if feed["kind"] == "security":
-                if not apps or not SECURITY_WORDS.search(body):
+                if not apps or not (SECURITY_WORDS.search(body) or PRIVACY_WORDS.search(body)):
                     continue
             elif feed.get("filter") and not PRIVACY_WORDS.search(body):
                 continue

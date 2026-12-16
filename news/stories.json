@@ -330,6 +330,36 @@
     "US"
    ],
    "apps": []
+  },
+  {
+   "id": "2026-12-banks-share-ssns-with-reddit-and-x",
+   "date": "2026-12-03",
+   "kind": "breach",
+   "title": "US banks sent account applicants' Social Security numbers to Reddit and X",
+   "summary": "Researchers found ad tracking code on several US banks' online application forms sending applicants' Social Security numbers, driver's license numbers, emails and phone numbers to advertising companies, including Reddit and X, even when the form wasn't submitted. The data was hashed, which is easy to reverse for Social Security numbers. Only one of eight banks contacted removed the code.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+   "regions": [
+    "US"
+   ],
+   "apps": [
+    "com.twitter.android"
+   ]
+  },
+  {
+   "id": "2026-12-google-authenticator-ios-lockout",
+   "date": "2026-12-01",
+   "kind": "security",
+   "title": "Google fixes Authenticator update that locked some iPhone users out",
+   "summary": "A Google Authenticator update for iPhone crashed on launch for some users, leaving them without the two-factor codes they need to sign in elsewhere. Google stopped the rollout, released a fix and said saved codes were not lost. The bug was reported in the iPhone app; Android wasn't mentioned.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+   "regions": [
+    "GLOBAL"
+   ],
+   "apps": [
+    "com.google.android.apps.authenticator2"
+   ]
   }
  ]
 }
