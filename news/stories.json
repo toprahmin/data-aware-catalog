@@ -360,6 +360,20 @@
    "apps": [
     "com.google.android.apps.authenticator2"
    ]
+  },
+  {
+   "id": "2026-12-vulnerability-exploited-in-chrome-among-347",
+   "code": "fa5dc",
+   "date": "2026-12-15",
+   "kind": "security",
+   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+   "summary": "SecurityWeek reports: Vulnerability Exploited in Chrome Among 347 Fixed by Apple. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+   "regions": [],
+   "apps": [
+    "com.android.chrome"
+   ]
   }
  ]
 }
