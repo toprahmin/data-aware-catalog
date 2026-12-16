@@ -12,7 +12,7 @@
    "summary": "SecurityWeek reports: Vulnerability Exploited in Chrome Among 347 Fixed by Apple. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
    "regions": [],
    "apps": [
-    "com.shazam.android"
+    "com.android.chrome"
    ],
    "excerpt": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek ."
   },
