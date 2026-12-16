@@ -374,6 +374,20 @@
    "apps": [
     "com.android.chrome"
    ]
+  },
+  {
+   "id": "2026-12-noyb-takes-luxembourgish-and-austrian-dpas-to",
+   "code": "911e4",
+   "date": "2026-12-15",
+   "kind": "enforcement",
+   "title": "noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon",
+   "summary": "noyb announced: noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon. Open the full story for the details and who it applies to.",
+   "source": "noyb",
+   "url": "https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon",
+   "regions": [
+    "EU"
+   ],
+   "apps": []
   }
  ]
 }
