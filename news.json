@@ -30,6 +30,32 @@
    "apps": []
   },
   {
+   "id": "2026-12-medical-student-fined-eur-20-000-for-unlawful",
+   "date": "2026-12-15",
+   "kind": "enforcement",
+   "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+   "summary": "European Data Protection Board announced: Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request. Open the full story for the details and who it applies to.",
+   "source": "European Data Protection Board",
+   "url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+   "regions": [
+    "EU"
+   ],
+   "apps": []
+  },
+  {
+   "id": "2026-12-calprivacy-continues-trend-of-strong",
+   "date": "2026-12-15",
+   "kind": "enforcement",
+   "title": "CalPrivacy Continues Trend of Strong Enforcement Against Data Brokers",
+   "summary": "California Privacy Protection Agency announced: CalPrivacy Continues Trend of Strong Enforcement Against Data Brokers. Open the full story for the details and who it applies to.",
+   "source": "California Privacy Protection Agency",
+   "url": "https://privacy.ca.gov/2026/12/calprivacy-continues-trend-of-strong-enforcement-against-data-brokers/",
+   "regions": [
+    "US-CA"
+   ],
+   "apps": []
+  },
+  {
    "id": "2026-12-hackers-reportedly-breach-us-cyber-command",
    "date": "2026-12-11",
    "kind": "breach",
