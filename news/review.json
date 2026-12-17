@@ -2,6 +2,51 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "the-record:20121af2d2fe",
+   "code": "20121",
+   "date": "2026-12-17",
+   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+   "url": "https://therecord.media/belarus-silver-fox-china-malware",
+   "source": "The Record",
+   "kind": "security",
+   "summary": "The Record reports: Suspected Chinese hackers use Telegram to target organization in Belarus. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "org.telegram.messenger"
+   ],
+   "excerpt": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia."
+  },
+  {
+   "id": "databreaches:12f843770a7f",
+   "code": "12f84",
+   "date": "2026-12-17",
+   "title": "Alberta government hit by cyberattack, personal data accessed: minister",
+   "url": "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/",
+   "source": "DataBreaches.net",
+   "kind": "security",
+   "summary": "DataBreaches.net reports: Alberta government hit by cyberattack, personal data accessed: minister. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.twitter.android"
+   ],
+   "excerpt": "Jennifer Keiller reports: The Alberta government is investigating after a cyberattack hit its information technology systems, Technology and Innovation Minister Nate Glubish posted on X Wednesday. “We are working to assess the full scope and impact of this incident and are aware that, unfortunately, some personal information of Albertans was accessed,” the minister wrote. The..."
+  },
+  {
+   "id": "bleeping:6183de788c54",
+   "code": "6183d",
+   "date": "2026-12-17",
+   "title": "TikTok fined $2 bilion in Europe over addictive design",
+   "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "source": "BleepingComputer",
+   "kind": "breach",
+   "summary": "BleepingComputer reports: TikTok fined $2 bilion in Europe over addictive design. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.zhiliaoapp.musically"
+   ],
+   "excerpt": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]"
+  },
+  {
    "id": "edpb:61fecd729555",
    "code": "61fec",
    "date": "2026-12-16",
@@ -30,6 +75,21 @@
     "com.nordvpn.android"
    ],
    "excerpt": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]"
+  },
+  {
+   "id": "ca-ag:8b0c5d447330",
+   "code": "8b0c5",
+   "date": "2026-12-15",
+   "title": "Dachshund Through the Snow: Attorney General Bonta Highlights Safe Holiday Giving and Pet Affordability, Volunteers with Muttville Senior Dog Rescue",
+   "url": "https://oag.ca.gov/news/press-releases/dachshund-through-snow-attorney-general-bonta-highlights-safe-holiday-giving-and",
+   "source": "California Attorney General",
+   "kind": "enforcement",
+   "summary": "California Attorney General announced: Dachshund Through the Snow: Attorney General Bonta Highlights Safe Holiday Giving and Pet Affordability, Volunteers with Muttville Senior Dog Rescue. Open the full story for the details and who it applies to.",
+   "regions": [
+    "US-CA"
+   ],
+   "apps": [],
+   "excerpt": "December 16, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov SAN FRANCISCO — California Attorney General Rob Bonta today joined Muttville Senior Dog Rescue, an organization that rescues senior dogs and helps to find them forever homes, to underscore how Californians can donate safely and avoid scams this holiday season. Day in and day out, California charities provide critical assistance to"
   },
   {
    "id": "databreaches:c3713fe3655f",
