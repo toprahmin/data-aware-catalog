@@ -1,0 +1,65 @@
+{
+ "packageName": "com.dollargeneral.android",
+ "name": "Dollar General",
+ "developer": "Dollar General Corporation",
+ "group": "Shopping",
+ "color": "#FFC72C",
+ "domain": "dollargeneral.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Dollar General Privacy Policy (last modified January 1, 2026)",
+   "url": "https://www.dollargeneral.com/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.dollargeneral.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares app activity and searches for advertising, and crash logs for analytics. Collects device IDs, name, email, phone number, purchases and searches, plus optional payment info, address, emails and texts.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Lists advertising partners as receiving personal information it sells and shares for targeted advertising. Honors Global Privacy Control.",
+   "optOut": "Turn on Global Privacy Control, or use Your Privacy Choices on dollargeneral.com."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Works with outside ad companies and runs its own ad network, DG Media Network. The label lists your app activity and searches as shared for advertising.",
+   "optOut": "dollargeneral.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says it may collect your device's location and in-store location, but the label lists no location data."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Collects optional emails and texts, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects ID numbers and precise location, which it counts as sensitive, and says it doesn't sell them."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as needed or permitted for its purposes. No fixed periods.",
+   "optOut": "Email privacypolicy@dollargeneral.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacypolicy@dollargeneral.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

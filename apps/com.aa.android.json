@@ -1,0 +1,84 @@
+{
+ "packageName": "com.aa.android",
+ "name": "American Airlines",
+ "developer": "American Airlines, Inc.",
+ "group": "Maps and travel",
+ "color": "#0078D2",
+ "domain": "aa.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "American Airlines Privacy Policy (updated March 12, 2026)",
+   "url": "https://www.aa.com/i18n/customer-service/support/privacy-policy.jsp"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.aa.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares in-app search history for advertising and personalization. Collects name, contact details, payment info, health info, photos, files, web browsing and search history (used for advertising), device IDs, and optional location and messages.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Shares personal information with third parties for their own purposes, and lets you ask it to stop. The label lists your in-app searches as shared for advertising.",
+   "optOut": "aa.com/privacy/optOut."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Lets third parties collect your browsing to show you interest-based ads across sites and devices. The label lists your web browsing and search history as used for advertising.",
+   "optOut": "aa.com/privacy/optOut; optout.aboutads.info; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects your phone's location if you allow it, to provide services and for advertising. The label lists location as optional and not shared.",
+   "optOut": "Phone: Settings > Apps > American Airlines > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses photos and documents you add, such as travel documents, per the label."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects health information, such as medical conditions and emergencies, and biometrics if you join a face-scan program. It asks for consent where the law requires."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Generally keeps travel and AAdvantage data for up to seven years after your trip or membership ends. Biometric data is deleted within three years of your last interaction.",
+   "optOut": "aa.com/privacy/optOut, or email privacy@aa.com to request deletion."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "American Airlines privacy choices",
+    "url": "https://www.aa.com/privacy/optOut"
+   }
+  ],
+  "email": [
+   "privacy@aa.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sens"
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "ca:american airlines:01/15/2015",
+    "date": "2014-12",
+    "title": "American Airlines (AAdvantage account break-ins)",
+    "accounts": "About 10,000 accounts",
+    "data": "AAdvantage account login details",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=American%20Airlines%2C%20Inc."
+   }
+  ],
+  "checked": "2026-12-16"
+ }
+}

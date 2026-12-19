@@ -1,0 +1,99 @@
+{
+ "packageName": "com.macys.android",
+ "name": "Macy's",
+ "developer": "Macy's",
+ "group": "Shopping",
+ "color": "#E21A2C",
+ "domain": "macys.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Macy's Notice of Privacy Practices (August 2026)",
+   "url": "https://www.macys.com/customer-service/articles/macys-and-macyscom-notice-of-privacy-practices-2"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.macys.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares name, email, user IDs, address and device IDs for advertising, and app activity for analytics. Collects purchases and searches, plus optional contact details.",
+ "grades": {
+  "sell": {
+   "level": 3,
+   "reason": "Says it may sell personal information, including sensitive and biometric data, and that some sharing counts as a sale. Honors Global Privacy Control.",
+   "optOut": "Turn on Global Privacy Control, or use macysconsumerprivacyportal.com or call 1-800-920-3588."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Shares data with ad companies, social networks and data brokers for matched and interest-based ads. The label lists your name, email, address and IDs as shared for advertising.",
+   "optOut": "macysconsumerprivacyportal.com > Do Not Sell or Share; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The policy says it collects precise location, but the label lists no location data."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects driver's license numbers, ethnic origin and biometrics such as voice and face data, and says it may sell sensitive and biometric data."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as needed under an internal schedule it doesn't publish.",
+   "optOut": "macysconsumerprivacyportal.com."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Says it doesn't use personal information to train large language models, but doesn't say about other AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Macy's privacy portal",
+    "url": "https://macysconsumerprivacyportal.com"
+   }
+  ],
+  "email": [
+   "privacy.master@macys.com"
+  ],
+  "gpc": true
+ },
+ "noOptOut": [
+  "sens"
+ ],
+ "breaches": {
+  "list": [
+   {
+    "id": "wa:10517",
+    "date": "2019-10",
+    "title": "Macy's (checkout page card skimming)",
+    "accounts": "Not stated",
+    "data": "Names, addresses, phone numbers, email addresses, payment card details",
+    "kind": "breach",
+    "source": "Washington Attorney General",
+    "url": "https://www.atg.wa.gov/data-breach-notifications"
+   },
+   {
+    "id": "ca:macy s:07/02/2018",
+    "date": "2018-04",
+    "title": "Macy's (online account break-ins)",
+    "accounts": "Not stated",
+    "data": "Names, addresses, phone numbers, email addresses, dates of birth, saved payment card details",
+    "kind": "breach",
+    "source": "California Attorney General",
+    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Macy%27s%2C%20Inc"
+   }
+  ],
+  "checked": "2026-12-16",
+  "ignored": [
+   {
+    "id": "wa:9578",
+    "why": "Same incident as the California filing"
+   }
+  ]
+ }
+}

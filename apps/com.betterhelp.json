@@ -1,0 +1,69 @@
+{
+ "packageName": "com.betterhelp",
+ "name": "BetterHelp",
+ "developer": "BetterHelp",
+ "group": "Health and fitness",
+ "color": "#397A4A",
+ "domain": "betterhelp.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "BetterHelp Privacy Policy (effective October 14, 2026)",
+   "url": "https://www.betterhelp.com/privacy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.betterhelp&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects therapy messages, contact details, approximate location and app activity, plus optional health info, sexual orientation, beliefs, photos, videos and voice recordings.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it isn't paid for data, but its advertising cookies may count as a sale under California law if you opt in. It says it doesn't give advertisers your name, number or diagnosis.",
+   "optOut": "betterhelp.com/opt_out."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Advertises on other websites and links Google Analytics to Google Ads for app users.",
+   "optOut": "betterhelp.com/opt_out; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses only rough location from your IP address, and says it doesn't use GPS."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your messages, journal entries and worksheets with your therapist."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Holds therapy and treatment records, and may ask about sexual orientation or beliefs to match you with a therapist."
+  },
+  "ret": {
+   "level": 2,
+   "reason": "Keeps data for 3 years after your last login, or 10 years if you started therapy. Non-clinical data is erased within 24 hours of a request, but clinical records stay 10 years.",
+   "optOut": "Email DPO@betterhelp.com to request erasure."
+  },
+  "ai": {
+   "level": 0,
+   "reason": "Says it doesn't use therapy sessions, journals, messages or worksheets to train AI unless you agree."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@betterhelp.com",
+   "DPO@betterhelp.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content",
+  "sens"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

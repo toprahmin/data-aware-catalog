@@ -1,0 +1,66 @@
+{
+ "packageName": "com.acorns.android",
+ "name": "Acorns",
+ "developer": "Acorns",
+ "group": "Banking and finance",
+ "color": "#5CB85C",
+ "domain": "acorns.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Acorns Privacy Policy (effective November 17, 2026)",
+   "url": "https://www.acorns.com/privacy/"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.acorns.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares in-app messages for analytics. Collects name, contact details, payment, purchase and financial info, device IDs, app activity, and optional photos and location.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says it doesn't sell personal information, but its interest-based advertising may count as sharing, and you can opt out.",
+   "optOut": "acorns.com > Your Privacy Choices (link at the bottom of the page)."
+  },
+  "ads": {
+   "level": 2,
+   "reason": "Works with ad companies that use cookies for interest-based ads, and may give them your contact details to find you on their platforms.",
+   "optOut": "acorns.com > Your Privacy Choices; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 2,
+   "reason": "Collects precise location if you allow it, and says it goes only to affiliates and service providers.",
+   "optOut": "Phone: Settings > Apps > Acorns > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses optional photos and content you add, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects Social Security, driver's license and passport numbers and financial account data, as investment apps must."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as needed for its purposes. No fixed periods.",
+   "optOut": "Email privacy@acorns.com to request deletion."
+  },
+  "ai": {
+   "level": 0,
+   "reason": "Says your data won't be used to train AI models, except to build models that personalize content for you within Acorns."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@acorns.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "packageName": "com.alaskaairlines.android",
+ "name": "Alaska Airlines",
+ "developer": "Alaska Airlines",
+ "group": "Maps and travel",
+ "color": "#01426A",
+ "domain": "alaskaair.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "Alaska Airlines Privacy Policy",
+   "url": "https://www.alaskaair.com/content/legal/privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.alaskaairlines.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for advertising, and app activity and crash data for analytics. Collects name, contact details, payment info, approximate and precise location, and app activity.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Says advertising and analytics firms collect identifiers from its sites and apps, which may count as a sale or share under California law. The label lists device IDs as shared for advertising.",
+   "optOut": "alaskaair.com > Cookie Policy > Privacy Preference Center."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Lets advertising companies combine data across sites for their own purposes and to target ads. The label lists device IDs as shared for advertising.",
+   "optOut": "alaskaair.com > Privacy Preference Center; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 3,
+   "reason": "Collects your phone's location depending on your settings, and says it discloses location to measurement partners.",
+   "optOut": "Phone: Settings > Apps > Alaska Airlines > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 0,
+   "reason": "Doesn't access your contacts, photos or messages, per the label."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "Collects health details such as medical needs, and biometrics including face scans for self bag drop and optional fingerprints for lounge access."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as necessary for services, legal obligations and disputes. No fixed periods.",
+   "optOut": "alaskaair.com privacy request form."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The policy doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "Alaska Airlines privacy policy",
+    "url": "https://www.alaskaair.com/content/legal/privacy-policy"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sens"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

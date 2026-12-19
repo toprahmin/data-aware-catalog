@@ -1,4 +1,13 @@
 {
+ "com.alaskaairlines.android": [
+  {
+   "id": "wa:9569",
+   "date": "2017-10",
+   "title": "Alaska Airlines",
+   "source": "Washington Attorney General",
+   "url": "https://www.atg.wa.gov/data-breach-notifications"
+  }
+ ],
  "com.android.chrome": [
   {
    "id": "ca:google:06/29/2017",
@@ -6,6 +15,31 @@
    "title": "Google Inc.",
    "source": "California Attorney General",
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.att.myWireless": [
+  {
+   "id": "ca:at and t:04/23/2015",
+   "date": "2015-04",
+   "title": "AT&T",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=AT%26T"
+  },
+  {
+   "id": "ca:at and t mobility:06/10/2014",
+   "date": "2014-04",
+   "title": "AT&T Mobility, LLC",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=AT%26T%20Mobility%2C%20LLC"
+  }
+ ],
+ "com.chipotle.ordering": [
+  {
+   "id": "ca:chipotle mexican grill:05/26/2017",
+   "date": "2014-03",
+   "title": "Chipotle Mexican Grill, Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Chipotle%20Mexican%20Grill%2C%20Inc."
   }
  ],
  "com.clearchannel.iheartradio.controller": [
@@ -89,6 +123,22 @@
   {
    "id": "ca:google:06/29/2017",
    "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  }
+ ],
+ "com.google.android.apps.magazines": [
+  {
+   "id": "ca:google:06/29/2017",
+   "date": "2016-08",
+   "title": "Google Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
+  },
+  {
+   "id": "ca:google:05/06/2016",
+   "date": "2016-03",
    "title": "Google Inc.",
    "source": "California Attorney General",
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Google%20Inc."
@@ -289,6 +339,38 @@
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=Roku%2C%20Inc."
   }
  ],
+ "com.safeway.client.android.acme": [
+  {
+   "id": "ca:albertsons companies:04/20/2023",
+   "date": "2022-12",
+   "title": "Albertsons Companies, Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Albertsons%20Companies%2C%20Inc."
+  },
+  {
+   "id": "wa:15002",
+   "date": "2022-12",
+   "title": "Albertsons Companies, Inc.",
+   "source": "Washington Attorney General",
+   "url": "https://www.atg.wa.gov/data-breach-notifications"
+  },
+  {
+   "id": "wa:20999",
+   "date": "2025-07",
+   "title": "Albertsons Companies, Inc.",
+   "source": "Washington Attorney General",
+   "url": "https://www.atg.wa.gov/data-breach-notifications"
+  }
+ ],
+ "com.southwestairlines.mobile": [
+  {
+   "id": "ca:southwest airlines:04/20/2018",
+   "date": "2017-10",
+   "title": "Southwest Airlines co.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Southwest%20Airlines%20co."
+  }
+ ],
  "com.target.ui": [
   {
    "id": "ca:target:12/20/2013",
@@ -305,6 +387,29 @@
    "title": "TripAdvisor LLC",
    "source": "California Attorney General",
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=TripAdvisor%20LLC"
+  }
+ ],
+ "com.usaa.mobile.android.usaa": [
+  {
+   "id": "ca:usaa:08/29/2024",
+   "date": "2024-04",
+   "title": "USAA",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=USAA"
+  },
+  {
+   "id": "ca:usaa:06/21/2023",
+   "date": "2022-12",
+   "title": "USAA",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=USAA"
+  },
+  {
+   "id": "wa:15229",
+   "date": "2022-12",
+   "title": "USAA",
+   "source": "Washington Attorney General",
+   "url": "https://www.atg.wa.gov/data-breach-notifications"
   }
  ],
  "com.wbd.stream": [

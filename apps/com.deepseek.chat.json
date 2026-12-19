@@ -1,0 +1,66 @@
+{
+ "packageName": "com.deepseek.chat",
+ "name": "DeepSeek",
+ "developer": "DeepSeek",
+ "group": "Work and productivity",
+ "color": "#4D6BFE",
+ "domain": "deepseek.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "DeepSeek Privacy Policy (Feb 10, 2026)",
+   "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.deepseek.chat&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares device IDs for app features, analytics and security. Collects your chats, email, phone number, approximate location, device IDs and app activity, plus optional files, photos and installed apps.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Says it does not sell personal data or use it for targeted advertising."
+  },
+  "ads": {
+   "level": 0,
+   "reason": "DeepSeek shows no ads and says it doesn't do targeted advertising."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses approximate location from your IP address, and says it won't collect precise location without consent."
+  },
+  "content": {
+   "level": 2,
+   "reason": "Stores your chats and the files and photos you upload, on servers in China."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Says it isn't meant to handle sensitive data, though chats can hold sensitive details you choose to share."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps data as long as you have an account. No fixed periods.",
+   "optOut": "In DeepSeek: Settings > Delete account, or email privacy@deepseek.com."
+  },
+  "ai": {
+   "level": 2,
+   "reason": "Uses your inputs to train its models. You can opt out by emailing DeepSeek.",
+   "optOut": "Email privacy@deepseek.com to opt out of model training."
+  }
+ },
+ "optOut": {
+  "web": [],
+  "email": [
+   "privacy@deepseek.com"
+  ],
+  "gpc": false
+ },
+ "noOptOut": [
+  "content"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

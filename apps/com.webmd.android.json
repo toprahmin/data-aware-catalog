@@ -1,0 +1,71 @@
+{
+ "packageName": "com.webmd.android",
+ "name": "WebMD",
+ "developer": "WebMD, LLC",
+ "group": "Health and fitness",
+ "color": "#00577D",
+ "domain": "webmd.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "WebMD Privacy Policy (effective December 1, 2026)",
+   "url": "https://www.webmd.com/about-webmd-policies/about-privacy-policy"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.webmd.android&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects app activity and searches for personalization, plus optional health info, email and photos.",
+ "grades": {
+  "sell": {
+   "level": 2,
+   "reason": "Works with ad networks that show you targeted ads on WebMD and other sites, and with data firms like LiveRamp. The label says nothing is shared.",
+   "optOut": "optout.aboutads.info and liveramp.com/opt_out."
+  },
+  "ads": {
+   "level": 3,
+   "reason": "Uses cookie-based targeted advertising on WebMD and on other websites, with partners including Google and Meta.",
+   "optOut": "WebMD AdChoices; optout.aboutads.info; Phone: Settings > Google > Ads > Delete advertising ID."
+  },
+  "loc": {
+   "level": 1,
+   "reason": "Uses only city, state and zip code from your IP address.",
+   "optOut": "Phone: Settings > Apps > WebMD > Permissions > Location > Don't allow."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Uses optional photos, per the label."
+  },
+  "sens": {
+   "level": 2,
+   "reason": "The symptom checker asks for health information, and logs record what you search and read. The policy doesn't say whether health data reaches advertisers."
+  },
+  "ret": {
+   "level": 1,
+   "reason": "Keeps information while your account is active or as needed. No fixed periods.",
+   "optOut": "customercare.webmd.com > Contact Us."
+  },
+  "ai": {
+   "level": null,
+   "reason": "Refers to a separate AI privacy supplement, and doesn't say here whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "WebMD privacy policy",
+    "url": "https://www.webmd.com/about-webmd-policies/about-privacy-policy"
+   }
+  ],
+  "email": [],
+  "gpc": false
+ },
+ "noOptOut": [
+  "sens"
+ ],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}

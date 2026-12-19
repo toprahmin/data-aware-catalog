@@ -1,0 +1,67 @@
+{
+ "packageName": "com.usaa.mobile.android.usaa",
+ "name": "USAA Mobile",
+ "developer": "USAA",
+ "group": "Banking and finance",
+ "color": "#00365B",
+ "domain": "usaa.com",
+ "graded": "2026-12-16",
+ "sources": [
+  {
+   "title": "USAA Privacy Promise (revised 3/2024)",
+   "url": "https://www.usaa.com/privacy/promise"
+  },
+  {
+   "title": "Google Play data safety label",
+   "url": "https://play.google.com/store/apps/datasafety?id=com.usaa.mobile.android.usaa&hl=en_US"
+  }
+ ],
+ "dataSafety": "Shares nothing, per the label. Collects app activity, device IDs, and optional location, contacts, name, contact details, payment and credit info, photos, files and voice recordings.",
+ "grades": {
+  "sell": {
+   "level": 1,
+   "reason": "Says it doesn't share your information with outside companies for their marketing. It shares with USAA affiliates, which you can limit.",
+   "optOut": "usaa.com/optout or call 800-531-7154."
+  },
+  "ads": {
+   "level": null,
+   "reason": "The privacy notice doesn't cover online or in-app advertising."
+  },
+  "loc": {
+   "level": null,
+   "reason": "The label lists optional precise location used for personalization and fraud prevention, but the notice doesn't mention location."
+  },
+  "content": {
+   "level": 1,
+   "reason": "Can access optional contacts, photos, files and voice recordings, per the label."
+  },
+  "sens": {
+   "level": 1,
+   "reason": "Collects Social Security numbers, income, credit history and insurance claims, as banks and insurers must."
+  },
+  "ret": {
+   "level": null,
+   "reason": "The notice doesn't say how long information is kept."
+  },
+  "ai": {
+   "level": null,
+   "reason": "The notice doesn't say whether your data trains AI."
+  }
+ },
+ "optOut": {
+  "web": [
+   {
+    "label": "USAA privacy choices",
+    "url": "https://www.usaa.com/optout"
+   }
+  ],
+  "email": [],
+  "gpc": false,
+  "phone": "800-531-7154"
+ },
+ "noOptOut": [],
+ "breaches": {
+  "list": [],
+  "checked": "2026-12-16"
+ }
+}
