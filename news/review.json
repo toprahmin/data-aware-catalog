@@ -2,6 +2,21 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "securityweek:890f0950b343",
+   "code": "890f0",
+   "date": "2026-12-18",
+   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "source": "SecurityWeek",
+   "kind": "breach",
+   "summary": "SecurityWeek reports: In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.google.android.apps.bard"
+   ],
+   "excerpt": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek ."
+  },
+  {
    "id": "edpb:4b15f1f7fddb",
    "code": "4b15f",
    "date": "2026-12-18",
@@ -15,6 +30,21 @@
    ],
    "apps": [],
    "excerpt": "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more critical. The rapid evolution of technology, coupled with geopolitical changes, underscores the need to uphold data protection as a pillar of trust in our interconnected world. Against this backdrop, the European Data Prot"
+  },
+  {
+   "id": "ca-ag:75fcf84c4a77",
+   "code": "75fcf",
+   "date": "2026-12-18",
+   "title": "Attorney General Bonta Demands Wrongfully Withheld Materials Under Epstein Files Transparency Act",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-demands-wrongfully-withheld-materials-under-epstein-files",
+   "source": "California Attorney General",
+   "kind": "enforcement",
+   "summary": "California Attorney General announced: Attorney General Bonta Demands Wrongfully Withheld Materials Under Epstein Files Transparency Act. Open the full story for the details and who it applies to.",
+   "regions": [
+    "US-CA"
+   ],
+   "apps": [],
+   "excerpt": "December 18, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov OAKLAND — California Attorney General Rob Bonta today sent a letter to U.S. Attorney General Todd Blanche to demand that the U.S. Department of Justice (U.S. DOJ) produce all materials in its possession with a connection to California that are subject to required disclosure under the Epstein Files Transparency Act (EFTA). As Calif"
   },
   {
    "id": "the-record:20121af2d2fe",
@@ -152,6 +182,21 @@
     "ai.character.app"
    ],
    "excerpt": "December 17, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov OAKLAND — California Attorney General Rob Bonta joined a coalition of 48 attorneys general in securing significant consumer privacy and artificial intelligence (AI) safety protections as part of the sale in bankruptcy of the assets of AI chatbot platform Character.AI. The terms negotiated by the attorneys general protect minors’ p"
+  },
+  {
+   "id": "ca-ag:43586d8edff6",
+   "code": "43586",
+   "date": "2026-12-17",
+   "title": "Charitable Day in LA: Attorney General Bonta Shares Safe Giving Tips to Avoid Charity Fraud, Volunteers with LA Regional Food Bank",
+   "url": "https://oag.ca.gov/news/press-releases/charitable-day-la-attorney-general-bonta-shares-safe-giving-tips-avoid-charity",
+   "source": "California Attorney General",
+   "kind": "enforcement",
+   "summary": "California Attorney General announced: Charitable Day in LA: Attorney General Bonta Shares Safe Giving Tips to Avoid Charity Fraud, Volunteers with LA Regional Food Bank. Open the full story for the details and who it applies to.",
+   "regions": [
+    "US-CA"
+   ],
+   "apps": [],
+   "excerpt": "December 18, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov LOS ANGELES — California Attorney General Rob Bonta today joined the Los Angeles Regional Food Bank, a program that mobilizes resources and fights hunger in the community, to underscore how Californians can donate safely and avoid scams this holiday season. Day in and day out, California charities provide critical assistance to fa"
   },
   {
    "id": "ca-ag:2c16ff261d42",
