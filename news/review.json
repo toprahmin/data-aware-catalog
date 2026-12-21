@@ -2,6 +2,21 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "bleeping:cee293d629be",
+   "code": "cee29",
+   "date": "2026-12-21",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "source": "BleepingComputer",
+   "kind": "breach",
+   "summary": "BleepingComputer reports: Coinbase data breach exposes customer KYC verification information. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.coinbase.android"
+   ],
+   "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]"
+  },
+  {
    "id": "securityweek:890f0950b343",
    "code": "890f0",
    "date": "2026-12-18",
