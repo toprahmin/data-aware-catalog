@@ -17,6 +17,15 @@
    "url": "https://oag.ca.gov/privacy/databreach/list?combine=iHeartMedia%20%2B%20Entertainment%2C%20Inc."
   }
  ],
+ "com.coinbase.android": [
+  {
+   "id": "ca:coinbase:12/18/2026",
+   "date": "2026-10",
+   "title": "Coinbase, Inc.",
+   "source": "California Attorney General",
+   "url": "https://oag.ca.gov/privacy/databreach/list?combine=Coinbase%2C%20Inc."
+  }
+ ],
  "com.cvs.launchers.cvs": [
   {
    "id": "ca:cvs pharmacy:02/11/2022",
