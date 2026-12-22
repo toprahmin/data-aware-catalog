@@ -2,6 +2,36 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "securityweek:e490a367aec6",
+   "code": "e490a",
+   "date": "2026-12-22",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "source": "SecurityWeek",
+   "kind": "security",
+   "summary": "SecurityWeek reports: Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.openai.chatgpt"
+   ],
+   "excerpt": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek ."
+  },
+  {
+   "id": "securityweek:31d8be9ba956",
+   "code": "31d8b",
+   "date": "2026-12-22",
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "source": "SecurityWeek",
+   "kind": "security",
+   "summary": "SecurityWeek reports: OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.openai.chatgpt"
+   ],
+   "excerpt": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek ."
+  },
+  {
    "id": "bleeping:cee293d629be",
    "code": "cee29",
    "date": "2026-12-21",
@@ -10,6 +40,21 @@
    "source": "BleepingComputer",
    "kind": "breach",
    "summary": "BleepingComputer reports: Coinbase data breach exposes customer KYC verification information. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.coinbase.android"
+   ],
+   "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]"
+  },
+  {
+   "id": "bleeping:7bc36d9fc6b6",
+   "code": "7bc36",
+   "date": "2026-12-21",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "source": "BleepingComputer",
+   "kind": "breach",
+   "summary": "BleepingComputer reports: Coinbase discloses vendor data breach exposing KYC verification info. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
    "regions": [],
    "apps": [
     "com.coinbase.android"
