@@ -32,6 +32,36 @@
    "excerpt": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek ."
   },
   {
+   "id": "calprivacy:7278cde29e9e",
+   "code": "7278c",
+   "date": "2026-12-22",
+   "title": "New Year, New Privacy Protections",
+   "url": "https://privacy.ca.gov/2026/12/new-year-new-protections-blog/",
+   "source": "California Privacy Protection Agency",
+   "kind": "update",
+   "summary": "California Privacy Protection Agency announced: New Year, New Privacy Protections. Open the full story for the details and who it applies to.",
+   "regions": [
+    "US-CA"
+   ],
+   "apps": [],
+   "excerpt": ""
+  },
+  {
+   "id": "bleeping:b40b89471608",
+   "code": "b40b8",
+   "date": "2026-12-22",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "source": "BleepingComputer",
+   "kind": "security",
+   "summary": "BleepingComputer reports: Vercel removes 9,100 malicious AI skills stealing Windows credentials. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.roblox.client"
+   ],
+   "excerpt": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]"
+  },
+  {
    "id": "bleeping:cee293d629be",
    "code": "cee29",
    "date": "2026-12-21",
@@ -407,21 +437,6 @@
     "com.snapchat.android"
    ],
    "excerpt": "December 10, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov OAKLAND — California Attorney General Rob Bonta today co-led multistate coalitions in submitting two comment letters opposing the Trump Administration’s latest efforts to restrict access to the Supplemental Nutrition Assistance Program (SNAP). The two proposed rules, issued by the U.S. Department of Agriculture (USDA), would elimi"
-  },
-  {
-   "id": "calprivacy:63785a9b4b00",
-   "code": "63785",
-   "date": "2026-12-01",
-   "title": "The Data Guru Group LLC, d/b/a Spectrum Mailing Lists",
-   "url": "https://privacy.ca.gov/2026/12/the-data-guru-group-llc-dba-spectrum-mailing-lists/",
-   "source": "California Privacy Protection Agency",
-   "kind": "new-law",
-   "summary": "California Privacy Protection Agency announced: The Data Guru Group LLC, d/b/a Spectrum Mailing Lists. Open the full story for the details and who it applies to.",
-   "regions": [
-    "US-CA"
-   ],
-   "apps": [],
-   "excerpt": "December 1, 2026 – Delete Act Decision Press release"
   }
  ]
 }
