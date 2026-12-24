@@ -2,6 +2,21 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "ca-ag:95e9a4a5b31f",
+   "code": "95e9a",
+   "date": "2026-12-23",
+   "title": "Attorney General Bonta Launches New Notification Process to Strengthen Protections for Abortion and Gender-Affirming Care",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-launches-new-notification-process-strengthen-0",
+   "source": "California Attorney General",
+   "kind": "enforcement",
+   "summary": "California Attorney General announced: Attorney General Bonta Launches New Notification Process to Strengthen Protections for Abortion and Gender-Affirming Care. Open the full story for the details and who it applies to.",
+   "regions": [
+    "US-CA"
+   ],
+   "apps": [],
+   "excerpt": "December 23, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov New webpage provides guidance on notification requirements under AB 1930, effective January 1, 2027 OAKLAND — California Attorney General Rob Bonta today announced the launch of a new webpage to assist individuals and entities in complying with Assembly Bill (AB) 1930, a new California law that strengthens protections for patients"
+  },
+  {
    "id": "securityweek:e490a367aec6",
    "code": "e490a",
    "date": "2026-12-22",
