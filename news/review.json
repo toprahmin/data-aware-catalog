@@ -2,6 +2,21 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "ca-ag:59a296579430",
+   "code": "59a29",
+   "date": "2026-12-24",
+   "title": "Attorney General Bonta Conditionally Approves Sale of Providence Queen of the Valley Medical Center, Securing Protections for Healthcare Affordability and Access",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-conditionally-approves-sale-providence-queen-valley",
+   "source": "California Attorney General",
+   "kind": "new-law",
+   "summary": "California Attorney General announced: Attorney General Bonta Conditionally Approves Sale of Providence Queen of the Valley Medical Center, Securing Protections for Healthcare Affordability and Access. Open the full story for the details and who it applies to.",
+   "regions": [
+    "US-CA"
+   ],
+   "apps": [],
+   "excerpt": "December 24, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov OAKLAND — California Attorney General Rob Bonta today conditionally approved the sale of Providence Queen of the Valley Medical Center (QVMC), a 198-bed general acute care hospital in Napa, and its affiliated clinics to California nonprofit public benefit corporations NorthBay Napa Hospital Corporation and NorthBay Healthcare Corp"
+  },
+  {
    "id": "ca-ag:95e9a4a5b31f",
    "code": "95e9a",
    "date": "2026-12-23",
