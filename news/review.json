@@ -2,6 +2,51 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "noyb:b4957b4ebbaf",
+   "code": "b4957",
+   "date": "2026-12-27",
+   "title": "40c3 - Sources and Materials",
+   "url": "https://noyb.eu/en/40c3-sources-and-materials",
+   "source": "noyb",
+   "kind": "enforcement",
+   "summary": "noyb announced: 40c3 - Sources and Materials. Open the full story for the details and who it applies to.",
+   "regions": [
+    "EU"
+   ],
+   "apps": [],
+   "excerpt": "GDPR Policy On 27 December 2026 our chairperson, Max Schrems, has given an update on the GDPR elements of the Digital Omnibus at the CCC's 40c3 conference. You can soon find the recording here. In the meantime, you'll find all resources and further links here. Become a noyb Supporting Member noyb websites & reports noyb Omnibus Report noyb Enforcement Study noyb Evidence on Actual Reform Needs Rep"
+  },
+  {
+   "id": "databreaches:212a826e827c",
+   "code": "212a8",
+   "date": "2026-12-27",
+   "title": "Cyberattack disrupts access to Springer Nature publications worldwide",
+   "url": "https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/",
+   "source": "DataBreaches.net",
+   "kind": "security",
+   "summary": "DataBreaches.net reports: Cyberattack disrupts access to Springer Nature publications worldwide. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.linkedin.android"
+   ],
+   "excerpt": "NewsAZ reports: Academic publishing giant Springer Nature has taken several digital platforms offline following a cybersecurity incident, disrupting access to scientific publications, manuscript submissions and peer-review services worldwide. In a statement posted on LinkedIn on Friday, the publisher said its internal teams were working with external cybersecurity specialists to assess the scope o"
+  },
+  {
+   "id": "bleeping:17a9de14ad22",
+   "code": "17a9d",
+   "date": "2026-12-26",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "BleepingComputer",
+   "kind": "security",
+   "summary": "BleepingComputer reports: Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.coinbase.android"
+   ],
+   "excerpt": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]"
+  },
+  {
    "id": "ca-ag:59a296579430",
    "code": "59a29",
    "date": "2026-12-24",
