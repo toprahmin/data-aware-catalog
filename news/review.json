@@ -475,9 +475,11 @@
    "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
    "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
    "source": "BleepingComputer",
-   "kind": "security",
+   "kind": "enforcement",
    "summary": "BleepingComputer reports: FTC seeks $1 billion Google settlement over children’s Gemini privacy. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
-   "regions": [],
+   "regions": [
+    "US"
+   ],
    "apps": [
     "com.google.android.apps.bard"
    ],
@@ -490,9 +492,11 @@
    "title": "TikTok fined $2 bilion in Europe over addictive design",
    "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
    "source": "BleepingComputer",
-   "kind": "breach",
+   "kind": "enforcement",
    "summary": "BleepingComputer reports: TikTok fined $2 bilion in Europe over addictive design. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
-   "regions": [],
+   "regions": [
+    "EU"
+   ],
    "apps": [
     "com.zhiliaoapp.musically"
    ],
