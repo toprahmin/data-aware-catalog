@@ -2,6 +2,36 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "the-record:31c59dfa1513",
+   "code": "31c59",
+   "date": "2026-12-29",
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "url": "https://therecord.media/google-gemini-cyberattack-ai",
+   "source": "The Record",
+   "kind": "security",
+   "summary": "The Record reports: Testing environment for two AI models penetrated by attacker, Google says. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.google.android.apps.bard"
+   ],
+   "excerpt": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said."
+  },
+  {
+   "id": "bleeping:3cefd144deb0",
+   "code": "3cefd",
+   "date": "2026-12-29",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "source": "BleepingComputer",
+   "kind": "breach",
+   "summary": "BleepingComputer reports: Google confirms hackers stole Gemini 4 AI model code in breach. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.google.android.apps.bard"
+   ],
+   "excerpt": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]"
+  },
+  {
    "id": "the-record:d9a283849d38",
    "code": "d9a28",
    "date": "2026-12-28",
