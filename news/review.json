@@ -2,6 +2,66 @@
  "note": "Candidates for the news feed. Approve them from the News stories to review issue (tick a box), or add one to news/stories.json by hand and run python3 tools/build_news.py. Anything left here drops off after 21 days.",
  "candidates": [
   {
+   "id": "securityweek:1974534ce2f2",
+   "code": "19745",
+   "date": "2026-12-30",
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "security",
+   "summary": "SecurityWeek reports: Critical ByteDance AI Agent Vulnerability Exploited in Attacks. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.lemon.lvoverseas"
+   ],
+   "excerpt": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek ."
+  },
+  {
+   "id": "databreaches:2d7f22c0ed82",
+   "code": "2d7f2",
+   "date": "2026-12-30",
+   "title": "Google reports theft of two AI models to SEC",
+   "url": "https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec/",
+   "source": "DataBreaches.net",
+   "kind": "security",
+   "summary": "DataBreaches.net reports: Google reports theft of two AI models to SEC. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.google.android.apps.bard"
+   ],
+   "excerpt": "As reported to the SEC by Alphabet in its 8-K filing yesterday: Item 1.05. Material Cybersecurity Incidents. On December 24 and 25, 2026, Google LLC (“Google”), a subsidiary of Alphabet Inc. (Alphabet”), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to..."
+  },
+  {
+   "id": "bleeping:dfe322c00069",
+   "code": "dfe32",
+   "date": "2026-12-30",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "source": "BleepingComputer",
+   "kind": "security",
+   "summary": "BleepingComputer reports: Webinar: Why protecting passwords is no longer enough. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.nordvpn.android"
+   ],
+   "excerpt": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]"
+  },
+  {
+   "id": "bleeping:b31abb41083e",
+   "code": "b31ab",
+   "date": "2026-12-30",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "source": "BleepingComputer",
+   "kind": "security",
+   "summary": "BleepingComputer reports: Coinbase says Christmas Day hack didn't affect customer funds. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.coinbase.android"
+   ],
+   "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]"
+  },
+  {
    "id": "the-record:31c59dfa1513",
    "code": "31c59",
    "date": "2026-12-29",
@@ -17,6 +77,36 @@
    "excerpt": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said."
   },
   {
+   "id": "securityweek:b5a4fe0dc482",
+   "code": "b5a4f",
+   "date": "2026-12-29",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "source": "SecurityWeek",
+   "kind": "security",
+   "summary": "SecurityWeek reports: Google Working to Identify Hacker Who Stole Gemini AI Code. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.google.android.apps.bard"
+   ],
+   "excerpt": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek ."
+  },
+  {
+   "id": "cyberscoop:a4ded9db918f",
+   "code": "a4ded",
+   "date": "2026-12-29",
+   "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+   "source": "CyberScoop",
+   "kind": "security",
+   "summary": "CyberScoop reports: Hackers made off with Google’s AI code, company says in SEC disclosure. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.google.android.apps.bard"
+   ],
+   "excerpt": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said. The post Hackers made off with Google’s AI code, company says in SEC disclosure appeared first on CyberScoop ."
+  },
+  {
    "id": "bleeping:3cefd144deb0",
    "code": "3cefd",
    "date": "2026-12-29",
@@ -30,6 +120,21 @@
     "com.google.android.apps.bard"
    ],
    "excerpt": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]"
+  },
+  {
+   "id": "bleeping:26f6f61eeabc",
+   "code": "26f6f",
+   "date": "2026-12-29",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "kind": "security",
+   "summary": "BleepingComputer reports: Hackers exploit critical RCE flaw in ByteDance AI agent. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
+   "regions": [],
+   "apps": [
+    "com.lemon.lvoverseas"
+   ],
+   "excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
   },
   {
    "id": "the-record:d9a283849d38",
@@ -501,111 +606,6 @@
     "com.zhiliaoapp.musically"
    ],
    "excerpt": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]"
-  },
-  {
-   "id": "bleeping:03ae1b5cd947",
-   "code": "03ae1",
-   "date": "2026-12-17",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "source": "BleepingComputer",
-   "kind": "breach",
-   "summary": "BleepingComputer reports: Booking.com warns of third-party breach exposing ID verification data. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
-   "regions": [],
-   "apps": [
-    "com.booking"
-   ],
-   "excerpt": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]"
-  },
-  {
-   "id": "edpb:61fecd729555",
-   "code": "61fec",
-   "date": "2026-12-16",
-   "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
-   "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
-   "source": "European Data Protection Board",
-   "kind": "new-law",
-   "summary": "European Data Protection Board announced: EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal. Open the full story for the details and who it applies to.",
-   "regions": [
-    "EU"
-   ],
-   "apps": [],
-   "excerpt": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general application or producing effects in more than one Member State. The Opinion addresses scenarios in which d"
-  },
-  {
-   "id": "bleeping:795c2344da19",
-   "code": "795c2",
-   "date": "2026-12-16",
-   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "source": "BleepingComputer",
-   "kind": "security",
-   "summary": "BleepingComputer reports: Webinar: How browser-based attacks bypass traditional security defenses. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
-   "regions": [],
-   "apps": [
-    "com.nordvpn.android"
-   ],
-   "excerpt": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]"
-  },
-  {
-   "id": "ca-ag:8b0c5d447330",
-   "code": "8b0c5",
-   "date": "2026-12-15",
-   "title": "Dachshund Through the Snow: Attorney General Bonta Highlights Safe Holiday Giving and Pet Affordability, Volunteers with Muttville Senior Dog Rescue",
-   "url": "https://oag.ca.gov/news/press-releases/dachshund-through-snow-attorney-general-bonta-highlights-safe-holiday-giving-and",
-   "source": "California Attorney General",
-   "kind": "enforcement",
-   "summary": "California Attorney General announced: Dachshund Through the Snow: Attorney General Bonta Highlights Safe Holiday Giving and Pet Affordability, Volunteers with Muttville Senior Dog Rescue. Open the full story for the details and who it applies to.",
-   "regions": [
-    "US-CA"
-   ],
-   "apps": [],
-   "excerpt": "December 16, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov SAN FRANCISCO — California Attorney General Rob Bonta today joined Muttville Senior Dog Rescue, an organization that rescues senior dogs and helps to find them forever homes, to underscore how Californians can donate safely and avoid scams this holiday season. Day in and day out, California charities provide critical assistance to"
-  },
-  {
-   "id": "databreaches:c3713fe3655f",
-   "code": "c3713",
-   "date": "2026-12-13",
-   "title": "EVE Online data breach exposes players’ real-world identities",
-   "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
-   "source": "DataBreaches.net",
-   "kind": "breach",
-   "summary": "DataBreaches.net reports: EVE Online data breach exposes players’ real-world identities. Data Aware hasn't confirmed which accounts are affected, so open the full story for the details and what to do.",
-   "regions": [],
-   "apps": [],
-   "excerpt": "Lawrence Abrams reports: Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. […] The exposed information includes players’ email addresses, account usernames, character names, full names, and dates of birth. While passwords and payment..."
-  },
-  {
-   "id": "ca-ag:d6ef5c5e22a8",
-   "code": "d6ef5",
-   "date": "2026-12-09",
-   "title": "Attorney General Bonta, Nationwide Partners Announce Bipartisan Privacy Sweep to Enforce Consumers’ Right to Opt-Out of the Sale of Their Personal Information Through Global Privacy Control",
-   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-nationwide-partners-announce-bipartisan-privacy-sweep",
-   "source": "California Attorney General",
-   "kind": "enforcement",
-   "summary": "California Attorney General announced: Attorney General Bonta, Nationwide Partners Announce Bipartisan Privacy Sweep to Enforce Consumers’ Right to Opt-Out of the Sale of Their Personal Information Through Global Privacy Control. Open the full story for the details and who it applies to.",
-   "regions": [
-    "US-CA"
-   ],
-   "apps": [],
-   "excerpt": "December 9, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov OAKLAND — California Attorney General Rob Bonta today announced a bipartisan investigative sweep involving potential noncompliance with the Global Privacy Control (GPC) and other opt-out preference signals (OOPS) alongside the attorneys general of Connecticut, Delaware, Maryland, Minnesota, New Jersey, New Hampshire, and Oregon, an"
-  },
-  {
-   "id": "ca-ag:046bf32af119",
-   "code": "046bf",
-   "date": "2026-12-09",
-   "title": "Attorney General Bonta Pushes Back on the Trump Administration’s Latest Attempts to Take Food Off of Families’ Tables Ahead of the Holidays",
-   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-pushes-back-trump-administration%E2%80%99s-latest-attempts-take",
-   "source": "California Attorney General",
-   "kind": "law-effective",
-   "summary": "California Attorney General announced: Attorney General Bonta Pushes Back on the Trump Administration’s Latest Attempts to Take Food Off of Families’ Tables Ahead of the Holidays. Open the full story for the details and who it applies to.",
-   "regions": [
-    "US-CA"
-   ],
-   "apps": [
-    "com.snapchat.android"
-   ],
-   "excerpt": "December 10, 2026 Contact: (916) 210-6000, agpressoffice@doj.ca.gov OAKLAND — California Attorney General Rob Bonta today co-led multistate coalitions in submitting two comment letters opposing the Trump Administration’s latest efforts to restrict access to the Supplemental Nutrition Assistance Program (SNAP). The two proposed rules, issued by the U.S. Department of Agriculture (USDA), would elimi"
   }
  ]
 }
